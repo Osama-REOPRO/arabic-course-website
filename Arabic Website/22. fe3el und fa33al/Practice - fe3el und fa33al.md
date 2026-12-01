@@ -1,5 +1,5 @@
 ---
-publish: true
+publish: false
 title: "fe3el und fa33al: Verben ohne Objekt"
 category: exercises
 group:

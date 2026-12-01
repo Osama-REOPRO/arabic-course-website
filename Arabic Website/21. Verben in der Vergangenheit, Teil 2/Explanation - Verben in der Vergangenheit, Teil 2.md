@@ -6,7 +6,7 @@ group:
 order: 26
 lektion: 28
 ---
-Vorher: [[Explanation - Wiederholung Lektion 27|Wiederholung Lektion 27]] · Übungen: [[Practice - Verben in der Vergangenheit, Teil 2|Übungen zu Lektion 28]] · Danach: [[Explanation - fe3el und fa33al|Lektion 29: fe3el und fa33al]]
+Vorher: [[Explanation - Wiederholung Lektion 27|Wiederholung Lektion 27]] · Übungen: [[Practice - Verben in der Vergangenheit, Teil 2|Übungen zu Lektion 28]]
 
 # 1. Üben: jede Person
 Wir üben die Vergangenheit für jede Person, wie in [[Explanation - Verben in der Vergangenheit#4. Die Vergangenheit für jede Person|Lektion 27]].

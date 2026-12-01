@@ -6,7 +6,7 @@ group:
 order: 25.9
 lektion: 28
 ---
-Eine kurze Wiederholung von Lektion 26 und 27. Das ganze Material steht in [[Explanation - kaan und seine Schwestern|Lektion 26: kaan und seine Schwestern]] und [[Explanation - Verben in der Vergangenheit|Lektion 27: Verben in der Vergangenheit]]. Übungen: [[Practice - Wiederholung Lektion 27|Übungen zu Lektion 28]]
+Eine kurze Wiederholung von Lektion 26 und 27. Das ganze Material steht in [[Explanation - kaan und seine Schwestern|Lektion 26: kaan und seine Schwestern]] und [[Explanation - Verben in der Vergangenheit|Lektion 27: Verben in der Vergangenheit]]. Übungen: [[Practice - Wiederholung Lektion 27|Übungen zur Wiederholung]] · Danach: [[Explanation - Verben in der Vergangenheit, Teil 2|Verben in der Vergangenheit, Teil 2]]
 
 # 1. Dall oder lessaa?
 - **Dall** = blieb
@@ -68,10 +68,4 @@ Jede Person hat ihr eigenes Muster. Die Wurzel bleibt gleich, nur das Muster än
 
 > [!tip] Jetzt üben
 > - [[Practice - Wiederholung Lektion 27#3. Übersetze|Übung 3: Übersetze]]
-> - [[Practice - Wiederholung Lektion 27#4. Wähle die richtige Form|Übung 4: Wähle die richtige Form]]
-> - [[Practice - Wiederholung Lektion 27#5. Schreib es auf Arabisch|Übung 5: Schreib es auf Arabisch]]
-> - [[Practice - Wiederholung Lektion 27#6. Partnerübung: jede Person|Übung 6: Partnerübung: jede Person]]
-> - [[Practice - Wiederholung Lektion 27#7. Frag und antworte|Übung 7: Frag und antworte]]
-> - [[Practice - Wiederholung Lektion 27#8. Füll die Lücken|Übung 8: Füll die Lücken]]
-> - [[Practice - Wiederholung Lektion 27#9. Wiederholung: Adjektive und la-|Übung 9: Wiederholung: Adjektive und la-]]
-> - [[Practice - Wiederholung Lektion 27#10. Lesen: gestern|Übung 10: Lesen: gestern]]
+> - Danach: [[Explanation - Verben in der Vergangenheit, Teil 2|Lektion 28: Verben in der Vergangenheit, Teil 2]]

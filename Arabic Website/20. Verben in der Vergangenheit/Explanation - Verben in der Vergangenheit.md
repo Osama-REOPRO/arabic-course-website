@@ -214,4 +214,4 @@ Im ersten Satz ist 2anaa trotzdem da: Es steckt in katabt.
 
 > [!tip] Jetzt üben
 > - [[Practice - Verben in der Vergangenheit#7. Hausaufgabe: Ergänze die Tabelle|Hausaufgabe: Ergänze die Tabelle]]
-> - Mehr Übungen: [[Practice - Wiederholung Lektion 27|Übungen zu Lektion 28]]
+> - Mehr Übungen: [[Practice - Verben in der Vergangenheit, Teil 2|Übungen zu Lektion 28]]

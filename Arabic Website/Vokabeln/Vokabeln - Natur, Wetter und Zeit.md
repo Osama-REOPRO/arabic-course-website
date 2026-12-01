@@ -98,9 +98,9 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- مبارح
 	- مبارِح
 
-- **2awwal mbaare7** (Ausdruck) – vorgestern
-	- أول مبارح
-	- أَوَّل مبارِح
+- **qabl mbaare7** (Ausdruck) – vorgestern
+	- قبل مبارح
+	- قَبل مبارِح
 
 - **qabl shway** (Ausdruck) – vorhin, gerade eben
 	- قبل شوي

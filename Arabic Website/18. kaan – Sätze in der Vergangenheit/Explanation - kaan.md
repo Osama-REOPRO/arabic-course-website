@@ -118,7 +118,7 @@ Diese Wörter sagen, **wann** etwas ist oder war. Lernt sie als Paare:
 | **qabl shway** | قبل شوي | vorhin | **halla2** | هلأ | jetzt |
 | **qabl senet** | قبل سنة | vor einem Jahr | | | |
 | **min zamaan** | من زمان | vor langer Zeit, früher | | | |
-| **2awwal mbaare7** | أول مبارح | vorgestern | | | |
+| **qabl mbaare7** | قبل مبارح | vorgestern | | | |
 
 > [!NOTE] Wort aus der Vergangenheit → kaan, Wort aus der Gegenwart → kein kaan
 > - mbaare7 kent bil-beet. (Gestern war ich zu Hause.)

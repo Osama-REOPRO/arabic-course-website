@@ -28,10 +28,6 @@ Ausführlich: [[Explanation - Verben in der Vergangenheit|Erklärung]] · [[Prac
 | **2intuu** | fa3altuu | katabtuu | ihr schriebt |
 | **hinnen** | fa3aluu | katabuu | sie schrieben |
 
-> [!NOTE] Achtung: hiyye
-> Im Muster für hiyye wandert der zweite Vokal: fa3lett, nicht fa3alett.
-> katbett, Tab5ett, fat7ett, ghaslett, darsett
-
 # Sätze
 - das Pronomen steckt im Verb: katabt = (2anaa) katabt
 - **nicht:** maa direkt vor dem Verb: maa katab

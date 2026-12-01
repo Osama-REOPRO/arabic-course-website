@@ -43,7 +43,7 @@ maskulin → kaan, feminin und Sachen im Plural → kaanett, Menschen im Plural 
 	- Wo war der Schlüssel?
 
 # 6. Zeitwörter
-mbaare7 (gestern), 2awwal mbaare7 (vorgestern), qabl shway (vorhin), qabl senet (vor einem Jahr), min zamaan (vor langer Zeit, früher) → mit kaan
+mbaare7 (gestern), qabl mbaare7 (vorgestern), qabl shway (vorhin), qabl senet (vor einem Jahr), min zamaan (vor langer Zeit, früher) → mit kaan
 el-yoom (heute), halla2 (jetzt) → ohne kaan
 - Das Zeitwort kann am Anfang, in der Mitte oder am Ende stehen:
 - mbaare7 kent bil-beet. = kent mbaare7 bil-beet. = kent bil-beet mbaare7.

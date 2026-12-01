@@ -246,8 +246,8 @@ Jede / jeder wählt eine Karte. Erst schreibt ihr allein eure Fragen auf, dann f
 	- مبارح كنتوا بالمدرسة؟
 	- **B:** la2, Dalleenaa bil-beet.
 		- لأ، ضلينا بالبيت.
-4. **A:** 2awwal mbaare7 el-wlaad kaanuu bil-madraset? *(Waren die Kinder vorgestern in der Schule?)*
-	- أول مبارح الولاد كانوا بالمدرسة؟
+4. **A:** qabl mbaare7 el-wlaad kaanuu bil-madraset? *(Waren die Kinder vorgestern in der Schule?)*
+	- قبل مبارح الولاد كانوا بالمدرسة؟
 	- **B:** la2, Dalluu bil-beet.
 		- لأ، ضلوا بالبيت.
 

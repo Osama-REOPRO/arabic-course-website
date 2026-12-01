@@ -33,7 +33,7 @@ Ausführlich: [[Explanation - kaan|Erklärung]] · [[Practice - kaan|Übungen]] 
 	- البيت ما كان كبير.
 
 # Zeitwörter
-- mit kaan: mbaare7 (gestern) · 2awwal mbaare7 (vorgestern) · qabl shway (vorhin) · qabl senet (vor einem Jahr) · min zamaan (früher)
-	- مبارح · أول مبارح · قبل شوي · قبل سنة · من زمان
+- mit kaan: mbaare7 (gestern) · qabl mbaare7 (vorgestern) · qabl shway (vorhin) · qabl senet (vor einem Jahr) · min zamaan (früher)
+	- مبارح · قبل مبارح · قبل شوي · قبل سنة · من زمان
 - ohne kaan: el-yoom (heute) · halla2 (jetzt)
 	- اليوم · هلأ

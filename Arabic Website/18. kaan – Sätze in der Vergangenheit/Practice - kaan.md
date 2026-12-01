@@ -312,23 +312,23 @@ Die Form von kaan zeigt schon, wer gemeint ist. Das Pronomen kann wegfallen.
 	- **B:** mbaare7 kaanett bil-madraset.
 		- مبارح كانت بالمدرسة.
 
-## Runde 2: 2awwal mbaare7
-1. **A:** ni7naa bil-maT3am. + **2awwal mbaare7** *(Vorgestern waren wir im Restaurant.)*
-	- نحنا بالمطعم. + أول مبارح
-	- **B:** 2awwal mbaare7 kennaa bil-maT3am.
-		- أول مبارح كنا بالمطعم.
-2. **A:** fii shaay bil-maTba5. + **2awwal mbaare7** *(Vorgestern gab es Tee in der Küche.)*
-	- في شاي بالمطبخ. + أول مبارح
-	- **B:** 2awwal mbaare7 kaan fii shaay bil-maTba5.
-		- أول مبارح كان في شاي بالمطبخ.
-3. **A:** el-wlaad bil-ghurfet. + **2awwal mbaare7** *(Vorgestern waren die Kinder im Zimmer.)*
-	- الولاد بالغرفة. + أول مبارح
-	- **B:** 2awwal mbaare7 el-wlaad kaanuu bil-ghurfet.
-		- أول مبارح الولاد كانوا بالغرفة.
-4. **A:** el-sayyaarat janb el-beet. + **2awwal mbaare7** *(Vorgestern war das Auto neben dem Haus.)*
-	- السيارة جنب البيت. + أول مبارح
-	- **B:** 2awwal mbaare7 el-sayyaarat kaanett janb el-beet.
-		- أول مبارح السيارة كانت جنب البيت.
+## Runde 2: qabl mbaare7
+1. **A:** ni7naa bil-maT3am. + **qabl mbaare7** *(Vorgestern waren wir im Restaurant.)*
+	- نحنا بالمطعم. + قبل مبارح
+	- **B:** qabl mbaare7 kennaa bil-maT3am.
+		- قبل مبارح كنا بالمطعم.
+2. **A:** fii shaay bil-maTba5. + **qabl mbaare7** *(Vorgestern gab es Tee in der Küche.)*
+	- في شاي بالمطبخ. + قبل مبارح
+	- **B:** qabl mbaare7 kaan fii shaay bil-maTba5.
+		- قبل مبارح كان في شاي بالمطبخ.
+3. **A:** el-wlaad bil-ghurfet. + **qabl mbaare7** *(Vorgestern waren die Kinder im Zimmer.)*
+	- الولاد بالغرفة. + قبل مبارح
+	- **B:** qabl mbaare7 el-wlaad kaanuu bil-ghurfet.
+		- قبل مبارح الولاد كانوا بالغرفة.
+4. **A:** el-sayyaarat janb el-beet. + **qabl mbaare7** *(Vorgestern war das Auto neben dem Haus.)*
+	- السيارة جنب البيت. + قبل مبارح
+	- **B:** qabl mbaare7 el-sayyaarat kaanett janb el-beet.
+		- قبل مبارح السيارة كانت جنب البيت.
 
 ## Runde 3: qabl shway
 1. **A:** el-kalb ta7t el-kursii. + **qabl shway** *(Vorhin war der Hund unter dem Stuhl.)*
@@ -401,10 +401,10 @@ Die Form von kaan zeigt schon, wer gemeint ist. Das Pronomen kann wegfallen.
 	- الكتاب لسارة. + من زمان
 	- **B:** min zamaan el-ktaab kaan la-saarat.
 		- من زمان الكتاب كان لسارة.
-5. **A:** el-bluuzet waas3at. + **2awwal mbaare7** *(Vorgestern war die Bluse weit.)*
-	- البلوزة واسعة. + أول مبارح
-	- **B:** 2awwal mbaare7 el-bluuzet kaanett waas3at.
-		- أول مبارح البلوزة كانت واسعة.
+5. **A:** el-bluuzet waas3at. + **qabl mbaare7** *(Vorgestern war die Bluse weit.)*
+	- البلوزة واسعة. + قبل مبارح
+	- **B:** qabl mbaare7 el-bluuzet kaanett waas3at.
+		- قبل مبارح البلوزة كانت واسعة.
 
 ## Runde 7: fragen und antworten
 Jetzt stellt **Partner A** die Frage, und **Partner B** antwortet, was für ihn / sie stimmt. In Fragen steht das Zeitwort meistens **am Ende**.
@@ -413,10 +413,10 @@ Jetzt stellt **Partner A** die Frage, und **Partner B** antwortet, was für ihn 
 	- وين كنت مبارح؟
 	- **B:** mbaare7 kent bil-beet.
 		- مبارح كنت بالبيت.
-2. **A:** ween kentii 2awwal mbaare7? *(Wo warst du (f.) vorgestern?)*
-	- وين كنتي أول مبارح؟
-	- **B:** 2awwal mbaare7 kent bil-maT3am.
-		- أول مبارح كنت بالمطعم.
+2. **A:** ween kentii qabl mbaare7? *(Wo warst du (f.) vorgestern?)*
+	- وين كنتي قبل مبارح؟
+	- **B:** qabl mbaare7 kent bil-maT3am.
+		- قبل مبارح كنت بالمطعم.
 3. **A:** miin kaan bil-beet qabl shway? *(Wer war vorhin zu Hause?)*
 	- مين كان بالبيت قبل شوي؟
 	- **B:** qabl shway 2a5ii kaan bil-beet.
@@ -549,8 +549,8 @@ Jetzt ist der Satz von A schon in der Vergangenheit. B macht daraus „nein“.
 ## Runde 7: fragen und antworten
 **Partner A** fragt, **Partner B** antwortet, was für ihn / sie stimmt: 2ee oder la2.
 
-1. **A:** kentii bil-madraset 2awwal mbaare7? *(Warst du (f.) vorgestern in der Schule?)*
-	- كنتي بالمدرسة أول مبارح؟
+1. **A:** kentii bil-madraset qabl mbaare7? *(Warst du (f.) vorgestern in der Schule?)*
+	- كنتي بالمدرسة قبل مبارح؟
 	- **B:** 2ee, kent bil-madraset. / la2, maa kent bil-madraset.
 		- إي، كنت بالمدرسة. / لأ، ما كنت بالمدرسة.
 2. **A:** kaan fii qahwet bil-beet mbaare7? *(Gab es gestern Kaffee zu Hause?)*

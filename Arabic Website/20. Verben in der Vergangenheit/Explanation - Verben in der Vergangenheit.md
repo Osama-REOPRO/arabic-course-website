@@ -199,10 +199,6 @@ Jede Person hat ihr eigenes Muster. Die Wurzel bleibt gleich, nur das Muster än
 | **إنتو** | كتبتوا |
 | **هنن** | كتبوا |
 
-> [!NOTE] Achtung: hiyye
-> Im Muster für hiyye wandert der zweite Vokal: fa3lett, nicht fa3alett.
-> katbett, Tab5ett, fat7ett, ghaslett, darsett
-
 ## Das Pronomen steckt im Verb
 Jede Person hat ihr eigenes Muster, also sagt das Verb schon, wer es getan hat. Deshalb kann das Arabische das Pronomen weglassen: Es ist **implizit**. Die Bedeutung bleibt gleich, und der Satz funktioniert so, als wäre das Pronomen da.
 
@@ -217,11 +213,5 @@ Diese zwei Sätze bedeuten genau dasselbe:
 Im ersten Satz ist 2anaa trotzdem da: Es steckt in katabt.
 
 > [!tip] Jetzt üben
-> - [[Practice - Verben in der Vergangenheit#7. Wähle die richtige Form|Übung 7: Wähle die richtige Form]]
-> - [[Practice - Verben in der Vergangenheit#8. Schreib es auf Arabisch|Übung 8: Schreib es auf Arabisch]]
-> - [[Practice - Verben in der Vergangenheit#9. Partnerübung: jede Person|Übung 9: Partnerübung: jede Person]]
-> - [[Practice - Verben in der Vergangenheit#10. Frag und antworte|Übung 10: Frag und antworte]]
-> - [[Practice - Verben in der Vergangenheit#11. Füll die Lücken|Übung 11: Füll die Lücken]]
-> - [[Practice - Verben in der Vergangenheit#12. Wiederholung: Adjektive und la-|Übung 12: Wiederholung: Adjektive und la-]]
-> - [[Practice - Verben in der Vergangenheit#13. Lesen: gestern|Übung 13: Lesen: gestern]]
-> - [[Practice - Verben in der Vergangenheit#14. Hausaufgabe: Ergänze die Tabelle|Hausaufgabe: Ergänze die Tabelle]]
+> - [[Practice - Verben in der Vergangenheit#7. Hausaufgabe: Ergänze die Tabelle|Hausaufgabe: Ergänze die Tabelle]]
+> - Mehr Übungen: [[Practice - Wiederholung Lektion 27|Übungen zu Lektion 28]]

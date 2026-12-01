@@ -21,7 +21,7 @@ Wir üben die Vergangenheit für jede Person, wie in [[Explanation - Verben in d
 > - [[Practice - Verben in der Vergangenheit, Teil 2#7. Lesen: gestern|Übung 7: Lesen: gestern]]
 
 # 2. fa33al: der mittlere Buchstabe ist doppelt
-Ihr kennt das Muster fa33al schon aus Lektion 17: darras (er unterrichtete). Bei diesen Verben ist der mittlere Buchstabe doppelt.
+Bei diesen Verben ist der mittlere Buchstabe doppelt.
 - **darras** = er unterrichtete
 	- درّس
 - **naDDHam** = er organisierte

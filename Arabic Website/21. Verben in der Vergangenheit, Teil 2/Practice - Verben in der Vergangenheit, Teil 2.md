@@ -317,3 +317,98 @@ qabl 2usbuu3, 2ahl kariim fata7uu maT3am jdiid bi-dimashq. 2umm kariim Tab5ett, 
 	- أهل كريم.
 6. 2ee, lessaat'hon huniik.
 	- إي، لساتهن هنيك.
+
+# 8. fa33al: Füll die Lücken
+Setzt das Verb in Klammern in die richtige Form.
+1. mbaare7 2anaa ....... 3arabii. (darras)
+	- مبارح أنا ....... عربي.
+2. 2u5tii ....... bil-madraset. (darras)
+	- أختي ....... بالمدرسة.
+3. ni7naa ....... el-maTba5. (naDDHam)
+	- نحنا ....... المطبخ.
+4. el-wlaad maa ....... el-ghurfet. (naDDHam)
+	- الولاد ما ....... الغرفة.
+5. 2inte ....... ? (kaddhab)
+	- إنت ....... ؟
+6. miin ....... ? – 2abii ....... . (qarrar)
+	- مين ....... ؟ – أبي ....... .
+7. 2intii ....... kthiir. (fakkar)
+	- إنتي ....... كتير.
+8. 2intuu ....... bil-jaam3at? (darras)
+	- إنتو ....... بالجامعة؟
+
+##### Lösung
+1. mbaare7 2anaa darrast 3arabii.
+	- مبارح أنا دَرَّسْت عربي.
+2. 2u5tii darrasett bil-madraset.
+	- أختي دَرَّسِت بالمدرسة.
+3. ni7naa naDDHamnaa el-maTba5.
+	- نحنا نظمنا المطبخ.
+4. el-wlaad maa naDDHamuu el-ghurfet.
+	- الولاد ما نظموا الغرفة.
+5. 2inte kaddhabt?
+	- إنت كَذَّبْت؟
+6. miin qarrar? – 2abii qarrar.
+	- مين قرر؟ – أبي قرر.
+7. 2intii fakkartii kthiir.
+	- إنتي فكرتي كتير.
+8. 2intuu darrastuu bil-jaam3at?
+	- إنتو درّستوا بالجامعة؟
+
+# 9. fa33al: Übersetze
+Sagt es auf Syrisch-Arabisch:
+1. Gestern unterrichtete mein Vater Arabisch an der Uni.
+2. Meine Schwester organisierte die Küche.
+3. Ich habe nicht gelogen!
+4. Wer hat entschieden? – Wir haben entschieden.
+5. Habt ihr in der Schule unterrichtet?
+6. Sie (Plural) dachten viel nach.
+
+##### Lösung
+1. mbaare7 2abii darras 3arabii bil-jaam3at.
+	- مبارح أبي درّس عربي بالجامعة.
+2. 2u5tii naDDHamett el-maTba5.
+	- أختي نَظَّمِت المطبخ.
+3. maa kaddhabt!
+	- ما كَذَّبْت!
+4. miin qarrar? – ni7naa qarrarnaa.
+	- مين قرر؟ – نحنا قررنا.
+5. darrastuu bil-madraset?
+	- درّستوا بالمدرسة؟
+6. fakkaruu kthiir.
+	- فكروا كتير.
+
+# 10. fa33al: Partnerübung
+**Partner A** fragt, **Partner B** antwortet. Achtung: Wenn die Frage „du“ sagt, sagt die Antwort „ich“ (oder „wir“).
+1. **A:** darrast 3arabii? *(Hast du (m.) Arabisch unterrichtet?)*
+	- دَرَّسْت عربي؟
+	- **B:** 2ee, darrast 3arabii.
+		- إي، دَرَّسْت عربي.
+2. **A:** naDDHamtii el-ghurfet? *(Hast du (f.) das Zimmer organisiert?)*
+	- نظمتي الغرفة؟
+	- **B:** la2, maa naDDHamt el-ghurfet.
+		- لأ، ما نَظَّمْت الغرفة.
+3. **A:** 2u5tak darrasett bil-madraset? *(Hat deine Schwester in der Schule unterrichtet?)*
+	- أختك دَرَّسِت بالمدرسة؟
+	- **B:** 2ee, darrasett bil-madraset.
+		- إي، دَرَّسِت بالمدرسة.
+4. **A:** miin naDDHam el-maTba5? *(Wer hat die Küche organisiert?)*
+	- مين نظم المطبخ؟
+	- **B:** 2abii naDDHam el-maTba5.
+		- أبي نظم المطبخ.
+5. **A:** kaddhabtuu? *(Habt ihr gelogen?)*
+	- كذبتوا؟
+	- **B:** la2, maa kaddhabnaa!
+		- لأ، ما كذبنا!
+6. **A:** shuu darrastuu? *(Was habt ihr unterrichtet?)*
+	- شو درّستوا؟
+	- **B:** darrasnaa 3arabii.
+		- درّسنا عربي.
+7. **A:** fakkart kthiir? *(Hast du (m.) viel nachgedacht?)*
+	- فَكَّرْت كتير؟
+	- **B:** 2ee, fakkart kthiir.
+		- إي، فَكَّرْت كتير.
+8. **A:** miin qarrar? *(Wer hat entschieden?)*
+	- مين قرر؟
+	- **B:** 2anaa qarrart.
+		- أنا قَرَّرْت.

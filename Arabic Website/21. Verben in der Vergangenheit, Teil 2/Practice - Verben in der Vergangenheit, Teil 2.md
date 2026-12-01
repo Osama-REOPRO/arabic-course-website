@@ -25,6 +25,30 @@ lektion: 28
 	- إنتو (كتبتوا / كتبوا) رسالة؟
 8. 2ummii (fata7 / fat7ett) el-shebbaak.
 	- أمي (فتح / فتحت) الشباك.
+9. 2inte (ghasalt / ghaslett) el-qamiiS?
+	- إنت (غَسَلْت / غَسْلِت) القميص؟
+10. hinnen (fata7uu / fata7naa) el-baab.
+	- هنن (فتحوا / فتحنا) الباب.
+11. 2a5ii (daras / darsett) bil-jaam3at.
+	- أخي (درس / درست) بالجامعة.
+12. 2anaa maa (katabt / katabtii) risaalet.
+	- أنا ما (كتبت / كتبتي) رسالة.
+13. el-Tabbaa5 (Taba5uu / Taba5) bil-maT3am.
+	- الطباخ (طبخوا / طبخ) بالمطعم.
+14. 2intii (ghasaltii / ghasaluu) el-sayyaarat?
+	- إنتي (غسلتي / غسلوا) السيارة؟
+15. ni7naa (darasnaa / darastuu) 3arabii mbaare7.
+	- نحنا (درسنا / درستوا) عربي مبارح.
+16. saarat (fat7ett / fata7t) el-shebbaak.
+	- سارة (فَتْحِت / فَتَحْت) الشباك.
+17. 2intuu shuu (Taba5tuu / Taba5uu)?
+	- إنتو شو (طبختوا / طبخوا)؟
+18. 2ummii w 2abii (ghasaluu / ghasalnaa) el-sayyaarat.
+	- أمي وأبي (غسلوا / غسلنا) السيارة.
+19. mbaare7 2anaa (Taba5t / Taba5naa) 2akl.
+	- مبارح أنا (طبخت / طبخنا) أكل.
+20. 2u5tak (darsett / darast) bil-madraset?
+	- أختك (دَرْسِت / دَرَسْت) بالمدرسة؟
 
 > [!NOTE] In arabischer Schrift
 > Manche Formen sehen in arabischer Schrift gleich aus: katabt (ich) und katbett (sie) schreibt man beide كتبت. Die kleinen Vokale (7arakaatt) zeigen den Unterschied:
@@ -50,6 +74,30 @@ lektion: 28
 	- إنتو كتبتوا رسالة؟
 8. 2ummii **fat7ett** el-shebbaak.
 	- أمي فتحت الشباك.
+9. 2inte **ghasalt** el-qamiiS?
+	- إنت غَسَلْت القميص؟
+10. hinnen **fata7uu** el-baab.
+	- هنن فتحوا الباب.
+11. 2a5ii **daras** bil-jaam3at.
+	- أخي درس بالجامعة.
+12. 2anaa maa **katabt** risaalet.
+	- أنا ما كَتَبْت رسالة.
+13. el-Tabbaa5 **Taba5** bil-maT3am.
+	- الطباخ طبخ بالمطعم.
+14. 2intii **ghasaltii** el-sayyaarat?
+	- إنتي غسلتي السيارة؟
+15. ni7naa **darasnaa** 3arabii mbaare7.
+	- نحنا درسنا عربي مبارح.
+16. saarat **fat7ett** el-shebbaak.
+	- سارة فَتْحِت الشباك.
+17. 2intuu shuu **Taba5tuu**?
+	- إنتو شو طبختوا؟
+18. 2ummii w 2abii **ghasaluu** el-sayyaarat.
+	- أمي وأبي غسلوا السيارة.
+19. mbaare7 2anaa **Taba5t** 2akl.
+	- مبارح أنا طَبَخْت أكل.
+20. 2u5tak **darsett** bil-madraset?
+	- أختك دَرْسِت بالمدرسة؟
 
 # 2. Schreib es auf Arabisch
 Allein: Schreibt jeden Satz auf Syrisch-Arabisch.

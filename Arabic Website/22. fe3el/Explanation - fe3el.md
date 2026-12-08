@@ -60,6 +60,33 @@ Auch gut zu wissen:
 
 Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3ett, t3ebt / te3bett.
 
+## Vier fe3el-Verben
+- **fehem** = er verstand
+	- فهم
+- **3eref** = er wusste, er erfuhr
+	- عرف
+- **seme3** = er hörte
+	- سمع
+- **te3eb** = er wurde müde
+	- تعب
+
+##### Beispiele
+- fhemtuu?
+	- فهمتوا؟
+	- Habt ihr verstanden?
+- 2ee, fhemnaa.
+	- إي، فهمنا.
+	- Ja, wir haben verstanden.
+- laylaa 3erfett el-jawaab.
+	- ليلى عِرْفِت الجواب.
+	- Laila wusste die Antwort.
+- sme3t el-su2aal?
+	- سْمِعْت السؤال؟
+	- Hast du die Frage gehört?
+- mbaare7 t3ebt kthiir.
+	- مبارح تْعِبْت كتير.
+	- Gestern wurde ich sehr müde.
+
 ## Wörter für den Unterricht
 - **dars** = die Lektion
 	- درس
@@ -102,34 +129,6 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 - el-jumlet ghalaT.
 	- الجملة غلط.
 	- Der Satz ist falsch.
-
-## Vier fe3el-Verben
-- **fehem** = er verstand
-	- فهم
-- **3eref** = er wusste, er erfuhr
-	- عرف
-- **seme3** = er hörte
-	- سمع
-- **te3eb** = er wurde müde
-	- تعب
-
-##### Beispiele
-- fhemtuu?
-	- فهمتوا؟
-	- Habt ihr verstanden?
-- 2ee, fhemnaa.
-	- إي، فهمنا.
-	- Ja, wir haben verstanden.
-- laylaa 3erfett el-jawaab.
-	- ليلى عِرْفِت الجواب.
-	- Laila wusste die Antwort.
-- sme3t el-su2aal?
-	- سْمِعْت السؤال؟
-	- Hast du die Frage gehört?
-- mbaare7 t3ebt kthiir.
-	- مبارح تْعِبْت كتير.
-	- Gestern wurde ich sehr müde.
-
 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el#1. fe3el: Wähle die richtige Form|Übung 1: fe3el: Wähle die richtige Form]]

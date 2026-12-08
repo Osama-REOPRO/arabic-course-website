@@ -30,8 +30,6 @@ const CATEGORY_ALIASES = {
 };
 const IMAGE_RE = /\.(png|jpe?g|gif|svg|webp|avif|bmp)$/i;
 
-export { hideSolutionsUntil };
-
 export function vaultContent({ vaultDir = '_Lessons' } = {}) {
   let root = process.cwd();
   let base = '/';
@@ -84,7 +82,7 @@ export function vaultContent({ vaultDir = '_Lessons' } = {}) {
         // `listed: false` publishes the page (reachable through links) but keeps
         // it out of its category list, e.g. the single pages of a teaching aid.
         listed: !isFalse(first(d.listed)),
-        content: hideSolutionsUntil(p.content, first(d.solutions), p.baseName),
+        content: p.content,
         file: p.file,
       };
       published.push(note);
@@ -167,69 +165,6 @@ export function vaultContent({ vaultDir = '_Lessons' } = {}) {
 }
 
 // --- helpers ---------------------------------------------------------------
-
-// --- solution hiding -------------------------------------------------------
-// `solutions: "2026-12-08 19:00"` (Europe/Berlin time) in the frontmatter keeps
-// every "Lösung" section out of the built page until that moment. The deploy
-// workflow rebuilds the site every evening, so the solutions appear on their own.
-// Pages without the field are not affected.
-
-const SOLUTION_HEADING = /^(#{1,6})\s+Lösung\b/;
-
-function hideSolutionsUntil(content, when, name) {
-  if (when == null || when === '') return content;
-  const at = berlinTime(when);
-  if (!at) {
-    warn(`"${name}": could not read solutions: ${when} — solutions are shown.`);
-    return content;
-  }
-  if (Date.now() >= at.getTime()) return content;
-  const label = at.toLocaleString('de-DE', {
-    timeZone: 'Europe/Berlin', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit',
-  });
-  const notice = `\n> [!info] Lösung\n> Die Lösung erscheint nach der Lektion (${label} Uhr).\n`;
-  const out = [];
-  let skipLevel = 0;
-  let inFence = false;
-  for (const line of content.split('\n')) {
-    if (/^\s*```/.test(line)) inFence = !inFence;
-    const h = inFence ? null : /^(#{1,6})\s/.exec(line);
-    if (skipLevel) {
-      if (h && h[1].length <= skipLevel) skipLevel = 0;
-      else continue;
-    }
-    const s = inFence ? null : SOLUTION_HEADING.exec(line);
-    if (s) {
-      skipLevel = s[1].length;
-      out.push(notice);
-      continue;
-    }
-    out.push(line);
-  }
-  return out.join('\n');
-}
-
-// "2026-12-08 19:00" (or a YAML date) read as Europe/Berlin wall-clock time.
-function berlinTime(v) {
-  let y, mo, d, hh = 0, mi = 0;
-  if (v instanceof Date) {
-    [y, mo, d, hh, mi] = [v.getUTCFullYear(), v.getUTCMonth() + 1, v.getUTCDate(), v.getUTCHours(), v.getUTCMinutes()];
-  } else {
-    const m = /^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{1,2}):(\d{2}))?/.exec(String(v).trim());
-    if (!m) return null;
-    [y, mo, d, hh, mi] = [m[1], m[2], m[3], m[4] ?? 0, m[5] ?? 0].map(Number);
-  }
-  const guess = Date.UTC(y, mo - 1, d, hh, mi);
-  const parts = Object.fromEntries(
-    new Intl.DateTimeFormat('en-US', {
-      timeZone: 'Europe/Berlin', hourCycle: 'h23',
-      year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric',
-    }).formatToParts(new Date(guess)).map((p) => [p.type, p.value]),
-  );
-  const asBerlin = Date.UTC(+parts.year, +parts.month - 1, +parts.day, +parts.hour, +parts.minute);
-  return new Date(guess - (asBerlin - guess));
-}
-
 
 function walk(dir) {
   const out = [];

@@ -21,7 +21,6 @@ reaches students.
 | `order` | optional | number | **Sort position** inside the category (top → bottom). Notes without it sort last. |
 | `lektion` | optional | number | The **lesson number shown** as a small "Lektion N" label. This is display only — it does *not* affect sorting, and it is independent of the folder name. Leave it out to show no label. |
 | `listed` | optional | `false` | The page is published and reachable through links, but **not shown in its category list**. Use it for sub-pages, e.g. the single cards of a teaching aid. |
-| `solutions` | optional | `"2026-12-08 19:00"` | Hides every **Lösung** section until that time (Berlin time); students see "Die Lösung erscheint nach der Lektion" instead. The site rebuilds every evening around 19:05, so the solutions appear on their own. Always quote the value. |
 
 ### The sections (in nav order)
 
@@ -93,6 +92,7 @@ lektion: 15
 - **Definitions** `Term :: Meaning` → the `::` is styled as a separator.
 - **Math** `$a + b$` and `$$ … $$` (rendered with KaTeX).
 - Tables, bold/italic, lists, blockquotes, emoji, and Arabic (RTL) all render normally.
+- **Solutions**: a heading `Lösung` (any level, usually `##### Lösung`) and everything under it, up to the next heading of the same or a higher level, is hidden by default. Students can show solutions with the "Lösungen anzeigen" button in the settings panel (remembered per browser).
 
 ## 3. Custom syntax (for PDF layout)
 

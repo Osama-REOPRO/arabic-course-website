@@ -4,10 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  # Rebuild every evening so solutions hidden with `solutions:` appear after class.
-  # 17:05 and 18:05 UTC = 19:05 Berlin in summer and in winter.
-  schedule:
-    - cron: '5 17,18 * * *'
 
 permissions:
   contents: read

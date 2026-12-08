@@ -39,6 +39,9 @@ const UI = {
   light: 'Hell',
   dark: 'Dunkel',
   reset: 'Zurücksetzen',
+  solutions: 'Lösungen',
+  solutionsShow: 'Lösungen anzeigen',
+  solutionsHide: 'Lösungen ausblenden',
   emptyCategory: 'Hier sind noch keine Seiten.',
   script: 'Schrift',
   scriptBoth: 'Beides',
@@ -47,7 +50,7 @@ const UI = {
 };
 
 // --- persisted settings ------------------------------------------------------
-const DEFAULT_SETTINGS = { font: 'sans', size: 18, spacing: 1.65, width: 760, theme: 'light' };
+const DEFAULT_SETTINGS = { font: 'sans', size: 18, spacing: 1.65, width: 760, theme: 'light', solutions: false };
 const FONT_STACKS = {
   sans: "system-ui, 'Segoe UI', Roboto, Helvetica, Arial, 'Noto Sans Arabic', 'Segoe UI Arabic', sans-serif",
   serif: "Georgia, Cambria, 'Times New Roman', 'Noto Naskh Arabic', 'Amiri', serif",
@@ -185,6 +188,7 @@ function renderNote(route) {
   const body = document.createElement('div');
   body.className = 'note-body';
   body.innerHTML = page.html;
+  markSolutions(body);
   // Pages that mark transliteration (.lat) and Arabic script (.ar) get a
   // script switch: both / Latin only / Arabic only (remembered per viewer).
   if (body.querySelector('.lat, .ar')) article.appendChild(makeScriptToggle(article));
@@ -218,6 +222,27 @@ function makeScriptToggle(article) {
   return wrap;
 }
 
+// Every "Lösung" heading and what follows it (up to the next heading of the
+// same or a higher level) goes into a .solution box. The boxes are hidden
+// unless the viewer turns solutions on in the settings panel.
+function markSolutions(body) {
+  const headings = [...body.querySelectorAll('h1, h2, h3, h4, h5, h6')]
+    .filter((h) => /^\s*Lösung\b/.test(h.textContent));
+  for (const h of headings) {
+    const level = Number(h.tagName[1]);
+    const box = document.createElement('div');
+    box.className = 'solution';
+    h.before(box);
+    let node = box.nextSibling;
+    while (node) {
+      if (node !== h && /^H[1-6]$/.test(node.nodeName) && Number(node.nodeName[1]) <= level) break;
+      const next = node.nextSibling;
+      box.appendChild(node);
+      node = next;
+    }
+  }
+}
+
 function swap(node) {
   el.app.replaceChildren(node);
 }
@@ -230,6 +255,7 @@ function applySettings() {
   root.style.setProperty('--reading-lh', settings.spacing);
   root.style.setProperty('--reading-width', settings.width + 'px');
   root.dataset.theme = settings.theme;
+  root.dataset.solutions = settings.solutions ? 'shown' : 'hidden';
 }
 
 function toggleSettings() {
@@ -256,6 +282,19 @@ function buildSettingsPanel() {
   panel.appendChild(makeSelect(UI.theme, settings.theme, [
     ['light', UI.light], ['dark', UI.dark],
   ], (v) => { settings.theme = v; commit(); }));
+
+  const sol = document.createElement('button');
+  sol.type = 'button';
+  sol.className = 'reset-btn solutions-btn';
+  sol.setAttribute('aria-pressed', String(settings.solutions));
+  sol.textContent = settings.solutions ? UI.solutionsHide : UI.solutionsShow;
+  sol.addEventListener('click', () => {
+    settings.solutions = !settings.solutions;
+    sol.setAttribute('aria-pressed', String(settings.solutions));
+    sol.textContent = settings.solutions ? UI.solutionsHide : UI.solutionsShow;
+    commit();
+  });
+  panel.appendChild(makeField(UI.solutions, sol));
 
   const reset = document.createElement('button');
   reset.type = 'button';

@@ -5,7 +5,6 @@ category: exercises
 group:
 order: 27
 lektion: 29
-solutions: "2026-12-08 19:00"
 ---
 Übungen zu Lektion 29. Erklärung: [[Explanation - fe3el|fe3el]]
 

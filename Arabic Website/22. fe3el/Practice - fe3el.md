@@ -364,7 +364,126 @@ ba3d el-dars 3amalnaa el-waZiifet, w t3ebnaa kthiir.
 7. la2, kaan ghalaT.
 	- لأ، كان غلط.
 
-# 8. unterwegs: Wähle die richtige Form
+# 8. fe3el + kaan: Wähle das richtige Wort
+Setzt das richtige Wort ein: kaan, Saar, Dall, lessaa oder maa 3aad, in der richtigen Form. Der deutsche Satz hilft euch.
+1. 2anaa ....... Taaleb, ba3deen Sert 2estaadh.
+	- أنا ....... طالب، بعدين صرت إستاذ.
+	- Ich war Schüler, dann wurde ich Lehrer.
+2. el-jawaab kaan ghalaT, bass ba3deen ....... Sa77.
+	- الجواب كان غلط، بس بعدين ....... صح.
+	- Die Antwort war falsch, aber dann wurde sie richtig.
+3. saamii te3eb, bass ....... bil-dars.
+	- سامي تعب، بس ....... بالدرس.
+	- Sami wurde müde, aber er blieb in der Lektion.
+4. fhemt el-dars, bass ....... fii su2aal.
+	- فْهِمْت الدرس، بس ....... في سؤال.
+	- Ich verstand die Lektion, aber es gibt noch eine Frage.
+5. kaan fii waZiifet, bass halla2 ....... fii waZiifet.
+	- كان في وظيفة، بس هلأ ....... في وظيفة.
+	- Es gab eine Hausaufgabe, aber jetzt gibt es keine Hausaufgabe mehr.
+6. 2u5tii ....... Taalbet, w halla2 lessaat'haa Taalbet.
+	- أختي ....... طالبة، وهلأ لساتها طالبة.
+	- Meine Schwester war Schülerin, und jetzt ist sie immer noch Schülerin.
+7. ni7naa t3ebnaa, bass ....... bil-madraset.
+	- نحنا تعبنا، بس ....... بالمدرسة.
+	- Wir wurden müde, aber wir blieben in der Schule.
+8. 2intuu ....... bil-dars mbaare7?
+	- إنتو ....... بالدرس مبارح؟
+	- Wart ihr gestern in der Lektion?
+9. hinnen ....... bil-madraset, bass maa sem3uu el-2estaadh.
+	- هنن ....... بالمدرسة، بس ما سمعوا الإستاذ.
+	- Sie waren in der Schule, aber sie hörten den Lehrer nicht.
+10. 2anaa t3ebt w ....... bil-beet.
+	- أنا تْعِبْت و....... بالبيت.
+	- Ich wurde müde und blieb zu Hause.
+11. saamii ....... Taaleb? – 2ee, lessaatoh Taaleb.
+	- سامي ....... طالب؟ – إي، لساته طالب.
+	- Ist Sami immer noch Schüler? – Ja, er ist immer noch Schüler.
+12. 2abii kaan muhandes, bass halla2 ....... muhandes.
+	- أبي كان مهندس، بس هلأ ....... مهندس.
+	- Mein Vater war Ingenieur, aber jetzt ist er kein Ingenieur mehr.
+
+##### Lösung
+1. 2anaa **kent** Taaleb, ba3deen Sert 2estaadh.
+	- أنا كنت طالب، بعدين صرت إستاذ.
+2. el-jawaab kaan ghalaT, bass ba3deen **Saar** Sa77.
+	- الجواب كان غلط، بس بعدين صار صح.
+3. saamii te3eb, bass **Dall** bil-dars.
+	- سامي تعب، بس ضل بالدرس.
+4. fhemt el-dars, bass **lessaa** fii su2aal.
+	- فْهِمْت الدرس، بس لسا في سؤال.
+5. kaan fii waZiifet, bass halla2 **maa 3aad** fii waZiifet.
+	- كان في وظيفة، بس هلأ ما عاد في وظيفة.
+6. 2u5tii **kaanett** Taalbet, w halla2 lessaat'haa Taalbet.
+	- أختي كانت طالبة، وهلأ لساتها طالبة.
+7. ni7naa t3ebnaa, bass **Dalleenaa** bil-madraset.
+	- نحنا تعبنا، بس ضلّينا بالمدرسة.
+8. 2intuu **kentuu** bil-dars mbaare7?
+	- إنتو كنتوا بالدرس مبارح؟
+9. hinnen **kaanuu** bil-madraset, bass maa sem3uu el-2estaadh.
+	- هنن كانوا بالمدرسة، بس ما سمعوا الإستاذ.
+10. 2anaa t3ebt w **Dalleet** bil-beet.
+	- أنا تْعِبْت وضلّيت بالبيت.
+11. saamii **lessaatoh** Taaleb? – 2ee, lessaatoh Taaleb.
+	- سامي لساته طالب؟ – إي، لساته طالب.
+12. 2abii kaan muhandes, bass halla2 **maa 3aad** muhandes.
+	- أبي كان مهندس، بس هلأ ما عاد مهندس.
+
+# 9. fe3el + kaan: Schreib es auf Arabisch
+Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
+1. Ich verstand die Frage nicht, und die Antwort war falsch.
+2. Laila wusste die Bedeutung des Wortes, dann wurde die Antwort richtig.
+3. Wir wurden von der Hausaufgabe müde, aber wir blieben in der Schule.
+4. Sami hörte den Lehrer, aber er verstand den Satz nicht.
+5. Mein Bruder war Schüler, dann wurde er Lehrer, und jetzt ist er immer noch Lehrer.
+6. Es gibt keine Hausaufgabe mehr, aber es gibt noch eine Frage.
+7. Gestern war ich in der Lektion, aber ich hörte nichts.
+8. Wusstet ihr die Antwort? – Nein, wir wussten die Antwort nicht.
+
+##### Lösung
+1. maa fhemt el-su2aal, w el-jawaab kaan ghalaT.
+	- ما فْهِمْت السؤال، والجواب كان غلط.
+2. laylaa 3erfett ma3naa el-kelmet, ba3deen el-jawaab Saar Sa77.
+	- ليلى عِرْفِت معنى الكلمة، بعدين الجواب صار صح.
+3. t3ebnaa min el-waZiifet, bass Dalleenaa bil-madraset.
+	- تعبنا من الوظيفة، بس ضلّينا بالمدرسة.
+4. saamii seme3 el-2estaadh, bass maa fehem el-jumlet.
+	- سامي سمع الإستاذ، بس ما فهم الجملة.
+5. 2a5ii kaan Taaleb, ba3deen Saar 2estaadh, w halla2 lessaatoh 2estaadh.
+	- أخي كان طالب، بعدين صار إستاذ، وهلأ لساته إستاذ.
+6. maa 3aad fii waZiifet, bass lessaa fii su2aal.
+	- ما عاد في وظيفة، بس لسا في سؤال.
+7. mbaare7 kent bil-dars, bass maa sme3t shii.
+	- مبارح كنت بالدرس، بس ما سْمِعْت شي.
+8. 3reftuu el-jawaab? – la2, maa 3refnaa el-jawaab.
+	- عرفتوا الجواب؟ – لأ، ما عرفنا الجواب.
+
+# 10. fe3el + kaan: Partnerübung: früher, dann, jetzt
+**So funktioniert es:**
+- **Partner A** liest die Stichwörter vor: früher → dann → jetzt.
+- **Partner B** erzählt es in einem Satz: kaan … ba3deen Saar … w halla2 lessaa / maa 3aad …
+- Partner A prüft mit der Lösung. Tauscht die Rollen nach jedem Satz.
+
+1. **A:** Mein Bruder: Schüler → Lehrer → immer noch Lehrer
+	- **B:** 2a5ii kaan Taaleb, ba3deen Saar 2estaadh, w halla2 lessaatoh 2estaadh.
+		- أخي كان طالب، بعدين صار إستاذ، وهلأ لساته إستاذ.
+2. **A:** Laila: Schülerin → Ingenieurin → keine Ingenieurin mehr
+	- **B:** laylaa kaanett Taalbet, ba3deen Saarett muhandiset, w halla2 maa 3aadett muhandiset.
+		- ليلى كانت طالبة، بعدين صارت مهندسة، وهلأ ما عادت مهندسة.
+3. **A:** ich: Schüler → Ingenieur → immer noch Ingenieur
+	- **B:** kent Taaleb, ba3deen Sert muhandes, w halla2 lessaatii muhandes.
+		- كنت طالب، بعدين صرت مهندس، وهلأ لساتي مهندس.
+4. **A:** die Antwort: falsch → richtig → immer noch richtig
+	- **B:** el-jawaab kaan ghalaT, ba3deen Saar Sa77, w halla2 lessaatoh Sa77.
+		- الجواب كان غلط، بعدين صار صح، وهلأ لساته صح.
+5. **A:** es gab eine Hausaufgabe → jetzt keine Hausaufgabe mehr
+	- **B:** kaan fii waZiifet, w halla2 maa 3aad fii waZiifet.
+		- كان في وظيفة، وهلأ ما عاد في وظيفة.
+6. **A:** Sami: müde → blieb in der Lektion → verstand den Satz
+	- **B:** saamii te3eb, bass Dall bil-dars, w fehem el-jumlet.
+		- سامي تعب، بس ضل بالدرس، وفهم الجملة.
+
+# 11. unterwegs: Wähle die richtige Form
 1. 2anaa (rkebt / rekbett) bil-baaS.
 	- أنا (رْكِبْت / رِكْبِت) بالباص.
 2. 2u5tii (nzelt / nezlett) min el-serviis.
@@ -416,7 +535,7 @@ ba3d el-dars 3amalnaa el-waZiifet, w t3ebnaa kthiir.
 12. ni7naa maa **fhemnaa** el-Tariiq.
 	- نحنا ما فهمنا الطريق.
 
-# 9. unterwegs: Füll die Lücken
+# 12. unterwegs: Füll die Lücken
 Setzt das Verb in Klammern in die richtige Form.
 1. 2anaa ....... bil-serviis. (rekeb)
 	- أنا ....... بالسرفيس.
@@ -461,7 +580,7 @@ Setzt das Verb in Klammern in die richtige Form.
 10. 2anaa maa **fhemt** el-Tariiq.
 	- أنا ما فْهِمْت الطريق.
 
-# 10. unterwegs: bi-, min oder 3a-?
+# 13. unterwegs: bi-, min oder 3a-?
 Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 1. rkebnaa (bil-qiTaar / min el-qiTaar).
 	- ركبنا (بالقطار / من القطار).
@@ -490,7 +609,7 @@ Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 6. el-Tayyaarat weSlett **3al-maTaar**.
 	- الطيارة وِصْلِت عالمطار.
 
-# 11. unterwegs: Schreib es auf Arabisch
+# 14. unterwegs: Schreib es auf Arabisch
 Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 1. Gestern stieg ich in den Bus und kam am Bahnhof an.
 2. Meine Schwester stieg vor dem Haus aus dem Taxi.
@@ -519,7 +638,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 8. 2abii seme3 el-qiTaar w Tele3 min el-beet.
 	- أبي سمع القطار وطلع من البيت.
 
-# 12. unterwegs: Partnerübung
+# 15. unterwegs: Partnerübung
 **So funktioniert es:**
 - **Partner A** liest den deutschen Satz vor.
 - **Partner B** sagt ihn auf Syrisch-Arabisch.
@@ -577,7 +696,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- **B:** el-wlaad maa weSluu.
 		- الولاد ما وصلوا.
 
-# 13. unterwegs: Frag und antworte
+# 16. unterwegs: Frag und antworte
 Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
 1. rkebt bil-baaS el-yoom?
 	- رْكِبْت بالباص اليوم؟
@@ -615,7 +734,7 @@ Beispielantworten:
 8. 2ee, rekbuu bil-baaS. / la2, rekbuu bil-taaksii.
 	- إي، ركبوا بالباص. / لأ، ركبوا بالتاكسي.
 
-# 14. unterwegs: Lesen: nach Damaskus
+# 17. unterwegs: Lesen: nach Damaskus
 **So funktioniert es:**
 1. Lest die Geschichte allein. Es gibt keine Übersetzung: Versucht, sie selbst zu verstehen.
 2. Unterstreicht jedes Wort, das ihr nicht versteht.

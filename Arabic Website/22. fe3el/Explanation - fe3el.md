@@ -138,6 +138,9 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 > - [[Practice - fe3el#5. fe3el: Partnerübung|Übung 5: fe3el: Partnerübung]]
 > - [[Practice - fe3el#6. fe3el: Frag und antworte|Übung 6: fe3el: Frag und antworte]]
 > - [[Practice - fe3el#7. fe3el: Lesen: im Unterricht|Übung 7: fe3el: Lesen: im Unterricht]]
+> - [[Practice - fe3el#8. fe3el + kaan: Wähle das richtige Wort|Übung 8: fe3el + kaan: Wähle das richtige Wort]]
+> - [[Practice - fe3el#9. fe3el + kaan: Schreib es auf Arabisch|Übung 9: fe3el + kaan: Schreib es auf Arabisch]]
+> - [[Practice - fe3el#10. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 10: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
 
 > [!info] Extra: Falsches Muster? Kein Problem.
 > Wenn ihr „sharab“ statt shereb sagt, versteht euch jeder. Es klingt nur weniger damaszenisch.
@@ -213,10 +216,10 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 	- Das Flugzeug kam vor kurzem an.
 
 > [!tip] Jetzt üben
-> - [[Practice - fe3el#8. unterwegs: Wähle die richtige Form|Übung 8: unterwegs: Wähle die richtige Form]]
-> - [[Practice - fe3el#9. unterwegs: Füll die Lücken|Übung 9: unterwegs: Füll die Lücken]]
-> - [[Practice - fe3el#10. unterwegs: bi-, min oder 3a-?|Übung 10: unterwegs: bi-, min oder 3a-?]]
-> - [[Practice - fe3el#11. unterwegs: Schreib es auf Arabisch|Übung 11: unterwegs: Schreib es auf Arabisch]]
-> - [[Practice - fe3el#12. unterwegs: Partnerübung|Übung 12: unterwegs: Partnerübung]]
-> - [[Practice - fe3el#13. unterwegs: Frag und antworte|Übung 13: unterwegs: Frag und antworte]]
-> - [[Practice - fe3el#14. unterwegs: Lesen: nach Damaskus|Übung 14: unterwegs: Lesen: nach Damaskus]]
+> - [[Practice - fe3el#11. unterwegs: Wähle die richtige Form|Übung 11: unterwegs: Wähle die richtige Form]]
+> - [[Practice - fe3el#12. unterwegs: Füll die Lücken|Übung 12: unterwegs: Füll die Lücken]]
+> - [[Practice - fe3el#13. unterwegs: bi-, min oder 3a-?|Übung 13: unterwegs: bi-, min oder 3a-?]]
+> - [[Practice - fe3el#14. unterwegs: Schreib es auf Arabisch|Übung 14: unterwegs: Schreib es auf Arabisch]]
+> - [[Practice - fe3el#15. unterwegs: Partnerübung|Übung 15: unterwegs: Partnerübung]]
+> - [[Practice - fe3el#16. unterwegs: Frag und antworte|Übung 16: unterwegs: Frag und antworte]]
+> - [[Practice - fe3el#17. unterwegs: Lesen: nach Damaskus|Übung 17: unterwegs: Lesen: nach Damaskus]]

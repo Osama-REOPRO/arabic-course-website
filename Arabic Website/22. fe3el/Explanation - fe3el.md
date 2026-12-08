@@ -60,6 +60,49 @@ Auch gut zu wissen:
 
 Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3ett, t3ebt / te3bett.
 
+## Wörter für den Unterricht
+- **dars** = die Lektion
+	- درس
+- **su2aal** = die Frage
+	- سؤال
+- **jawaab** = die Antwort
+	- جواب
+- **kelmet** = das Wort
+	- كلمة
+- **jumlet** = der Satz
+	- جملة
+- **ma3naa** = die Bedeutung
+	- معنى
+- **2estaadh** = der Lehrer
+	- إستاذ
+- **Taaleb / Taalbet** = der Schüler / die Schülerin
+	- طالب / طالبة
+- **ktaab** = das Buch
+	- كتاب
+- **daftar** = das Heft
+	- دفتر
+- **qalam** = der Stift
+	- قلم
+- **waZiifet** = die Hausaufgabe
+	- وظيفة
+- **lughat** = die Sprache
+	- لغة
+- **Sa77** = richtig
+	- صح
+- **ghalaT** = falsch
+	- غلط
+
+##### Beispiele
+- shuu ma3naa el-kelmet?
+	- شو معنى الكلمة؟
+	- Was bedeutet das Wort?
+- el-jawaab Sa77.
+	- الجواب صح.
+	- Die Antwort ist richtig.
+- el-jumlet ghalaT.
+	- الجملة غلط.
+	- Der Satz ist falsch.
+
 ## Vier fe3el-Verben
 - **fehem** = er verstand
 	- فهم

@@ -28,33 +28,6 @@ Wenn ihr ein neues Verb lernt, lernt ihr seine Vergangenheit, die „er“-Form:
 
 Damit wisst ihr, welche Vokale ihr für jede Person benutzt. Das lernen wir heute.
 
-## Vier fe3el-Verben
-- **fehem** = er verstand
-	- فهم
-- **3eref** = er wusste, er erfuhr
-	- عرف
-- **seme3** = er hörte
-	- سمع
-- **te3eb** = er wurde müde
-	- تعب
-
-##### Beispiele
-- fhemtuu?
-	- فهمتوا؟
-	- Habt ihr verstanden?
-- 2ee, fhemnaa.
-	- إي، فهمنا.
-	- Ja, wir haben verstanden.
-- laylaa 3erfett el-jawaab.
-	- ليلى عِرْفِت الجواب.
-	- Laila wusste die Antwort.
-- sme3t el-su2aal?
-	- سْمِعْت السؤال؟
-	- Hast du die Frage gehört?
-- mbaare7 t3ebt kthiir.
-	- مبارح تْعِبْت كتير.
-	- Gestern wurde ich sehr müde.
-
 ## fa3al und fe3el nebeneinander
 Im Vergleich mit katab ändern sich bei lebes zwei Dinge:
 - **a wird zu e:** katab → lebes, katbett → lebsett
@@ -86,6 +59,34 @@ Auch gut zu wissen:
 | **هنن** | كتبوا | لبسوا |
 
 Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3ett, t3ebt / te3bett.
+
+## Vier fe3el-Verben
+- **fehem** = er verstand
+	- فهم
+- **3eref** = er wusste, er erfuhr
+	- عرف
+- **seme3** = er hörte
+	- سمع
+- **te3eb** = er wurde müde
+	- تعب
+
+##### Beispiele
+- fhemtuu?
+	- فهمتوا؟
+	- Habt ihr verstanden?
+- 2ee, fhemnaa.
+	- إي، فهمنا.
+	- Ja, wir haben verstanden.
+- laylaa 3erfett el-jawaab.
+	- ليلى عِرْفِت الجواب.
+	- Laila wusste die Antwort.
+- sme3t el-su2aal?
+	- سْمِعْت السؤال؟
+	- Hast du die Frage gehört?
+- mbaare7 t3ebt kthiir.
+	- مبارح تْعِبْت كتير.
+	- Gestern wurde ich sehr müde.
+
 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el#1. fe3el: Wähle die richtige Form|Übung 1: fe3el: Wähle die richtige Form]]

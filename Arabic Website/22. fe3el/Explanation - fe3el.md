@@ -48,11 +48,11 @@ Damit wisst ihr, welche Vokale ihr für jede Person benutzt. Das lernen wir heut
 - laylaa 3erfett el-jawaab.
 	- ليلى عِرْفِت الجواب.
 	- Laila wusste die Antwort.
-- sme3ett el-su2aal?
-	- سْمِعِت السؤال؟
+- sme3t el-su2aal?
+	- سْمِعْت السؤال؟
 	- Hast du die Frage gehört?
-- mbaare7 t3ebett kthiir.
-	- مبارح تْعِبِت كتير.
+- mbaare7 t3ebt kthiir.
+	- مبارح تْعِبْت كتير.
 	- Gestern wurde ich sehr müde.
 
 ## fa3al und fe3el nebeneinander
@@ -61,13 +61,12 @@ Im Vergleich mit katab ändern sich bei lebes zwei Dinge:
 - **in vielen Formen fällt der erste Vokal weg:** katabtii → lbestii, katabnaa → lbesnaa, katabtuu → lbestuu
 
 Auch gut zu wissen:
-- **2anaa, 2inte:** -ett statt -t: katabt → lbesett
 - **hinnen:** Der zweite Vokal fällt weg: katabuu → lebsuu
 
 | | katab (fa3al) | lebes (fe3el) | Deutsch |
 | --- | --- | --- | --- |
-| **2anaa** | katabt | lbesett | ich schrieb / zog an |
-| **2inte** | katabt | lbesett | du schriebst / zogst an (m.) |
+| **2anaa** | katabt | lbest | ich schrieb / zog an |
+| **2inte** | katabt | lbest | du schriebst / zogst an (m.) |
 | **2intii** | katabtii | lbestii | du schriebst / zogst an (f.) |
 | **huwwe** | katab | lebes | er schrieb / zog an |
 | **hiyye** | katbett | lebsett | sie schrieb / zog an |
@@ -77,8 +76,8 @@ Auch gut zu wissen:
 
 | | كتب | لبس |
 | --- | --- | --- |
-| **أنا** | كَتَبْت | لْبِسِت |
-| **إنت** | كَتَبْت | لْبِسِت |
+| **أنا** | كَتَبْت | لْبِسْت |
+| **إنت** | كَتَبْت | لْبِسْت |
 | **إنتي** | كتبتي | لبستي |
 | **هو** | كتب | لبس |
 | **هي** | كَتْبِت | لِبْسِت |
@@ -86,7 +85,7 @@ Auch gut zu wissen:
 | **إنتو** | كتبتوا | لبستوا |
 | **هنن** | كتبوا | لبسوا |
 
-Diese vier funktionieren genauso: fhemett / fehmett, 3refett / 3erfett, sme3ett / sem3ett, t3ebett / te3bett.
+Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3ett, t3ebt / te3bett.
 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el#1. fe3el: Wähle die richtige Form|Übung 1: fe3el: Wähle die richtige Form]]
@@ -140,25 +139,25 @@ Diese vier funktionieren genauso: fhemett / fehmett, 3refett / 3erfett, sme3ett 
 
 ## So sagt man es
 ### rekeb bi-
-- rkebett bil-baaS.
-	- رْكِبِت بالباص.
+- rkebt bil-baaS.
+	- رْكِبْت بالباص.
 	- Ich stieg in den Bus.
 ### nezel min
-- nzelett min el-baaS.
-	- نْزِلِت من الباص.
+- nzelt min el-baaS.
+	- نْزِلْت من الباص.
 	- Ich stieg aus dem Bus.
 ### Tele3 min
-- Tle3ett min el-beet.
-	- طْلِعِت من البيت.
+- Tle3t min el-beet.
+	- طْلِعْت من البيت.
 	- Ich ging aus dem Haus.
 ### weSel 3a-
-- wSelett 3al-maTaar.
-	- وْصِلِت عالمطار.
+- wSelt 3al-maTaar.
+	- وْصِلْت عالمطار.
 	- Ich kam am Flughafen an.
 
 ##### Beispiele
-- mbaare7 Tle3ett min el-beet w rkebett bil-serviis.
-	- مبارح طْلِعِت من البيت ورْكِبِت بالسرفيس.
+- mbaare7 Tle3t min el-beet w rkebt bil-serviis.
+	- مبارح طْلِعْت من البيت ورْكِبْت بالسرفيس.
 	- Gestern ging ich aus dem Haus und stieg in den Minibus.
 - 2u5tii rekbett bil-qiTaar, w weSlett 3a-dimashq bil-masaa.
 	- أختي رِكْبِت بالقطار، ووِصْلِت عدمشق بالمسا.

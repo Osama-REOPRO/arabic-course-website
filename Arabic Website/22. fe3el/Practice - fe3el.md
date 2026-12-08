@@ -9,10 +9,10 @@ lektion: 29
 Übungen zu Lektion 29. Erklärung: [[Explanation - fe3el|fe3el]]
 
 # 1. fe3el: Wähle die richtige Form
-1. 2anaa (fhemett / fehmett) el-dars.
-	- أنا (فْهِمِت / فِهْمِت) الدرس.
-2. laylaa (3refett / 3erfett) el-jawaab.
-	- ليلى (عْرِفِت / عِرْفِت) الجواب.
+1. 2anaa (fhemt / fehmett) el-dars.
+	- أنا (فْهِمْت / فِهْمِت) الدرس.
+2. laylaa (3reft / 3erfett) el-jawaab.
+	- ليلى (عْرِفْت / عِرْفِت) الجواب.
 3. 2intii (sme3tii / sem3ett) el-su2aal?
 	- إنتي (سمعتي / سِمْعِت) السؤال؟
 4. el-2estaadh (te3buu / te3eb) kthiir.
@@ -21,14 +21,14 @@ lektion: 29
 	- الولاد (فهموا / فهمنا) الدرس.
 6. ni7naa (3erfuu / 3refnaa) el-jawaab.
 	- نحنا (عرفوا / عرفنا) الجواب.
-7. 2inte (sme3ett / sem3ett) el-2estaadh?
-	- إنت (سْمِعِت / سِمْعِت) الإستاذ؟
-8. 2u5tii (t3ebett / te3bett) ba3d el-dars.
-	- أختي (تْعِبِت / تِعْبِت) بعد الدرس.
+7. 2inte (sme3t / sem3ett) el-2estaadh?
+	- إنت (سْمِعْت / سِمْعِت) الإستاذ؟
+8. 2u5tii (t3ebt / te3bett) ba3d el-dars.
+	- أختي (تْعِبْت / تِعْبِت) بعد الدرس.
 9. 2intuu (fhemtuu / fehmuu) el-su2aal?
 	- إنتو (فهمتوا / فهموا) السؤال؟
-10. 2anaa maa (3eref / 3refett) el-jawaab.
-	- أنا ما (عرف / عْرِفِت) الجواب.
+10. 2anaa maa (3eref / 3reft) el-jawaab.
+	- أنا ما (عرف / عْرِفْت) الجواب.
 11. saamii (seme3 / sem3uu) el-su2aal.
 	- سامي (سمع / سمعوا) السؤال.
 12. hinnen (t3ebnaa / te3buu) bil-madraset.
@@ -37,14 +37,14 @@ lektion: 29
 	- نحنا (سمعنا / سمعوا) الإستاذ.
 14. 2intii (3erfett / 3reftii) 2ismoh?
 	- إنتي (عِرْفِت / عرفتي) اسمه؟
-15. 2ummii (fehmett / fhemett) el-risaalet.
-	- أمي (فِهْمِت / فْهِمِت) الرسالة.
+15. 2ummii (fehmett / fhemt) el-risaalet.
+	- أمي (فِهْمِت / فْهِمْت) الرسالة.
 16. 2intuu (te3buu / t3ebtuu)?
 	- إنتو (تعبوا / تعبتوا)؟
 
 ##### Lösung
-1. 2anaa **fhemett** el-dars.
-	- أنا فْهِمِت الدرس.
+1. 2anaa **fhemt** el-dars.
+	- أنا فْهِمْت الدرس.
 2. laylaa **3erfett** el-jawaab.
 	- ليلى عِرْفِت الجواب.
 3. 2intii **sme3tii** el-su2aal?
@@ -55,14 +55,14 @@ lektion: 29
 	- الولاد فهموا الدرس.
 6. ni7naa **3refnaa** el-jawaab.
 	- نحنا عرفنا الجواب.
-7. 2inte **sme3ett** el-2estaadh?
-	- إنت سْمِعِت الإستاذ؟
+7. 2inte **sme3t** el-2estaadh?
+	- إنت سْمِعْت الإستاذ؟
 8. 2u5tii **te3bett** ba3d el-dars.
 	- أختي تِعْبِت بعد الدرس.
 9. 2intuu **fhemtuu** el-su2aal?
 	- إنتو فهمتوا السؤال؟
-10. 2anaa maa **3refett** el-jawaab.
-	- أنا ما عْرِفِت الجواب.
+10. 2anaa maa **3reft** el-jawaab.
+	- أنا ما عْرِفْت الجواب.
 11. saamii **seme3** el-su2aal.
 	- سامي سمع السؤال.
 12. hinnen **te3buu** bil-madraset.
@@ -100,8 +100,8 @@ Setzt das Verb in Klammern in die richtige Form.
 	- إنت ....... اسمها؟
 
 ##### Lösung
-1. 2anaa maa **fhemett** el-su2aal.
-	- أنا ما فْهِمِت السؤال.
+1. 2anaa maa **fhemt** el-su2aal.
+	- أنا ما فْهِمْت السؤال.
 2. laylaa **3erfett** el-jawaab.
 	- ليلى عِرْفِت الجواب.
 3. ni7naa **sme3naa** el-2estaadh.
@@ -114,12 +114,12 @@ Setzt das Verb in Klammern in die richtige Form.
 	- سامي ما عرف الجواب.
 7. 2intuu **sme3tuu** el-su2aal?
 	- إنتو سمعتوا السؤال؟
-8. 2anaa **t3ebett** kthiir el-yoom.
-	- أنا تْعِبِت كتير اليوم.
+8. 2anaa **t3ebt** kthiir el-yoom.
+	- أنا تْعِبْت كتير اليوم.
 9. hinnen **fehmuu** el-risaalet.
 	- هنن فهموا الرسالة.
-10. 2inte **3refett** 2ismhaa?
-	- إنت عْرِفِت اسمها؟
+10. 2inte **3reft** 2ismhaa?
+	- إنت عْرِفْت اسمها؟
 
 # 3. fa3al oder fe3el?
 ## a) Sortiert die Verben: fa3al oder fe3el?
@@ -155,27 +155,27 @@ Setzt das Verb in Klammern in die richtige Form.
 1. katab: hiyye **katbett**, 2anaa **katabt**
 	- كَتْبِت
 	- كَتَبْت
-2. fehem: hiyye **fehmett**, 2anaa **fhemett**
+2. fehem: hiyye **fehmett**, 2anaa **fhemt**
 	- فِهْمِت
-	- فْهِمِت
+	- فْهِمْت
 3. fata7: hiyye **fat7ett**, 2anaa **fata7t**
 	- فَتْحِت
 	- فَتَحْت
-4. 3eref: hiyye **3erfett**, 2anaa **3refett**
+4. 3eref: hiyye **3erfett**, 2anaa **3reft**
 	- عِرْفِت
-	- عْرِفِت
+	- عْرِفْت
 5. ghasal: hiyye **ghaslett**, 2anaa **ghasalt**
 	- غَسْلِت
 	- غَسَلْت
-6. seme3: hiyye **sem3ett**, 2anaa **sme3ett**
+6. seme3: hiyye **sem3ett**, 2anaa **sme3t**
 	- سِمْعِت
-	- سْمِعِت
+	- سْمِعْت
 7. Taba5: hiyye **Tab5ett**, 2anaa **Taba5t**
 	- طَبْخِت
 	- طَبَخْت
-8. te3eb: hiyye **te3bett**, 2anaa **t3ebett**
+8. te3eb: hiyye **te3bett**, 2anaa **t3ebt**
 	- تِعْبِت
-	- تْعِبِت
+	- تْعِبْت
 
 # 4. fe3el: Schreib es auf Arabisch
 Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
@@ -189,16 +189,16 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 8. Sami wurde müde.
 
 ##### Lösung
-1. fhemett el-dars.
-	- فْهِمِت الدرس.
+1. fhemt el-dars.
+	- فْهِمْت الدرس.
 2. laylaa 3erfett el-jawaab.
 	- ليلى عِرْفِت الجواب.
 3. sme3tuu el-su2aal?
 	- سمعتوا السؤال؟
 4. el-wlaad te3buu kthiir ba3d el-dars.
 	- الولاد تعبوا كتير بعد الدرس.
-5. maa 3refett 2ismoh.
-	- ما عْرِفِت اسمه.
+5. maa 3reft 2ismoh.
+	- ما عْرِفْت اسمه.
 6. fhemtii?
 	- فهمتي؟
 7. maa sme3naa el-2estaadh.
@@ -215,23 +215,23 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 
 ## Runde 1: ich und du
 1. **A:** Ich verstand.
-	- **B:** fhemett.
-		- فْهِمِت.
+	- **B:** fhemt.
+		- فْهِمْت.
 2. **A:** Hast du (m.) die Frage gehört?
-	- **B:** sme3ett el-su2aal?
-		- سْمِعِت السؤال؟
+	- **B:** sme3t el-su2aal?
+		- سْمِعْت السؤال؟
 3. **A:** Du (f.) wusstest die Antwort.
 	- **B:** 3reftii el-jawaab.
 		- عرفتي الجواب.
 4. **A:** Ich wurde sehr müde.
-	- **B:** t3ebett kthiir.
-		- تْعِبِت كتير.
+	- **B:** t3ebt kthiir.
+		- تْعِبْت كتير.
 5. **A:** Hast du (f.) verstanden?
 	- **B:** fhemtii?
 		- فهمتي؟
 6. **A:** Ich wusste die Antwort nicht.
-	- **B:** maa 3refett el-jawaab.
-		- ما عْرِفِت الجواب.
+	- **B:** maa 3reft el-jawaab.
+		- ما عْرِفْت الجواب.
 
 ## Runde 2: er und sie
 1. **A:** Er verstand die Lektion nicht.
@@ -277,8 +277,8 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
 1. fhemtuu el-dars?
 	- فهمتوا الدرس؟
-2. sme3ett el-su2aal?
-	- سْمِعِت السؤال؟
+2. sme3t el-su2aal?
+	- سْمِعْت السؤال؟
 3. 3reftii el-jawaab?
 	- عرفتي الجواب؟
 4. t3ebtuu?
@@ -287,8 +287,8 @@ Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „i
 	- مين عرف الجواب؟
 6. 2u5tak te3bett?
 	- أختك تِعْبِت؟
-7. shuu sme3ett?
-	- شو سْمِعِت؟
+7. shuu sme3t?
+	- شو سْمِعْت؟
 8. miin fehem el-risaalet?
 	- مين فهم الرسالة؟
 
@@ -296,18 +296,18 @@ Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „i
 Beispielantworten:
 1. 2ee, fhemnaa. / la2, maa fhemnaa.
 	- إي، فهمنا. / لأ، ما فهمنا.
-2. 2ee, sme3ett. / la2, maa sme3ett.
-	- إي، سْمِعِت. / لأ، ما سْمِعِت.
-3. 2ee, 3refett el-jawaab.
-	- إي، عْرِفِت الجواب.
+2. 2ee, sme3t. / la2, maa sme3t.
+	- إي، سْمِعْت. / لأ، ما سْمِعْت.
+3. 2ee, 3reft el-jawaab.
+	- إي، عْرِفْت الجواب.
 4. 2ee, t3ebnaa kthiir. / la2, maa t3ebnaa.
 	- إي، تعبنا كتير. / لأ، ما تعبنا.
 5. laylaa 3erfett el-jawaab.
 	- ليلى عِرْفِت الجواب.
 6. 2ee, te3bett.
 	- إي، تِعْبِت.
-7. sme3ett el-su2aal.
-	- سْمِعِت السؤال.
+7. sme3t el-su2aal.
+	- سْمِعْت السؤال.
 8. kariim fehem el-risaalet.
 	- كريم فهم الرسالة.
 
@@ -319,14 +319,14 @@ Beispielantworten:
 4. Beantwortet dann die Fragen.
 
 ## Geschichte: im Unterricht
-2anaa laylaa. mbaare7 kaan fii dars 3arabii bil-madraset. el-2estaadh katab su2aal. 2anaa 3refett el-jawaab, bass saamii maa 3eref el-jawaab.
+2anaa laylaa. mbaare7 kaan fii dars 3arabii bil-madraset. el-2estaadh katab su2aal. 2anaa 3reft el-jawaab, bass saamii maa 3eref el-jawaab.
 
 ba3deen el-2estaadh qara2 risaalet. ni7naa sme3naa el-risaalet, w fhemnaa el-risaalet. bass kariim maa seme3 shii, w maa fehem shii!
 
 ba3d el-dars t3ebnaa kthiir.
 
 ## القصة
-أنا ليلى. مبارح كان في درس عربي بالمدرسة. الإستاذ كتب سؤال. أنا عْرِفِت الجواب، بس سامي ما عرف الجواب.
+أنا ليلى. مبارح كان في درس عربي بالمدرسة. الإستاذ كتب سؤال. أنا عْرِفْت الجواب، بس سامي ما عرف الجواب.
 
 بعدين الإستاذ قرأ رسالة. نحنا سمعنا الرسالة، وفهمنا الرسالة. بس كريم ما سمع شي، وما فهم شي!
 
@@ -361,24 +361,24 @@ ba3d el-dars t3ebnaa kthiir.
 	- إي، تعبوا كتير.
 
 # 8. unterwegs: Wähle die richtige Form
-1. 2anaa (rkebett / rekbett) bil-baaS.
-	- أنا (رْكِبِت / رِكْبِت) بالباص.
-2. 2u5tii (nzelett / nezlett) min el-serviis.
-	- أختي (نْزِلِت / نِزْلِت) من السرفيس.
+1. 2anaa (rkebt / rekbett) bil-baaS.
+	- أنا (رْكِبْت / رِكْبِت) بالباص.
+2. 2u5tii (nzelt / nezlett) min el-serviis.
+	- أختي (نْزِلْت / نِزْلِت) من السرفيس.
 3. ni7naa (wSelnaa / weSluu) 3al-maTaar qabl shway.
 	- نحنا (وصلنا / وصلوا) عالمطار قبل شوي.
 4. el-wlaad (Tle3naa / Tel3uu) min el-madraset.
 	- الولاد (طلعنا / طلعوا) من المدرسة.
 5. 2intii (rkebtii / rekbett) bil-taaksii?
 	- إنتي (ركبتي / رِكْبِت) بالتاكسي؟
-6. el-Tayyaarat (wSelett / weSlett) mbaare7.
-	- الطيارة (وْصِلِت / وِصْلِت) مبارح.
+6. el-Tayyaarat (wSelt / weSlett) mbaare7.
+	- الطيارة (وْصِلْت / وِصْلِت) مبارح.
 7. 2intuu (nzeltuu / nezluu) qeddaam el-ma7aTTat?
 	- إنتو (نزلتوا / نزلوا) قدام المحطة؟
 8. 2abii (Tel3uu / Tele3) min el-maktab.
 	- أبي (طلعوا / طلع) من المكتب.
-9. 2anaa (t3ebett / te3bett) kthiir w maa Tle3ett.
-	- أنا (تْعِبِت / تِعْبِت) كتير وما طْلِعِت.
+9. 2anaa (t3ebt / te3bett) kthiir w maa Tle3t.
+	- أنا (تْعِبْت / تِعْبِت) كتير وما طْلِعْت.
 10. hinnen (rkebnaa / rekbuu) bil-qiTaar.
 	- هنن (ركبنا / ركبوا) بالقطار.
 11. saamii (3eref / 3erfuu) el-Tariiq.
@@ -387,8 +387,8 @@ ba3d el-dars t3ebnaa kthiir.
 	- نحنا ما (فهموا / فهمنا) الطريق.
 
 ##### Lösung
-1. 2anaa **rkebett** bil-baaS.
-	- أنا رْكِبِت بالباص.
+1. 2anaa **rkebt** bil-baaS.
+	- أنا رْكِبْت بالباص.
 2. 2u5tii **nezlett** min el-serviis.
 	- أختي نِزْلِت من السرفيس.
 3. ni7naa **wSelnaa** 3al-maTaar qabl shway.
@@ -403,8 +403,8 @@ ba3d el-dars t3ebnaa kthiir.
 	- إنتو نزلتوا قدام المحطة؟
 8. 2abii **Tele3** min el-maktab.
 	- أبي طلع من المكتب.
-9. 2anaa **t3ebett** kthiir w maa Tle3ett.
-	- أنا تْعِبِت كتير وما طْلِعِت.
+9. 2anaa **t3ebt** kthiir w maa Tle3t.
+	- أنا تْعِبْت كتير وما طْلِعْت.
 10. hinnen **rekbuu** bil-qiTaar.
 	- هنن ركبوا بالقطار.
 11. saamii **3eref** el-Tariiq.
@@ -436,8 +436,8 @@ Setzt das Verb in Klammern in die richtige Form.
 	- أنا ما ....... الطريق.
 
 ##### Lösung
-1. 2anaa **rkebett** bil-serviis.
-	- أنا رْكِبِت بالسرفيس.
+1. 2anaa **rkebt** bil-serviis.
+	- أنا رْكِبْت بالسرفيس.
 2. 2u5tii **nezlett** min el-baaS qeddaam el-madraset.
 	- أختي نِزْلِت من الباص قدام المدرسة.
 3. ni7naa **wSelnaa** 3al-maTaar bil-masaa.
@@ -454,8 +454,8 @@ Setzt das Verb in Klammern in die richtige Form.
 	- أبي طِلِع من البيت ورِكِب بالباص.
 9. el-Tayyaarat **weSlett** 3a-dimashq.
 	- الطيارة وِصْلِت عدمشق.
-10. 2anaa maa **fhemett** el-Tariiq.
-	- أنا ما فْهِمِت الطريق.
+10. 2anaa maa **fhemt** el-Tariiq.
+	- أنا ما فْهِمْت الطريق.
 
 # 10. unterwegs: bi-, min oder 3a-?
 Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
@@ -465,8 +465,8 @@ Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 	- نزلوا (بالتاكسي / من التاكسي).
 3. 2u5tii weSlett (3al-ma7aTTat / min el-ma7aTTat).
 	- أختي وِصْلِت (عالمحطة / من المحطة).
-4. Tle3ett (bil-beet / min el-beet).
-	- طْلِعِت (بالبيت / من البيت).
+4. Tle3t (bil-beet / min el-beet).
+	- طْلِعْت (بالبيت / من البيت).
 5. 2abii rekeb (bil-serviis / min el-serviis).
 	- أبي رِكِب (بالسرفيس / من السرفيس).
 6. el-Tayyaarat weSlett (min el-maTaar / 3al-maTaar).
@@ -479,8 +479,8 @@ Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 	- نزلوا من التاكسي.
 3. 2u5tii weSlett **3al-ma7aTTat**.
 	- أختي وِصْلِت عالمحطة.
-4. Tle3ett **min el-beet**.
-	- طْلِعِت من البيت.
+4. Tle3t **min el-beet**.
+	- طْلِعْت من البيت.
 5. 2abii rekeb **bil-serviis**.
 	- أبي رِكِب بالسرفيس.
 6. el-Tayyaarat weSlett **3al-maTaar**.
@@ -498,8 +498,8 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 8. Mein Vater hörte den Zug und ging aus dem Haus.
 
 ##### Lösung
-1. mbaare7 rkebett bil-baaS w wSelett 3a-ma7aTTet el-qiTaar.
-	- مبارح رْكِبِت بالباص ووْصِلِت عمحطة القطار.
+1. mbaare7 rkebt bil-baaS w wSelt 3a-ma7aTTet el-qiTaar.
+	- مبارح رْكِبْت بالباص ووْصِلْت عمحطة القطار.
 2. 2u5tii nezlett min el-taaksii qeddaam el-beet.
 	- أختي نِزْلِت من التاكسي قدام البيت.
 3. wSelnaa 3al-maTaar w t3ebnaa kthiir.
@@ -510,8 +510,8 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- ركبتي بالسرفيس؟
 6. el-wlaad nezluu min el-sayyaarat w maa 3erfuu el-Tariiq.
 	- الولاد نزلوا من السيارة وما عرفوا الطريق.
-7. maa fhemett el-Tariiq, ba3deen rkebett bil-taaksii.
-	- ما فْهِمِت الطريق، بعدين رْكِبِت بالتاكسي.
+7. maa fhemt el-Tariiq, ba3deen rkebt bil-taaksii.
+	- ما فْهِمْت الطريق، بعدين رْكِبْت بالتاكسي.
 8. 2abii seme3 el-qiTaar w Tele3 min el-beet.
 	- أبي سمع القطار وطلع من البيت.
 
@@ -524,20 +524,20 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 
 ## Runde 1: ich und du
 1. **A:** Ich stieg in den Zug.
-	- **B:** rkebett bil-qiTaar.
-		- رْكِبِت بالقطار.
+	- **B:** rkebt bil-qiTaar.
+		- رْكِبْت بالقطار.
 2. **A:** Bist du (m.) am Flughafen angekommen?
-	- **B:** wSelett 3al-maTaar?
-		- وْصِلِت عالمطار؟
+	- **B:** wSelt 3al-maTaar?
+		- وْصِلْت عالمطار؟
 3. **A:** Du (f.) stiegst aus dem Bus.
 	- **B:** nzeltii min el-baaS.
 		- نزلتي من الباص.
 4. **A:** Ich ging gestern nicht aus dem Haus.
-	- **B:** maa Tle3ett min el-beet mbaare7.
-		- ما طْلِعِت من البيت مبارح.
+	- **B:** maa Tle3t min el-beet mbaare7.
+		- ما طْلِعْت من البيت مبارح.
 5. **A:** Ich kam vor kurzem an.
-	- **B:** wSelett qabl shway.
-		- وْصِلِت قبل شوي.
+	- **B:** wSelt qabl shway.
+		- وْصِلْت قبل شوي.
 
 ## Runde 2: er und sie
 1. **A:** Er stieg in den Minibus.
@@ -575,10 +575,10 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 
 # 13. unterwegs: Frag und antworte
 Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
-1. rkebett bil-baaS el-yoom?
-	- رْكِبِت بالباص اليوم؟
-2. ween nzelett?
-	- وين نْزِلِت؟
+1. rkebt bil-baaS el-yoom?
+	- رْكِبْت بالباص اليوم؟
+2. ween nzelt?
+	- وين نْزِلْت؟
 3. Tle3tii min el-beet mbaare7?
 	- طلعتي من البيت مبارح؟
 4. 2u5tak weSlett?
@@ -594,20 +594,20 @@ Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „i
 
 ##### Lösung
 Beispielantworten:
-1. 2ee, rkebett bil-baaS. / la2, rkebett bil-serviis.
-	- إي، رْكِبِت بالباص. / لأ، رْكِبِت بالسرفيس.
-2. nzelett qeddaam el-madraset.
-	- نْزِلِت قدام المدرسة.
-3. 2ee, Tle3ett. / la2, maa Tle3ett.
-	- إي، طْلِعِت. / لأ، ما طْلِعِت.
+1. 2ee, rkebt bil-baaS. / la2, rkebt bil-serviis.
+	- إي، رْكِبْت بالباص. / لأ، رْكِبْت بالسرفيس.
+2. nzelt qeddaam el-madraset.
+	- نْزِلْت قدام المدرسة.
+3. 2ee, Tle3t. / la2, maa Tle3t.
+	- إي، طْلِعْت. / لأ، ما طْلِعْت.
 4. 2ee, weSlett qabl shway.
 	- إي، وِصْلِت قبل شوي.
 5. kariim weSel qabl shway.
 	- كريم وصل قبل شوي.
 6. 2ee, wSelnaa. / la2, maa wSelnaa.
 	- إي، وصلنا. / لأ، ما وصلنا.
-7. 2ee, 3refett el-Tariiq. / la2, maa 3refett.
-	- إي، عْرِفِت الطريق. / لأ، ما عْرِفِت.
+7. 2ee, 3reft el-Tariiq. / la2, maa 3reft.
+	- إي، عْرِفْت الطريق. / لأ، ما عْرِفْت.
 8. 2ee, rekbuu bil-baaS. / la2, rekbuu bil-taaksii.
 	- إي، ركبوا بالباص. / لأ، ركبوا بالتاكسي.
 
@@ -621,16 +621,16 @@ Beispielantworten:
 ## Geschichte: nach Damaskus
 2anaa saamii. mbaare7 bil-Sabaa7 2anaa w rfiiqii kariim Tle3naa min el-fenduq. rkebnaa bil-serviis, w nzelnaa qeddaam ma7aTTet el-qiTaar. ba3deen rkebnaa bil-qiTaar.
 
-bil-Tariiq t3ebett kthiir, bass kariim maa te3eb. el-qiTaar weSel 3a-dimashq bil-DHuhr, w Tle3naa min el-ma7aTTat.
+bil-Tariiq t3ebt kthiir, bass kariim maa te3eb. el-qiTaar weSel 3a-dimashq bil-DHuhr, w Tle3naa min el-ma7aTTat.
 
-kariim 3eref el-Tariiq, bass 2anaa maa fhemett shii! ba3deen rkebnaa bil-taaksii, w wSelnaa 3al-beet bil-masaa.
+kariim 3eref el-Tariiq, bass 2anaa maa fhemt shii! ba3deen rkebnaa bil-taaksii, w wSelnaa 3al-beet bil-masaa.
 
 ## القصة
 أنا سامي. مبارح بالصباح أنا ورفيقي كريم طلعنا من الفندق. ركبنا بالسرفيس، ونزلنا قدام محطة القطار. بعدين ركبنا بالقطار.
 
-بالطريق تْعِبِت كتير، بس كريم ما تعب. القطار وصل عدمشق بالظهر، وطلعنا من المحطة.
+بالطريق تْعِبْت كتير، بس كريم ما تعب. القطار وصل عدمشق بالظهر، وطلعنا من المحطة.
 
-كريم عرف الطريق، بس أنا ما فْهِمِت شي! بعدين ركبنا بالتاكسي، ووصلنا عالبيت بالمسا.
+كريم عرف الطريق، بس أنا ما فْهِمْت شي! بعدين ركبنا بالتاكسي، ووصلنا عالبيت بالمسا.
 
 ## Fragen
 1. miin Tele3 min el-fenduq?

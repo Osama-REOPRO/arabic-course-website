@@ -1,5 +1,5 @@
 ---
-publish: false
+publish: true
 title: "fe3el"
 category: exercises
 group:

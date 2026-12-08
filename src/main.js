@@ -193,11 +193,11 @@ function renderNote(route) {
   body.className = 'note-body';
   body.innerHTML = page.html;
   buildSolutionsPanel(article, body);
-  markArabicLines(article);
   // Pages that mark transliteration (.lat) and Arabic script (.ar) get a
   // script switch: both / Latin only / Arabic only (remembered per viewer).
   if (body.querySelector('.lat, .ar')) article.appendChild(makeScriptToggle(article));
   article.appendChild(body);
+  markArabicLines(article);
   swap(article);
 }
 

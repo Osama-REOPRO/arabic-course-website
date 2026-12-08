@@ -628,4 +628,4 @@ html[data-solutions='shown'].sol-collapsed .sol-tab {
 .box-card .card-head.tall { min-height: 190px; justify-content: center; }
 
 /* Arabic-only list lines: no bullet (Safari misplaces RTL list markers). */
-.note li.ar-line { list-style: none; }
+.note li.ar-line { display: block; list-style: none; }

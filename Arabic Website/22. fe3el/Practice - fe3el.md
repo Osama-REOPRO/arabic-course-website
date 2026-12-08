@@ -273,6 +273,26 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- **B:** el-wlaad maa sem3uu el-su2aal.
 		- الولاد ما سمعوا السؤال.
 
+## Runde 4: gemischt
+1. **A:** Ich verstand das Wort nicht.
+	- **B:** maa fhemt el-kelmet.
+		- ما فْهِمْت الكلمة.
+2. **A:** Habt ihr den Satz gehört?
+	- **B:** sme3tuu el-jumlet?
+		- سمعتوا الجملة؟
+3. **A:** Laila wusste die Bedeutung.
+	- **B:** laylaa 3erfett el-ma3naa.
+		- ليلى عِرْفِت المعنى.
+4. **A:** Wir wurden von der Hausaufgabe müde.
+	- **B:** t3ebnaa min el-waZiifet.
+		- تعبنا من الوظيفة.
+5. **A:** Hast du (f.) die Antwort gewusst?
+	- **B:** 3reftii el-jawaab?
+		- عرفتي الجواب؟
+6. **A:** Der Schüler verstand die Frage nicht.
+	- **B:** el-Taaleb maa fehem el-su2aal.
+		- الطالب ما فهم السؤال.
+
 # 6. fe3el: Frag und antworte
 Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
 1. fhemtuu el-dars?
@@ -695,6 +715,23 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 5. **A:** Die Kinder kamen nicht an.
 	- **B:** el-wlaad maa weSluu.
 		- الولاد ما وصلوا.
+
+## Runde 4: gemischt
+1. **A:** Ich stieg in den Bus und kam am Bahnhof an.
+	- **B:** rkebt bil-baaS w wSelt 3a-ma7aTTet el-qiTaar.
+		- رْكِبْت بالباص ووْصِلْت عمحطة القطار.
+2. **A:** Seid ihr aus dem Taxi gestiegen?
+	- **B:** nzeltuu min el-taaksii?
+		- نزلتوا من التاكسي؟
+3. **A:** Laila kam gestern am Flughafen an.
+	- **B:** laylaa weSlett 3al-maTaar mbaare7.
+		- ليلى وِصْلِت عالمطار مبارح.
+4. **A:** Wir gingen aus dem Hotel.
+	- **B:** Tle3naa min el-fenduq.
+		- طلعنا من الفندق.
+5. **A:** Die Kinder stiegen in den Zug.
+	- **B:** el-wlaad rekbuu bil-qiTaar.
+		- الولاد ركبوا بالقطار.
 
 # 16. unterwegs: Frag und antworte
 Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.

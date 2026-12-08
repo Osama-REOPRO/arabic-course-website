@@ -311,13 +311,17 @@ Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „i
 	- شو سْمِعْت؟
 8. miin fehem el-jumlet?
 	- مين فهم الجملة؟
+9. fhemtuu el-jumlet?
+	- فهمتوا الجملة؟
+10. 3reftii el-kelmet?
+	- عرفتي الكلمة؟
 
 ##### Lösung
 Beispielantworten:
 1. 2ee, fhemnaa. / la2, maa fhemnaa.
 	- إي، فهمنا. / لأ، ما فهمنا.
-2. 2ee, sme3t. / la2, maa sme3t.
-	- إي، سْمِعْت. / لأ، ما سْمِعْت.
+2. 2ee, sme3toh. / la2, maa sme3toh.
+	- إي، سْمِعْتُه. / لأ، ما سْمِعْتُه.
 3. 2ee, 3reft el-jawaab.
 	- إي، عْرِفْت الجواب.
 4. 2ee, t3ebnaa kthiir. / la2, maa t3ebnaa.
@@ -330,6 +334,10 @@ Beispielantworten:
 	- سْمِعْت السؤال.
 8. kariim fehem el-jumlet.
 	- كريم فهم الجملة.
+9. 2ee, fhemnaahaa. / la2, maa fhemnaahaa.
+	- إي، فهمناها. / لأ، ما فهمناها.
+10. 2ee, 3refta. / la2, maa 3refta.
+	- إي، عْرِفْتها. / لأ، ما عْرِفْتها.
 
 # 7. fe3el: Lesen: im Unterricht
 **So funktioniert es:**
@@ -458,7 +466,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 5. Mein Bruder war Schüler, dann wurde er Lehrer, und jetzt ist er immer noch Lehrer.
 6. Es gibt keine Hausaufgabe mehr, aber es gibt noch eine Frage.
 7. Gestern war ich in der Lektion, aber ich hörte nichts.
-8. Wusstet ihr die Antwort? – Nein, wir wussten die Antwort nicht.
+8. Wusstet ihr die Antwort? – Nein, wir wussten sie nicht.
 
 ##### Lösung
 1. maa fhemt el-su2aal, w el-jawaab kaan ghalaT.
@@ -475,8 +483,8 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 	- ما عاد في وظيفة، بس لسا في سؤال.
 7. mbaare7 kent bil-dars, bass maa sme3t shii.
 	- مبارح كنت بالدرس، بس ما سْمِعْت شي.
-8. 3reftuu el-jawaab? – la2, maa 3refnaa el-jawaab.
-	- عرفتوا الجواب؟ – لأ، ما عرفنا الجواب.
+8. 3reftuu el-jawaab? – la2, maa 3refnaah.
+	- عرفتوا الجواب؟ – لأ، ما عرفناه.
 
 # 10. fe3el + kaan: Partnerübung: früher, dann, jetzt
 **So funktioniert es:**

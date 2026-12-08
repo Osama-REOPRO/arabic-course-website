@@ -130,6 +130,43 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 	- الجملة غلط.
 	- Der Satz ist falsch.
 
+## Es: -oh und -haa am Verb
+Statt das Nomen zu wiederholen, hängt ihr es an das Verb, wie bei bedd: beddii yaah.
+- **-oh** = ihn / es, für maskuline Nomen: el-su2aal, el-dars, el-jawaab
+- **-haa** = sie / es, für feminine Nomen: el-jumlet, el-kelmet, el-waZiifet
+- nach einem Konsonanten wird -haa zu **-a**: fhemt + haa → fhemta
+
+| | + -oh | + -haa |
+| --- | --- | --- |
+| **2anaa / 2inte** | fhemtoh | fhemta |
+| **2intii** | fhemtiih | fhemtiihaa |
+| **huwwe** | fehmoh | fehem'haa |
+| **hiyye** | fehmetoh | fehmeta |
+| **ni7naa** | fhemnaah | fhemnaahaa |
+| **2intuu** | fhemtuuh | fhemtuuhaa |
+| **hinnen** | fehmuuh | fehmuuhaa |
+
+| | + ـه | + ـها |
+| --- | --- | --- |
+| **2anaa / 2inte** | فْهِمْتُه | فْهِمْتها |
+| **2intii** | فهمتيه | فهمتيها |
+| **huwwe** | فهمه | فهمها |
+| **hiyye** | فِهْمِتُه | فِهْمِتْها |
+| **ni7naa** | فهمناه | فهمناها |
+| **2intuu** | فهمتوه | فهمتوها |
+| **hinnen** | فهموه | فهموها |
+
+##### Beispiele
+- fhemt el-su2aal? – 2ee, fhemtoh.
+	- فْهِمْت السؤال؟ – إي، فْهِمْتُه.
+	- Hast du die Frage verstanden? – Ja, ich habe sie verstanden.
+- sme3tuu el-jumlet? – 2ee, sme3naahaa.
+	- سمعتوا الجملة؟ – إي، سمعناها.
+	- Habt ihr den Satz gehört? – Ja, wir haben ihn gehört.
+- laylaa 3erfett el-jawaab, bass saamii maa 3erfoh.
+	- ليلى عِرْفِت الجواب، بس سامي ما عرفه.
+	- Laila wusste die Antwort, aber Sami wusste sie nicht.
+
 > [!tip] Jetzt üben
 > - [[Practice - fe3el#1. fe3el: Wähle die richtige Form|Übung 1: fe3el: Wähle die richtige Form]]
 > - [[Practice - fe3el#2. fe3el: Füll die Lücken|Übung 2: fe3el: Füll die Lücken]]

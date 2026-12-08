@@ -1,0 +1,180 @@
+---
+publish: false
+title: "fe3el"
+category: explanations
+group:
+order: 27
+lektion: 29
+---
+Vorher: [[Explanation - Verben in der Vergangenheit, Teil 2|Lektion 28: Verben in der Vergangenheit, Teil 2]] · Übungen: [[Practice - fe3el|Übungen zu Lektion 29]]
+
+# 1. fa3al und fe3el
+
+## Zwei Muster, mehr nicht
+Bis jetzt kennt ihr die Vergangenheit mit dem Muster **fa3al**:
+- katab, fata7, ghasal, Taba5, daras, qa3ad
+	- كتب، فتح، غسل، طبخ، درس، قعد
+
+Im Syrisch-Arabischen hat die Vergangenheit **zwei** Muster: **fa3al** und **fe3el**. Nur diese zwei.
+
+Sie klingen nur ein bisschen anders: Nur die Vokale ändern sich. Alles andere bleibt gleich.
+
+## Die Vergangenheit zeigt euch das Muster
+Wenn ihr ein neues Verb lernt, lernt ihr seine Vergangenheit, die „er“-Form: katab, lebes. Im Arabischen ist das die einfachste Form eines Verbs, und sie zeigt euch das Muster:
+- **katab** → fa3al
+	- كَتَب
+- **lebes** → fe3el
+	- لِبِس
+
+Damit wisst ihr, welche Vokale ihr für jede Person benutzt. Das lernen wir heute.
+
+## Vier fe3el-Verben
+- **fehem** = er verstand
+	- فهم
+- **3eref** = er wusste, er erfuhr
+	- عرف
+- **seme3** = er hörte
+	- سمع
+- **te3eb** = er wurde müde
+	- تعب
+
+##### Beispiele
+- fhemtuu?
+	- فهمتوا؟
+	- Habt ihr verstanden?
+- 2ee, fhemnaa.
+	- إي، فهمنا.
+	- Ja, wir haben verstanden.
+- laylaa 3erfett el-jawaab.
+	- ليلى عِرْفِت الجواب.
+	- Laila wusste die Antwort.
+- sme3ett el-su2aal?
+	- سْمِعِت السؤال؟
+	- Hast du die Frage gehört?
+- mbaare7 t3ebett kthiir.
+	- مبارح تْعِبِت كتير.
+	- Gestern wurde ich sehr müde.
+
+## fa3al und fe3el nebeneinander
+Im Vergleich mit katab ändern sich bei lebes zwei Dinge:
+- **a wird zu e:** katab → lebes, katbett → lebsett
+- **in vielen Formen fällt der erste Vokal weg:** katabtii → lbestii, katabnaa → lbesnaa, katabtuu → lbestuu
+
+Auch gut zu wissen:
+- **2anaa, 2inte:** -ett statt -t: katabt → lbesett
+- **hinnen:** Der zweite Vokal fällt weg: katabuu → lebsuu
+
+| | katab (fa3al) | lebes (fe3el) | Deutsch |
+| --- | --- | --- | --- |
+| **2anaa** | katabt | lbesett | ich schrieb / zog an |
+| **2inte** | katabt | lbesett | du schriebst / zogst an (m.) |
+| **2intii** | katabtii | lbestii | du schriebst / zogst an (f.) |
+| **huwwe** | katab | lebes | er schrieb / zog an |
+| **hiyye** | katbett | lebsett | sie schrieb / zog an |
+| **ni7naa** | katabnaa | lbesnaa | wir schrieben / zogen an |
+| **2intuu** | katabtuu | lbestuu | ihr schriebt / zogt an |
+| **hinnen** | katabuu | lebsuu | sie schrieben / zogen an |
+
+| | كتب | لبس |
+| --- | --- | --- |
+| **أنا** | كَتَبْت | لْبِسِت |
+| **إنت** | كَتَبْت | لْبِسِت |
+| **إنتي** | كتبتي | لبستي |
+| **هو** | كتب | لبس |
+| **هي** | كَتْبِت | لِبْسِت |
+| **نحنا** | كتبنا | لبسنا |
+| **إنتو** | كتبتوا | لبستوا |
+| **هنن** | كتبوا | لبسوا |
+
+Diese vier funktionieren genauso: fhemett / fehmett, 3refett / 3erfett, sme3ett / sem3ett, t3ebett / te3bett.
+
+> [!tip] Jetzt üben
+> - [[Practice - fe3el#1. fe3el: Wähle die richtige Form|Übung 1: fe3el: Wähle die richtige Form]]
+> - [[Practice - fe3el#2. fe3el: Füll die Lücken|Übung 2: fe3el: Füll die Lücken]]
+> - [[Practice - fe3el#3. fa3al oder fe3el?|Übung 3: fa3al oder fe3el?]]
+> - [[Practice - fe3el#4. fe3el: Schreib es auf Arabisch|Übung 4: fe3el: Schreib es auf Arabisch]]
+> - [[Practice - fe3el#5. fe3el: Partnerübung|Übung 5: fe3el: Partnerübung]]
+> - [[Practice - fe3el#6. fe3el: Frag und antworte|Übung 6: fe3el: Frag und antworte]]
+> - [[Practice - fe3el#7. fe3el: Lesen: im Unterricht|Übung 7: fe3el: Lesen: im Unterricht]]
+
+> [!info] Extra: Falsches Muster? Kein Problem.
+> Wenn ihr „sharab“ statt shereb sagt, versteht euch jeder. Es klingt nur weniger damaszenisch.
+> Warum zwei Muster? Das fuS7aa hat drei Muster. In Damaskus sind daraus zwei geworden.
+
+# 2. Unterwegs
+
+## Vier neue Verben
+- **rekeb** = er stieg ein, er fuhr (mit)
+	- رِكِب
+- **nezel** = er stieg aus, er ging hinunter
+	- نِزِل
+- **Tele3** = er ging hinaus, er ging hinauf
+	- طِلِع
+- **weSel** = er kam an
+	- وِصِل
+
+
+## Wörter für unterwegs
+- **baaS** = der Bus
+	- باص
+- **serviis** = der Minibus, das Sammeltaxi
+	- سرفيس
+- **taaksii** = das Taxi
+	- تاكسي
+- **qiTaar** = der Zug
+	- قطار
+- **Tayyaarat** = das Flugzeug
+	- طيارة
+- **sayyaarat** = das Auto
+	- سيارة
+- **maTaar** = der Flughafen
+	- مطار
+- **ma7aTTat** = die Station, die Haltestelle
+	- محطة
+- **mawqef** = die Haltestelle
+	- موقف
+- **Tariiq** = der Weg
+	- طريق
+- **madiinet** = die Stadt
+	- مدينة
+
+## So sagt man es
+### rekeb bil-
+- rkebett bil-baaS.
+	- رْكِبِت بالباص.
+	- Ich stieg in den Bus.
+### nezel min
+- nzelett min el-baaS.
+	- نْزِلِت من الباص.
+	- Ich stieg aus dem Bus.
+### Tele3 min
+- Tle3ett min el-beet.
+	- طْلِعِت من البيت.
+	- Ich ging aus dem Haus.
+### weSel 3a-
+- wSelett 3al-maTaar.
+	- وْصِلِت عالمطار.
+	- Ich kam am Flughafen an.
+
+##### Beispiele
+- mbaare7 Tle3ett min el-beet w rkebett bil-serviis.
+	- مبارح طْلِعِت من البيت ورْكِبِت بالسرفيس.
+	- Gestern ging ich aus dem Haus und stieg in den Minibus.
+- 2u5tii rekbett bil-qiTaar, w weSlett 3a-dimashq bil-masaa.
+	- أختي رِكْبِت بالقطار، ووِصْلِت عدمشق بالمسا.
+	- Meine Schwester fuhr mit dem Zug und kam am Abend in Damaskus an.
+- nzelnaa min el-taaksii qeddaam el-maTaar.
+	- نزلنا من التاكسي قدام المطار.
+	- Wir stiegen vor dem Flughafen aus dem Taxi.
+- el-Tayyaarat weSlett qabl shway.
+	- الطيارة وِصْلِت قبل شوي.
+	- Das Flugzeug kam vor kurzem an.
+
+> [!tip] Jetzt üben
+> - [[Practice - fe3el#8. unterwegs: Wähle die richtige Form|Übung 8: unterwegs: Wähle die richtige Form]]
+> - [[Practice - fe3el#9. unterwegs: Füll die Lücken|Übung 9: unterwegs: Füll die Lücken]]
+> - [[Practice - fe3el#10. unterwegs: bil-, min oder 3a-?|Übung 10: unterwegs: bil-, min oder 3a-?]]
+> - [[Practice - fe3el#11. unterwegs: Schreib es auf Arabisch|Übung 11: unterwegs: Schreib es auf Arabisch]]
+> - [[Practice - fe3el#12. unterwegs: Partnerübung|Übung 12: unterwegs: Partnerübung]]
+> - [[Practice - fe3el#13. unterwegs: Frag und antworte|Übung 13: unterwegs: Frag und antworte]]
+> - [[Practice - fe3el#14. unterwegs: Lesen: nach Damaskus|Übung 14: unterwegs: Lesen: nach Damaskus]]

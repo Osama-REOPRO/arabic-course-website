@@ -87,7 +87,7 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 	- مبارح تْعِبْت كتير.
 	- Gestern wurde ich sehr müde.
 
-## Wörter für den Unterricht
+## Vokabeln: Wörter für den Unterricht
 - **dars** = die Lektion
 	- درس
 - **su2aal** = die Frage
@@ -156,7 +156,7 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 	- وِصِل
 
 
-## Wörter für unterwegs
+## Vokabeln: Wörter für unterwegs
 - **baaS** = der Bus
 	- باص
 - **serviis** = der Minibus, das Sammeltaxi

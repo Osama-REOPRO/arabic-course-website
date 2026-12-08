@@ -139,7 +139,7 @@ Diese vier funktionieren genauso: fhemett / fehmett, 3refett / 3erfett, sme3ett 
 	- مدينة
 
 ## So sagt man es
-### rekeb bil-
+### rekeb bi-
 - rkebett bil-baaS.
 	- رْكِبِت بالباص.
 	- Ich stieg in den Bus.
@@ -173,7 +173,7 @@ Diese vier funktionieren genauso: fhemett / fehmett, 3refett / 3erfett, sme3ett 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el#8. unterwegs: Wähle die richtige Form|Übung 8: unterwegs: Wähle die richtige Form]]
 > - [[Practice - fe3el#9. unterwegs: Füll die Lücken|Übung 9: unterwegs: Füll die Lücken]]
-> - [[Practice - fe3el#10. unterwegs: bil-, min oder 3a-?|Übung 10: unterwegs: bil-, min oder 3a-?]]
+> - [[Practice - fe3el#10. unterwegs: bi-, min oder 3a-?|Übung 10: unterwegs: bi-, min oder 3a-?]]
 > - [[Practice - fe3el#11. unterwegs: Schreib es auf Arabisch|Übung 11: unterwegs: Schreib es auf Arabisch]]
 > - [[Practice - fe3el#12. unterwegs: Partnerübung|Übung 12: unterwegs: Partnerübung]]
 > - [[Practice - fe3el#13. unterwegs: Frag und antworte|Übung 13: unterwegs: Frag und antworte]]

@@ -457,8 +457,8 @@ Setzt das Verb in Klammern in die richtige Form.
 10. 2anaa maa **fhemett** el-Tariiq.
 	- أنا ما فْهِمِت الطريق.
 
-# 10. unterwegs: bil-, min oder 3a-?
-Wählt das Richtige: rekeb **bil-**, nezel und Tele3 **min**, weSel **3a-**.
+# 10. unterwegs: bi-, min oder 3a-?
+Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 1. rkebnaa (bil-qiTaar / min el-qiTaar).
 	- ركبنا (بالقطار / من القطار).
 2. nezluu (bil-taaksii / min el-taaksii).

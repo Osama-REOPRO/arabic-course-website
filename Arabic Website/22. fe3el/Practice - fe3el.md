@@ -17,8 +17,8 @@ lektion: 29
 	- إنتي (سمعتي / سِمْعِت) السؤال؟
 4. el-2estaadh (te3buu / te3eb) kthiir.
 	- الإستاذ (تعبوا / تعب) كتير.
-5. el-wlaad (fehmuu / fhemnaa) el-dars.
-	- الولاد (فهموا / فهمنا) الدرس.
+5. el-wlaad (fehmuu / fhemnaa) el-jumlet.
+	- الولاد (فهموا / فهمنا) الجملة.
 6. ni7naa (3erfuu / 3refnaa) el-jawaab.
 	- نحنا (عرفوا / عرفنا) الجواب.
 7. 2inte (sme3t / sem3ett) el-2estaadh?
@@ -31,14 +31,14 @@ lektion: 29
 	- أنا ما (عرف / عْرِفْت) الجواب.
 11. saamii (seme3 / sem3uu) el-su2aal.
 	- سامي (سمع / سمعوا) السؤال.
-12. hinnen (t3ebnaa / te3buu) bil-madraset.
-	- هنن (تعبنا / تعبوا) بالمدرسة.
+12. hinnen (t3ebnaa / te3buu) min el-waZiifet.
+	- هنن (تعبنا / تعبوا) من الوظيفة.
 13. ni7naa (sme3naa / sem3uu) el-2estaadh.
 	- نحنا (سمعنا / سمعوا) الإستاذ.
-14. 2intii (3erfett / 3reftii) 2ismoh?
-	- إنتي (عِرْفِت / عرفتي) اسمه؟
-15. 2ummii (fehmett / fhemt) el-risaalet.
-	- أمي (فِهْمِت / فْهِمْت) الرسالة.
+14. 2intii (3erfett / 3reftii) ma3naa el-kelmet?
+	- إنتي (عِرْفِت / عرفتي) معنى الكلمة؟
+15. el-Taalbet (fehmett / fhemt) el-jumlet.
+	- الطالبة (فِهْمِت / فْهِمْت) الجملة.
 16. 2intuu (te3buu / t3ebtuu)?
 	- إنتو (تعبوا / تعبتوا)؟
 
@@ -51,8 +51,8 @@ lektion: 29
 	- إنتي سمعتي السؤال؟
 4. el-2estaadh **te3eb** kthiir.
 	- الإستاذ تعب كتير.
-5. el-wlaad **fehmuu** el-dars.
-	- الولاد فهموا الدرس.
+5. el-wlaad **fehmuu** el-jumlet.
+	- الولاد فهموا الجملة.
 6. ni7naa **3refnaa** el-jawaab.
 	- نحنا عرفنا الجواب.
 7. 2inte **sme3t** el-2estaadh?
@@ -65,14 +65,14 @@ lektion: 29
 	- أنا ما عْرِفْت الجواب.
 11. saamii **seme3** el-su2aal.
 	- سامي سمع السؤال.
-12. hinnen **te3buu** bil-madraset.
-	- هنن تعبوا بالمدرسة.
+12. hinnen **te3buu** min el-waZiifet.
+	- هنن تعبوا من الوظيفة.
 13. ni7naa **sme3naa** el-2estaadh.
 	- نحنا سمعنا الإستاذ.
-14. 2intii **3reftii** 2ismoh?
-	- إنتي عرفتي اسمه؟
-15. 2ummii **fehmett** el-risaalet.
-	- أمي فِهْمِت الرسالة.
+14. 2intii **3reftii** ma3naa el-kelmet?
+	- إنتي عرفتي معنى الكلمة؟
+15. el-Taalbet **fehmett** el-jumlet.
+	- الطالبة فِهْمِت الجملة.
 16. 2intuu **t3ebtuu**?
 	- إنتو تعبتوا؟
 
@@ -92,12 +92,12 @@ Setzt das Verb in Klammern in die richtige Form.
 	- سامي ما ....... الجواب.
 7. 2intuu ....... el-su2aal? (seme3)
 	- إنتو ....... السؤال؟
-8. 2anaa ....... kthiir el-yoom. (te3eb)
-	- أنا ....... كتير اليوم.
-9. hinnen ....... el-risaalet. (fehem)
-	- هنن ....... الرسالة.
-10. 2inte ....... 2ismhaa? (3eref)
-	- إنت ....... اسمها؟
+8. 2anaa ....... min el-waZiifet. (te3eb)
+	- أنا ....... من الوظيفة.
+9. hinnen ....... el-waZiifet. (fehem)
+	- هنن ....... الوظيفة.
+10. 2inte ....... ma3naa el-jumlet? (3eref)
+	- إنت ....... معنى الجملة؟
 
 ##### Lösung
 1. 2anaa maa **fhemt** el-su2aal.
@@ -114,12 +114,12 @@ Setzt das Verb in Klammern in die richtige Form.
 	- سامي ما عرف الجواب.
 7. 2intuu **sme3tuu** el-su2aal?
 	- إنتو سمعتوا السؤال؟
-8. 2anaa **t3ebt** kthiir el-yoom.
-	- أنا تْعِبْت كتير اليوم.
-9. hinnen **fehmuu** el-risaalet.
-	- هنن فهموا الرسالة.
-10. 2inte **3reft** 2ismhaa?
-	- إنت عْرِفْت اسمها؟
+8. 2anaa **t3ebt** min el-waZiifet.
+	- أنا تْعِبْت من الوظيفة.
+9. hinnen **fehmuu** el-waZiifet.
+	- هنن فهموا الوظيفة.
+10. 2inte **3reft** ma3naa el-jumlet?
+	- إنت عْرِفْت معنى الجملة؟
 
 # 3. fa3al oder fe3el?
 ## a) Sortiert die Verben: fa3al oder fe3el?
@@ -183,10 +183,10 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 2. Laila wusste die Antwort.
 3. Habt ihr die Frage gehört?
 4. Die Kinder wurden nach der Lektion sehr müde.
-5. Ich wusste seinen Namen nicht.
+5. Ich wusste die Bedeutung des Wortes nicht.
 6. Hast du (f.) verstanden?
 7. Wir hörten den Lehrer nicht.
-8. Sami wurde müde.
+8. Sami wurde von der Hausaufgabe müde.
 
 ##### Lösung
 1. fhemt el-dars.
@@ -197,14 +197,14 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- سمعتوا السؤال؟
 4. el-wlaad te3buu kthiir ba3d el-dars.
 	- الولاد تعبوا كتير بعد الدرس.
-5. maa 3reft 2ismoh.
-	- ما عْرِفْت اسمه.
+5. maa 3reft ma3naa el-kelmet.
+	- ما عْرِفْت معنى الكلمة.
 6. fhemtii?
 	- فهمتي؟
 7. maa sme3naa el-2estaadh.
 	- ما سمعنا الإستاذ.
-8. saamii te3eb.
-	- سامي تعب.
+8. saamii te3eb min el-waZiifet.
+	- سامي تعب من الوظيفة.
 
 # 5. fe3el: Partnerübung
 **So funktioniert es:**
@@ -223,9 +223,9 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 3. **A:** Du (f.) wusstest die Antwort.
 	- **B:** 3reftii el-jawaab.
 		- عرفتي الجواب.
-4. **A:** Ich wurde sehr müde.
-	- **B:** t3ebt kthiir.
-		- تْعِبْت كتير.
+4. **A:** Ich wurde von der Hausaufgabe sehr müde.
+	- **B:** t3ebt kthiir min el-waZiifet.
+		- تْعِبْت كتير من الوظيفة.
 5. **A:** Hast du (f.) verstanden?
 	- **B:** fhemtii?
 		- فهمتي؟
@@ -246,9 +246,9 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 4. **A:** Laila wurde müde.
 	- **B:** laylaa te3bett.
 		- ليلى تِعْبِت.
-5. **A:** Meine Mutter verstand den Brief.
-	- **B:** 2ummii fehmett el-risaalet.
-		- أمي فِهْمِت الرسالة.
+5. **A:** Die Schülerin verstand den Satz.
+	- **B:** el-Taalbet fehmett el-jumlet.
+		- الطالبة فِهْمِت الجملة.
 6. **A:** Der Lehrer hörte die Antwort nicht.
 	- **B:** el-2estaadh maa seme3 el-jawaab.
 		- الإستاذ ما سمع الجواب.
@@ -260,9 +260,9 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 2. **A:** Habt ihr verstanden?
 	- **B:** fhemtuu?
 		- فهمتوا؟
-3. **A:** Sie (Pl.) wussten die Antwort.
-	- **B:** 3erfuu el-jawaab.
-		- عرفوا الجواب.
+3. **A:** Sie (Pl.) wussten die Bedeutung des Wortes.
+	- **B:** 3erfuu ma3naa el-kelmet.
+		- عرفوا معنى الكلمة.
 4. **A:** Wir wurden nach der Lektion müde.
 	- **B:** t3ebnaa ba3d el-dars.
 		- تعبنا بعد الدرس.
@@ -289,8 +289,8 @@ Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „i
 	- أختك تِعْبِت؟
 7. shuu sme3t?
 	- شو سْمِعْت؟
-8. miin fehem el-risaalet?
-	- مين فهم الرسالة؟
+8. miin fehem el-jumlet?
+	- مين فهم الجملة؟
 
 ##### Lösung
 Beispielantworten:
@@ -308,8 +308,8 @@ Beispielantworten:
 	- إي، تِعْبِت.
 7. sme3t el-su2aal.
 	- سْمِعْت السؤال.
-8. kariim fehem el-risaalet.
-	- كريم فهم الرسالة.
+8. kariim fehem el-jumlet.
+	- كريم فهم الجملة.
 
 # 7. fe3el: Lesen: im Unterricht
 **So funktioniert es:**
@@ -319,18 +319,18 @@ Beispielantworten:
 4. Beantwortet dann die Fragen.
 
 ## Geschichte: im Unterricht
-2anaa laylaa. mbaare7 kaan fii dars 3arabii bil-madraset. el-2estaadh katab su2aal. 2anaa 3reft el-jawaab, bass saamii maa 3eref el-jawaab.
+2anaa laylaa. mbaare7 kaan fii dars 3arabii bil-madraset. el-2estaadh katab su2aal. 2anaa 3reft el-jawaab, bass saamii maa 3eref el-jawaab. jawaab saamii kaan ghalaT, w jawaabii kaan Sa77.
 
-ba3deen el-2estaadh qara2 risaalet. ni7naa sme3naa el-risaalet, w fhemnaa el-risaalet. bass kariim maa seme3 shii, w maa fehem shii!
+ba3deen el-2estaadh qara2 jumlet. ni7naa sme3naa el-jumlet, w fhemnaa ma3naa el-jumlet. bass kariim maa seme3 shii, w maa fehem shii!
 
-ba3d el-dars t3ebnaa kthiir.
+ba3d el-dars 3amalnaa el-waZiifet, w t3ebnaa kthiir.
 
 ## القصة
-أنا ليلى. مبارح كان في درس عربي بالمدرسة. الإستاذ كتب سؤال. أنا عْرِفْت الجواب، بس سامي ما عرف الجواب.
+أنا ليلى. مبارح كان في درس عربي بالمدرسة. الإستاذ كتب سؤال. أنا عْرِفْت الجواب، بس سامي ما عرف الجواب. جواب سامي كان غلط، وجوابي كان صح.
 
-بعدين الإستاذ قرأ رسالة. نحنا سمعنا الرسالة، وفهمنا الرسالة. بس كريم ما سمع شي، وما فهم شي!
+بعدين الإستاذ قرأ جملة. نحنا سمعنا الجملة، وفهمنا معنى الجملة. بس كريم ما سمع شي، وما فهم شي!
 
-بعد الدرس تعبنا كتير.
+بعد الدرس عملنا الوظيفة، وتعبنا كتير.
 
 ## Fragen
 1. miin katab su2aal?
@@ -341,10 +341,12 @@ ba3d el-dars t3ebnaa kthiir.
 	- سامي عرف الجواب؟
 4. shuu qara2 el-2estaadh?
 	- شو قرأ الإستاذ؟
-5. kariim seme3 el-risaalet?
-	- كريم سمع الرسالة؟
+5. kariim seme3 el-jumlet?
+	- كريم سمع الجملة؟
 6. te3buu ba3d el-dars?
 	- تعبوا بعد الدرس؟
+7. jawaab saamii kaan Sa77?
+	- جواب سامي كان صح؟
 
 ##### Lösung
 1. el-2estaadh.
@@ -353,12 +355,14 @@ ba3d el-dars t3ebnaa kthiir.
 	- إي، عِرْفِت الجواب.
 3. la2, maa 3eref.
 	- لأ، ما عرف.
-4. qara2 risaalet.
-	- قرأ رسالة.
+4. qara2 jumlet.
+	- قرأ جملة.
 5. la2, maa seme3 shii.
 	- لأ، ما سمع شي.
 6. 2ee, te3buu kthiir.
 	- إي، تعبوا كتير.
+7. la2, kaan ghalaT.
+	- لأ، كان غلط.
 
 # 8. unterwegs: Wähle die richtige Form
 1. 2anaa (rkebt / rekbett) bil-baaS.

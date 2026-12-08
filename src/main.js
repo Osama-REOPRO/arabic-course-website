@@ -42,6 +42,7 @@ const UI = {
   solutions: 'Lösungen',
   solutionsShow: 'Lösungen anzeigen',
   solutionsHide: 'Lösungen ausblenden',
+  solutionsCollapse: 'Zur Seite schieben',
   emptyCategory: 'Hier sind noch keine Seiten.',
   script: 'Schrift',
   scriptBoth: 'Beides',
@@ -58,6 +59,8 @@ const FONT_STACKS = {
 };
 
 let settings = { ...DEFAULT_SETTINGS, ...load('settings', {}) };
+let solutionsCollapsed = false; // solutions panel pushed to the side (this visit only)
+let solutionsCleanup = null;
 
 // --- elements ----------------------------------------------------------------
 const el = {
@@ -112,6 +115,7 @@ function renderCategories(route) {
 }
 
 function renderList(category) {
+  if (solutionsCleanup) { solutionsCleanup(); solutionsCleanup = null; }
   const items = categories[category] || [];
   const wrap = document.createElement('div');
   wrap.className = 'list-view';
@@ -188,8 +192,8 @@ function renderNote(route) {
   const body = document.createElement('div');
   body.className = 'note-body';
   body.innerHTML = page.html;
-  markSolutions(body);
-  markArabicLines(body);
+  buildSolutionsPanel(article, body);
+  markArabicLines(article);
   // Pages that mark transliteration (.lat) and Arabic script (.ar) get a
   // script switch: both / Latin only / Arabic only (remembered per viewer).
   if (body.querySelector('.lat, .ar')) article.appendChild(makeScriptToggle(article));
@@ -223,25 +227,107 @@ function makeScriptToggle(article) {
   return wrap;
 }
 
+// Solutions panel ----------------------------------------------------------
 // Every "Lösung" heading and what follows it (up to the next heading of the
-// same or a higher level) goes into a .solution box. The boxes are hidden
-// unless the viewer turns solutions on in the settings panel.
-function markSolutions(body) {
-  const headings = [...body.querySelectorAll('h1, h2, h3, h4, h5, h6')]
-    .filter((h) => /^\s*Lösung\b/.test(h.textContent));
-  for (const h of headings) {
+// same or a higher level) is taken out of the page and put into a side panel,
+// under the title of its exercise. The panel only exists while solutions are
+// turned on in the settings panel; it can be collapsed to the side, and it
+// follows the exercise you are looking at, so the page itself never moves.
+
+function buildSolutionsPanel(article, body) {
+  if (solutionsCleanup) { solutionsCleanup(); solutionsCleanup = null; }
+  const all = [...body.querySelectorAll('h1, h2, h3, h4, h5, h6')];
+  const solHeads = all.filter((h) => /^\s*Lösung\b/.test(h.textContent));
+  if (!solHeads.length) return;
+  const topLevel = Math.min(...all.filter((h) => !solHeads.includes(h)).map((h) => Number(h.tagName[1])), 6);
+
+  const panel = document.createElement('aside');
+  panel.className = 'solutions-panel';
+  panel.setAttribute('aria-label', UI.solutions);
+  const head = document.createElement('div');
+  head.className = 'sol-head';
+  const title = document.createElement('span');
+  title.textContent = UI.solutions;
+  const collapse = document.createElement('button');
+  collapse.type = 'button';
+  collapse.className = 'sol-collapse';
+  collapse.title = UI.solutionsCollapse;
+  collapse.textContent = '»';
+  head.append(title, collapse);
+  const list = document.createElement('div');
+  list.className = 'sol-list';
+  panel.append(head, list);
+
+  const tab = document.createElement('button');
+  tab.type = 'button';
+  tab.className = 'sol-tab';
+  tab.textContent = '« ' + UI.solutions;
+
+  const entries = [];
+  for (const h of solHeads) {
     const level = Number(h.tagName[1]);
-    const box = document.createElement('div');
-    box.className = 'solution';
-    h.before(box);
-    let node = box.nextSibling;
+    // the exercise this solution belongs to: the closest heading above it at the page's top level
+    const idx = all.indexOf(h);
+    let anchor = null;
+    for (let i = idx - 1; i >= 0; i--) {
+      const lv = Number(all[i].tagName[1]);
+      if (!solHeads.includes(all[i]) && lv <= Math.max(topLevel, 1) + 0 && lv < level) { anchor = all[i]; break; }
+    }
+    if (!anchor) for (let i = idx - 1; i >= 0; i--) if (Number(all[i].tagName[1]) < level) { anchor = all[i]; break; }
+    const entry = document.createElement('section');
+    entry.className = 'sol-entry';
+    const et = document.createElement('div');
+    et.className = 'sol-entry-title';
+    et.textContent = anchor ? anchor.textContent.trim() : UI.solutions;
+    entry.appendChild(et);
+    // move the heading's following nodes (not the heading itself) into the entry
+    let node = h.nextSibling;
     while (node) {
-      if (node !== h && /^H[1-6]$/.test(node.nodeName) && Number(node.nodeName[1]) <= level) break;
+      if (/^H[1-6]$/.test(node.nodeName) && Number(node.nodeName[1]) <= level) break;
       const next = node.nextSibling;
-      box.appendChild(node);
+      entry.appendChild(node);
       node = next;
     }
+    h.remove();
+    list.appendChild(entry);
+    entries.push({ entry, anchor });
   }
+  article.append(panel, tab);
+
+  const setCollapsed = (v) => {
+    solutionsCollapsed = v;
+    document.documentElement.classList.toggle('sol-collapsed', v);
+  };
+  collapse.addEventListener('click', () => setCollapsed(true));
+  tab.addEventListener('click', () => setCollapsed(false));
+  setCollapsed(solutionsCollapsed);
+  document.documentElement.classList.add('has-solutions');
+
+  // follow the exercise in view
+  let active = null;
+  let ticking = false;
+  const sync = () => {
+    ticking = false;
+    const line = window.innerHeight * 0.35;
+    let current = entries[0];
+    for (const e of entries) {
+      if (e.anchor && e.anchor.getBoundingClientRect().top <= line) current = e;
+    }
+    if (current === active) return;
+    if (active) active.entry.classList.remove('active');
+    active = current;
+    active.entry.classList.add('active');
+    list.scrollTo({ top: active.entry.offsetTop - list.offsetTop, behavior: 'smooth' });
+  };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(sync); } };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  requestAnimationFrame(sync);
+  solutionsCleanup = () => {
+    window.removeEventListener('scroll', onScroll);
+    window.removeEventListener('resize', onScroll);
+    document.documentElement.classList.remove('has-solutions');
+  };
 }
 
 // List items that are only Arabic script (the Arabic line under each Latin

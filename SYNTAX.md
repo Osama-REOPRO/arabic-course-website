@@ -92,7 +92,7 @@ lektion: 15
 - **Definitions** `Term :: Meaning` → the `::` is styled as a separator.
 - **Math** `$a + b$` and `$$ … $$` (rendered with KaTeX).
 - Tables, bold/italic, lists, blockquotes, emoji, and Arabic (RTL) all render normally.
-- **Solutions**: a heading `Lösung` (any level, usually `##### Lösung`) and everything under it, up to the next heading of the same or a higher level, is hidden by default. Students can show solutions with the "Lösungen anzeigen" button in the settings panel (remembered per browser).
+- **Solutions**: a heading `Lösung` (any level, usually `##### Lösung`) and everything under it, up to the next heading of the same or a higher level, is taken out of the page and shown in a side panel, under the title of its exercise. The panel is off by default; students turn it on with "Lösungen anzeigen" in the settings panel (remembered per browser), can push it to the side with », and it follows the exercise they are looking at.
 
 ## 3. Custom syntax (for PDF layout)
 

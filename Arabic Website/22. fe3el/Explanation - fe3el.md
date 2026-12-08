@@ -36,6 +36,32 @@ Im Vergleich mit katab ändern sich bei lebes zwei Dinge:
 Auch gut zu wissen:
 - **hinnen:** Der zweite Vokal fällt weg: katabuu → lebsuu
 
+Das Muster, mit f-3-l:
+
+| | fa3al | fe3el |
+| --- | --- | --- |
+| **2anaa** | fa3alt | f3elt |
+| **2inte** | fa3alt | f3elt |
+| **2intii** | fa3altii | f3eltii |
+| **huwwe** | fa3al | fe3el |
+| **hiyye** | fa3lett | fe3lett |
+| **ni7naa** | fa3alnaa | f3elnaa |
+| **2intuu** | fa3altuu | f3eltuu |
+| **hinnen** | fa3aluu | fe3luu |
+
+| | فعل | فعل |
+| --- | --- | --- |
+| **2anaa** | فَعَلْت | فْعِلْت |
+| **2inte** | فَعَلْت | فْعِلْت |
+| **2intii** | فَعَلْتي | فْعِلْتي |
+| **huwwe** | فَعَل | فِعِل |
+| **hiyye** | فَعْلِت | فِعْلِت |
+| **ni7naa** | فَعَلْنا | فْعِلْنا |
+| **2intuu** | فَعَلْتوا | فْعِلْتوا |
+| **hinnen** | فَعَلوا | فِعْلوا |
+
+Das erste Beispiel: lebes, neben katab:
+
 | | katab (fa3al) | lebes (fe3el) | Deutsch |
 | --- | --- | --- | --- |
 | **2anaa** | katabt | lbest | ich schrieb / zog an |

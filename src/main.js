@@ -189,6 +189,7 @@ function renderNote(route) {
   body.className = 'note-body';
   body.innerHTML = page.html;
   markSolutions(body);
+  markArabicLines(body);
   // Pages that mark transliteration (.lat) and Arabic script (.ar) get a
   // script switch: both / Latin only / Arabic only (remembered per viewer).
   if (body.querySelector('.lat, .ar')) article.appendChild(makeScriptToggle(article));
@@ -240,6 +241,16 @@ function markSolutions(body) {
       box.appendChild(node);
       node = next;
     }
+  }
+}
+
+// List items that are only Arabic script (the Arabic line under each Latin
+// line) get no bullet: Safari draws their markers far off to the side.
+function markArabicLines(body) {
+  for (const li of body.querySelectorAll('li')) {
+    const own = [...li.childNodes].filter((n) => n.nodeType === 3 || !/^(UL|OL)$/.test(n.nodeName))
+      .map((n) => n.textContent).join('');
+    if (/[\u0600-\u06FF]/.test(own) && !/[A-Za-z]/.test(own)) li.classList.add('ar-line');
   }
 }
 

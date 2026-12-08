@@ -134,27 +134,43 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 Statt das Nomen zu wiederholen, hängt ihr es an das Verb, wie bei bedd: beddii yaah.
 - **-oh** = ihn / es, für maskuline Nomen: el-su2aal, el-dars, el-jawaab
 - **-haa** = sie / es, für feminine Nomen: el-jumlet, el-kelmet, el-waZiifet
-- nach einem Konsonanten wird -haa zu **-a**: fhemt + haa → fhemta
+- nach einem Konsonanten wird -haa zu **-a**: lbest + haa → lbesta
+
+Das Muster, mit f-3-l:
 
 | | + -oh | + -haa |
 | --- | --- | --- |
-| **2anaa / 2inte** | fhemtoh | fhemta |
-| **2intii** | fhemtiih | fhemtiihaa |
-| **huwwe** | fehmoh | fehem'haa |
-| **hiyye** | fehmetoh | fehmeta |
-| **ni7naa** | fhemnaah | fhemnaahaa |
-| **2intuu** | fhemtuuh | fhemtuuhaa |
-| **hinnen** | fehmuuh | fehmuuhaa |
+| **2anaa / 2inte** | f3eltoh | f3elta |
+| **2intii** | f3eltiih | f3eltiihaa |
+| **huwwe** | fe3loh | fe3el'haa |
+| **hiyye** | fe3letoh | fe3leta |
+| **ni7naa** | f3elnaah | f3elnaahaa |
+| **2intuu** | f3eltuuh | f3eltuuhaa |
+| **hinnen** | fe3luuh | fe3luuhaa |
+
+Das erste Beispiel: lebes (el-qamiiS, el-kanzet):
+
+| | + -oh | + -haa |
+| --- | --- | --- |
+| **2anaa / 2inte** | lbestoh | lbesta |
+| **2intii** | lbestiih | lbestiihaa |
+| **huwwe** | lebsoh | lebes'haa |
+| **hiyye** | lebsetoh | lebseta |
+| **ni7naa** | lbesnaah | lbesnaahaa |
+| **2intuu** | lbestuuh | lbestuuhaa |
+| **hinnen** | lebsuuh | lebsuuhaa |
 
 | | + ـه | + ـها |
 | --- | --- | --- |
-| **2anaa / 2inte** | فْهِمْتُه | فْهِمْتها |
-| **2intii** | فهمتيه | فهمتيها |
-| **huwwe** | فهمه | فهمها |
-| **hiyye** | فِهْمِتُه | فِهْمِتْها |
-| **ni7naa** | فهمناه | فهمناها |
-| **2intuu** | فهمتوه | فهمتوها |
-| **hinnen** | فهموه | فهموها |
+| **2anaa / 2inte** | لْبِسْتُه | لْبِسْتها |
+| **2intii** | لبستيه | لبستيها |
+| **huwwe** | لبسه | لبسها |
+| **hiyye** | لِبْسِتُه | لِبْسِتْها |
+| **ni7naa** | لبسناه | لبسناها |
+| **2intuu** | لبستوه | لبستوها |
+| **hinnen** | لبسوه | لبسوها |
+
+Mit fehem genauso: fhemtoh, fhemta, fehmoh, fhemnaahaa …
 
 ##### Beispiele
 - fhemt el-su2aal? – 2ee, fhemtoh.

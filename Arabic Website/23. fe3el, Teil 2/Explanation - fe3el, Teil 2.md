@@ -157,8 +157,8 @@ Genauso:
 - mbaare7 Tle3t min el-beet w rkebt bil-serviis.
 	- مبارح طْلِعْت من البيت ورْكِبْت بالسرفيس.
 	- Gestern ging ich aus dem Haus und stieg in den Minibus.
-- 2u5tii rekbett bil-qiTaar, w weSlett 3a-dimashq bil-masaa.
-	- أختي رِكْبِت بالقطار، ووِصْلِت عدمشق بالمسا.
+- 2u5tii rekbett bil-qiTaar, w weSlett 3a-dimashq el-masaa.
+	- أختي رِكْبِت بالقطار، ووِصْلِت عدمشق المسا.
 	- Meine Schwester fuhr mit dem Zug und kam am Abend in Damaskus an.
 - nzelnaa min el-taaksii qeddaam el-maTaar.
 	- نزلنا من التاكسي قدام المطار.

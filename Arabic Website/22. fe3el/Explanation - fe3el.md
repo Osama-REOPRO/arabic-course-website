@@ -128,6 +128,8 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 	- معنى
 - **2estaadh** = der Lehrer
 	- إستاذ
+- **2aanset** = die Lehrerin
+	- آنسة
 - **Taaleb / Taalbet** = der Schüler / die Schülerin
 	- طالب / طالبة
 - **ktaab** = das Buch

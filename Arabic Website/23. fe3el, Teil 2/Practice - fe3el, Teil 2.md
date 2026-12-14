@@ -542,3 +542,48 @@ kariim 3eref el-Tariiq, bass 2anaa maa fhemt shii! ba3deen rkebnaa bil-taaksii, 
 	- كريم.
 6. 2ee, rekbuu bil-taaksii.
 	- إي، ركبوا بالتاكسي.
+
+# 13. ba3d oder ba3deen?
+Setzt ba3d oder ba3deen ein.
+1. t3ebt ....... el-dars.
+	- تْعِبْت ....... الدرس.
+	- Ich wurde nach der Lektion müde.
+2. fhemnaa el-dars, ....... katabnaa el-waZiifet.
+	- فهمنا الدرس، ....... كتبنا الوظيفة.
+	- Wir verstanden die Lektion, dann schrieben wir die Hausaufgabe.
+3. ....... el-madraset katabt el-waZiifet.
+	- ....... المدرسة كتبت الوظيفة.
+	- Nach der Schule schrieb ich die Hausaufgabe.
+4. kariim kaan Taaleb, ....... Saar dektoor.
+	- كريم كان طالب، ....... صار دكتور.
+	- Karim war Student, dann wurde er Arzt.
+5. sme3t el-su2aal, ....... 3reft el-jawaab.
+	- سْمِعْت السؤال، ....... عْرِفْت الجواب.
+	- Ich hörte die Frage, dann wusste ich die Antwort.
+6. ....... el-shughl shrebt qahwet.
+	- ....... الشغل شْرِبْت قهوة.
+	- Nach der Arbeit trank ich Kaffee.
+7. el-2estaadh katab su2aal, ....... ni7naa katabnaa el-jawaab.
+	- الإستاذ كتب سؤال، ....... نحنا كتبنا الجواب.
+	- Der Lehrer schrieb eine Frage, dann schrieben wir die Antwort.
+8. saamii te3eb ....... el-shughl.
+	- سامي تعب ....... الشغل.
+	- Sami wurde nach der Arbeit müde.
+
+##### Lösung
+1. ba3d
+	- بعد
+2. ba3deen
+	- بعدين
+3. ba3d
+	- بعد
+4. ba3deen
+	- بعدين
+5. ba3deen
+	- بعدين
+6. ba3d
+	- بعد
+7. ba3deen
+	- بعدين
+8. ba3d
+	- بعد

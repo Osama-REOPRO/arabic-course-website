@@ -8,8 +8,88 @@ lektion: 30
 ---
 Vorher: [[Explanation - fe3el|Lektion 29: fe3el]] · Übungen: [[Practice - fe3el, Teil 2|Übungen zu Lektion 30]]
 
-# 1. fe3el: weiter üben
-Wir üben weiter mit den vier fe3el-Verben aus Lektion 29: zuerst allein, dann mit kaan und seinen Schwestern.
+# 1. Hören und nachsprechen
+Ich lese langsam vor, ihr sprecht nach (Mikrofon aus).
+
+## Vier fe3el-Verben, alle Personen
+|            | fehem    | 3eref    | seme3    | te3eb    |
+| ---------- | -------- | -------- | -------- | -------- |
+| **2anaa**  | fhemt    | 3reft    | sme3t    | t3ebt    |
+| **2inte**  | fhemt    | 3reft    | sme3t    | t3ebt    |
+| **2intii** | fhemtii  | 3reftii  | sme3tii  | t3ebtii  |
+| **huwwe**  | fehem    | 3eref    | seme3    | te3eb    |
+| **hiyye**  | fehmett  | 3erfett  | sem3ett  | te3bett  |
+| **ni7naa** | fhemnaa  | 3refnaa  | sme3naa  | t3ebnaa  |
+| **2intuu** | fhemtuu  | 3reftuu  | sme3tuu  | t3ebtuu  |
+| **hinnen** | fehmuu   | 3erfuu   | sem3uu   | te3buu   |
+
+| | فهم | عرف | سمع | تعب |
+| --- | --- | --- | --- | --- |
+| **أنا** | فْهِمْت | عْرِفْت | سْمِعْت | تْعِبْت |
+| **إنت** | فْهِمْت | عْرِفْت | سْمِعْت | تْعِبْت |
+| **إنتي** | فهمتي | عرفتي | سمعتي | تعبتي |
+| **هو** | فهم | عرف | سمع | تعب |
+| **هي** | فِهْمِت | عِرْفِت | سِمْعِت | تِعْبِت |
+| **نحنا** | فهمنا | عرفنا | سمعنا | تعبنا |
+| **إنتو** | فهمتوا | عرفتوا | سمعتوا | تعبتوا |
+| **هنن** | فهموا | عرفوا | سمعوا | تعبوا |
+
+## Vokabeln: Wörter für den Unterricht
+- **dars** = die Lektion
+	- درس
+- **su2aal** = die Frage
+	- سؤال
+- **jawaab** = die Antwort
+	- جواب
+- **kelmet** = das Wort
+	- كلمة
+- **jumlet** = der Satz
+	- جملة
+- **ma3naa** = die Bedeutung
+	- معنى
+- **2estaadh** = der Lehrer
+	- إستاذ
+- **2aanset** = die Lehrerin
+	- آنسة
+- **Taaleb / Taalbet** = der Schüler / die Schülerin
+	- طالب / طالبة
+- **ktaab** = das Buch
+	- كتاب
+- **daftar** = das Heft
+	- دفتر
+- **qalam** = der Stift
+	- قلم
+- **waZiifet** = die Hausaufgabe
+	- وظيفة
+- **lughat** = die Sprache
+	- لغة
+- **Sa77** = richtig
+	- صح
+- **ghalaT** = falsch
+	- غلط
+
+# 2. fe3el: weiter üben
+Wir üben weiter mit den vier fe3el-Verben: zuerst allein, dann mit kaan und seinen Schwestern.
+
+## Vom Muster zum Verb
+Jedes Verb hat drei Wurzelbuchstaben:
+- fehem → f-h-m
+	- فهم ← ف-ه-م
+
+Im Muster f-3-l ersetzt ihr f, 3 und l durch diese drei Buchstaben. Die Vokale bleiben gleich.
+- f3elt → fhemt
+	- فْعِلْت ← فْهِمْت
+- fe3lett → fehmett
+	- فِعْلِت ← فِهْمِت
+- f3elnaa → fhemnaa
+	- فْعِلْنا ← فْهِمْنا
+- fe3luu → fehmuu
+	- فِعْلوا ← فِهْموا
+
+Genauso:
+- 3reft, sme3t, t3ebt
+	- عْرِفْت، سْمِعْت، تْعِبْت
+
 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el, Teil 2#1. fe3el: Frag und antworte|Übung 1: fe3el: Frag und antworte]]
@@ -18,7 +98,7 @@ Wir üben weiter mit den vier fe3el-Verben aus Lektion 29: zuerst allein, dann m
 > - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Schreib es auf Arabisch|Übung 4: fe3el + kaan: Schreib es auf Arabisch]]
 > - [[Practice - fe3el, Teil 2#5. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 5: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
 
-# 2. Unterwegs
+# 3. Unterwegs
 
 ## Vier neue Verben
 - **rekeb** = er stieg ein, er fuhr (mit)
@@ -95,3 +175,26 @@ Wir üben weiter mit den vier fe3el-Verben aus Lektion 29: zuerst allein, dann m
 > - [[Practice - fe3el, Teil 2#10. unterwegs: Partnerübung|Übung 10: unterwegs: Partnerübung]]
 > - [[Practice - fe3el, Teil 2#11. unterwegs: Frag und antworte|Übung 11: unterwegs: Frag und antworte]]
 > - [[Practice - fe3el, Teil 2#12. unterwegs: Lesen: nach Damaskus|Übung 12: unterwegs: Lesen: nach Damaskus]]
+
+# 4. ba3d oder ba3deen?
+
+## ba3d = nach
+Nach **ba3d** kommt immer ein Wort:
+- ba3d el-dars = nach der Lektion
+	- بعد الدرس
+- ba3d el-shughl = nach der Arbeit
+	- بعد الشغل
+
+##### Beispiel
+- t3ebt ba3d el-dars.
+	- تْعِبْت بعد الدرس.
+	- Ich wurde nach der Lektion müde.
+
+## ba3deen = danach, dann
+**ba3deen** steht allein. Es verbindet zwei Schritte in einer Geschichte.
+- fhemnaa el-dars, ba3deen katabnaa el-waZiifet.
+	- فهمنا الدرس، بعدين كتبنا الوظيفة.
+	- Wir verstanden die Lektion, dann schrieben wir die Hausaufgabe.
+
+> [!tip] Jetzt üben
+> - [[Practice - fe3el, Teil 2#13. ba3d oder ba3deen?|Übung 13: ba3d oder ba3deen?]]

@@ -12,10 +12,11 @@ Vorher: [[Explanation - fe3el|Lektion 29: fe3el]] · Übungen: [[Practice - fe3e
 Wir üben weiter mit den vier fe3el-Verben aus Lektion 29: zuerst allein, dann mit kaan und seinen Schwestern.
 
 > [!tip] Jetzt üben
-> - [[Practice - fe3el, Teil 2#1. fe3el: Lesen: im Unterricht|Übung 1: fe3el: Lesen: im Unterricht]]
-> - [[Practice - fe3el, Teil 2#2. fe3el + kaan: Wähle das richtige Wort|Übung 2: fe3el + kaan: Wähle das richtige Wort]]
-> - [[Practice - fe3el, Teil 2#3. fe3el + kaan: Schreib es auf Arabisch|Übung 3: fe3el + kaan: Schreib es auf Arabisch]]
-> - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 4: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
+> - [[Practice - fe3el, Teil 2#1. fe3el: Frag und antworte|Übung 1: fe3el: Frag und antworte]]
+> - [[Practice - fe3el, Teil 2#2. fe3el: Lesen: im Unterricht|Übung 2: fe3el: Lesen: im Unterricht]]
+> - [[Practice - fe3el, Teil 2#3. fe3el + kaan: Wähle das richtige Wort|Übung 3: fe3el + kaan: Wähle das richtige Wort]]
+> - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Schreib es auf Arabisch|Übung 4: fe3el + kaan: Schreib es auf Arabisch]]
+> - [[Practice - fe3el, Teil 2#5. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 5: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
 
 # 2. Unterwegs
 
@@ -87,10 +88,10 @@ Wir üben weiter mit den vier fe3el-Verben aus Lektion 29: zuerst allein, dann m
 	- Das Flugzeug kam vor kurzem an.
 
 > [!tip] Jetzt üben
-> - [[Practice - fe3el, Teil 2#5. unterwegs: Wähle die richtige Form|Übung 5: unterwegs: Wähle die richtige Form]]
-> - [[Practice - fe3el, Teil 2#6. unterwegs: Füll die Lücken|Übung 6: unterwegs: Füll die Lücken]]
-> - [[Practice - fe3el, Teil 2#7. unterwegs: bi-, min oder 3a-?|Übung 7: unterwegs: bi-, min oder 3a-?]]
-> - [[Practice - fe3el, Teil 2#8. unterwegs: Schreib es auf Arabisch|Übung 8: unterwegs: Schreib es auf Arabisch]]
-> - [[Practice - fe3el, Teil 2#9. unterwegs: Partnerübung|Übung 9: unterwegs: Partnerübung]]
-> - [[Practice - fe3el, Teil 2#10. unterwegs: Frag und antworte|Übung 10: unterwegs: Frag und antworte]]
-> - [[Practice - fe3el, Teil 2#11. unterwegs: Lesen: nach Damaskus|Übung 11: unterwegs: Lesen: nach Damaskus]]
+> - [[Practice - fe3el, Teil 2#6. unterwegs: Wähle die richtige Form|Übung 6: unterwegs: Wähle die richtige Form]]
+> - [[Practice - fe3el, Teil 2#7. unterwegs: Füll die Lücken|Übung 7: unterwegs: Füll die Lücken]]
+> - [[Practice - fe3el, Teil 2#8. unterwegs: bi-, min oder 3a-?|Übung 8: unterwegs: bi-, min oder 3a-?]]
+> - [[Practice - fe3el, Teil 2#9. unterwegs: Schreib es auf Arabisch|Übung 9: unterwegs: Schreib es auf Arabisch]]
+> - [[Practice - fe3el, Teil 2#10. unterwegs: Partnerübung|Übung 10: unterwegs: Partnerübung]]
+> - [[Practice - fe3el, Teil 2#11. unterwegs: Frag und antworte|Übung 11: unterwegs: Frag und antworte]]
+> - [[Practice - fe3el, Teil 2#12. unterwegs: Lesen: nach Damaskus|Übung 12: unterwegs: Lesen: nach Damaskus]]

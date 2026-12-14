@@ -8,7 +8,53 @@ lektion: 30
 ---
 Übungen zu Lektion 30. Erklärung: [[Explanation - fe3el, Teil 2|fe3el, Teil 2]]
 
-# 1. fe3el: Lesen: im Unterricht
+# 1. fe3el: Frag und antworte
+Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
+1. fhemtuu el-dars?
+	- فهمتوا الدرس؟
+2. sme3t el-su2aal?
+	- سْمِعْت السؤال؟
+3. 3reftii el-jawaab?
+	- عرفتي الجواب؟
+4. t3ebtuu?
+	- تعبتوا؟
+5. miin 3eref el-jawaab?
+	- مين عرف الجواب؟
+6. 2u5tak te3bett?
+	- أختك تِعْبِت؟
+7. shuu sme3t?
+	- شو سْمِعْت؟
+8. miin fehem el-jumlet?
+	- مين فهم الجملة؟
+9. fhemtuu el-jumlet?
+	- فهمتوا الجملة؟
+10. 3reftii el-kelmet?
+	- عرفتي الكلمة؟
+
+##### Lösung
+Beispielantworten:
+1. 2ee, fhemnaa. / la2, maa fhemnaa.
+	- إي، فهمنا. / لأ، ما فهمنا.
+2. 2ee, sme3toh. / la2, maa sme3toh.
+	- إي، سْمِعْتُه. / لأ، ما سْمِعْتُه.
+3. 2ee, 3reft el-jawaab.
+	- إي، عْرِفْت الجواب.
+4. 2ee, t3ebnaa kthiir. / la2, maa t3ebnaa.
+	- إي، تعبنا كتير. / لأ، ما تعبنا.
+5. laylaa 3erfett el-jawaab.
+	- ليلى عِرْفِت الجواب.
+6. 2ee, te3bett.
+	- إي، تِعْبِت.
+7. sme3t el-su2aal.
+	- سْمِعْت السؤال.
+8. kariim fehem el-jumlet.
+	- كريم فهم الجملة.
+9. 2ee, fhemnaahaa. / la2, maa fhemnaahaa.
+	- إي، فهمناها. / لأ، ما فهمناها.
+10. 2ee, 3refta. / la2, maa 3refta.
+	- إي، عْرِفْتها. / لأ، ما عْرِفْتها.
+
+# 2. fe3el: Lesen: im Unterricht
 **So funktioniert es:**
 1. Lest die Geschichte allein. Es gibt keine Übersetzung: Versucht, sie selbst zu verstehen.
 2. Unterstreicht jedes Wort, das ihr nicht versteht.
@@ -61,7 +107,7 @@ ba3d el-dars 3amalnaa el-waZiifet, w t3ebnaa kthiir.
 7. la2, kaan ghalaT.
 	- لأ، كان غلط.
 
-# 2. fe3el + kaan: Wähle das richtige Wort
+# 3. fe3el + kaan: Wähle das richtige Wort
 Setzt das richtige Wort ein: kaan, Saar, Dall, lessaa oder maa 3aad, in der richtigen Form. Der deutsche Satz hilft euch.
 1. 2anaa ....... Taaleb, ba3deen Sert 2estaadh.
 	- أنا ....... طالب، بعدين صرت إستاذ.
@@ -126,7 +172,7 @@ Setzt das richtige Wort ein: kaan, Saar, Dall, lessaa oder maa 3aad, in der rich
 12. 2abii kaan muhandes, bass halla2 **maa 3aad** muhandes.
 	- أبي كان مهندس، بس هلأ ما عاد مهندس.
 
-# 3. fe3el + kaan: Schreib es auf Arabisch
+# 4. fe3el + kaan: Schreib es auf Arabisch
 Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 1. Ich verstand die Frage nicht, und die Antwort war falsch.
 2. Laila wusste die Bedeutung des Wortes, dann wurde die Antwort richtig.
@@ -155,7 +201,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 8. 3reftuu el-jawaab? – la2, maa 3refnaah.
 	- عرفتوا الجواب؟ – لأ، ما عرفناه.
 
-# 4. fe3el + kaan: Partnerübung: früher, dann, jetzt
+# 5. fe3el + kaan: Partnerübung: früher, dann, jetzt
 **So funktioniert es:**
 - **Partner A** liest die Stichwörter vor: früher → dann → jetzt.
 - **Partner B** erzählt es in einem Satz: kaan … ba3deen Saar … w halla2 lessaa / maa 3aad …
@@ -180,7 +226,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 	- **B:** saamii te3eb, bass Dall bil-dars, w fehem el-jumlet.
 		- سامي تعب، بس ضل بالدرس، وفهم الجملة.
 
-# 5. unterwegs: Wähle die richtige Form
+# 6. unterwegs: Wähle die richtige Form
 1. 2anaa (rkebt / rekbett) bil-baaS.
 	- أنا (رْكِبْت / رِكْبِت) بالباص.
 2. 2u5tii (nzelt / nezlett) min el-serviis.
@@ -232,7 +278,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 12. ni7naa maa **fhemnaa** el-Tariiq.
 	- نحنا ما فهمنا الطريق.
 
-# 6. unterwegs: Füll die Lücken
+# 7. unterwegs: Füll die Lücken
 Setzt das Verb in Klammern in die richtige Form.
 1. 2anaa ....... bil-serviis. (rekeb)
 	- أنا ....... بالسرفيس.
@@ -277,7 +323,7 @@ Setzt das Verb in Klammern in die richtige Form.
 10. 2anaa maa **fhemt** el-Tariiq.
 	- أنا ما فْهِمْت الطريق.
 
-# 7. unterwegs: bi-, min oder 3a-?
+# 8. unterwegs: bi-, min oder 3a-?
 Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 1. rkebnaa (bil-qiTaar / min el-qiTaar).
 	- ركبنا (بالقطار / من القطار).
@@ -306,7 +352,7 @@ Wählt das Richtige: rekeb **bi-**, nezel und Tele3 **min**, weSel **3a-**.
 6. el-Tayyaarat weSlett **3al-maTaar**.
 	- الطيارة وِصْلِت عالمطار.
 
-# 8. unterwegs: Schreib es auf Arabisch
+# 9. unterwegs: Schreib es auf Arabisch
 Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 1. Gestern stieg ich in den Bus und kam am Bahnhof an.
 2. Meine Schwester stieg vor dem Haus aus dem Taxi.
@@ -335,7 +381,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 8. 2abii seme3 el-qiTaar w Tele3 min el-beet.
 	- أبي سمع القطار وطلع من البيت.
 
-# 9. unterwegs: Partnerübung
+# 10. unterwegs: Partnerübung
 **So funktioniert es:**
 - **Partner A** liest den deutschen Satz vor.
 - **Partner B** sagt ihn auf Syrisch-Arabisch.
@@ -410,7 +456,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- **B:** el-wlaad rekbuu bil-qiTaar.
 		- الولاد ركبوا بالقطار.
 
-# 10. unterwegs: Frag und antworte
+# 11. unterwegs: Frag und antworte
 Partner A fragt, Partner B antwortet. Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
 1. rkebt bil-baaS el-yoom?
 	- رْكِبْت بالباص اليوم؟
@@ -448,7 +494,7 @@ Beispielantworten:
 8. 2ee, rekbuu bil-baaS. / la2, rekbuu bil-taaksii.
 	- إي، ركبوا بالباص. / لأ، ركبوا بالتاكسي.
 
-# 11. unterwegs: Lesen: nach Damaskus
+# 12. unterwegs: Lesen: nach Damaskus
 **So funktioniert es:**
 1. Lest die Geschichte allein. Es gibt keine Übersetzung: Versucht, sie selbst zu verstehen.
 2. Unterstreicht jedes Wort, das ihr nicht versteht.

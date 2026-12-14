@@ -199,7 +199,6 @@ Statt das Nomen zu wiederholen, hängt ihr es an das Verb, wie bei bedd: beddii 
 > - [[Practice - fe3el#3. fa3al oder fe3el?|Übung 3: fa3al oder fe3el?]]
 > - [[Practice - fe3el#4. fe3el: Schreib es auf Arabisch|Übung 4: fe3el: Schreib es auf Arabisch]]
 > - [[Practice - fe3el#5. fe3el: Partnerübung|Übung 5: fe3el: Partnerübung]]
-> - [[Practice - fe3el#6. fe3el: Frag und antworte|Übung 6: fe3el: Frag und antworte]]
 
 > [!info] Extra: Falsches Muster? Kein Problem.
 > Wenn ihr „sharab“ statt shereb sagt, versteht euch jeder. Es klingt nur weniger damaszenisch.

@@ -502,16 +502,16 @@ Beispielantworten:
 4. Beantwortet dann die Fragen.
 
 ## Geschichte: nach Damaskus
-2anaa saamii. mbaare7 bil-Sabaa7 2anaa w rfiiqii kariim Tle3naa min el-fenduq. rkebnaa bil-serviis, w nzelnaa qeddaam ma7aTTet el-qiTaar. ba3deen rkebnaa bil-qiTaar.
+2anaa saamii. mbaare7 el-Sube7 2anaa w rfiiqii kariim Tle3naa min el-fenduq. rkebnaa bil-serviis, w nzelnaa qeddaam ma7aTTet el-qiTaar. ba3deen rkebnaa bil-qiTaar.
 
-bil-Tariiq t3ebt kthiir, bass kariim maa te3eb. el-qiTaar weSel 3a-dimashq bil-DHuhr, w Tle3naa min el-ma7aTTat.
+bil-Tariiq t3ebt kthiir, bass kariim maa te3eb. el-qiTaar waSSal 3a-dimashq el-DHuhr, w Tle3naa min el-ma7aTTat.
 
 kariim 3eref el-Tariiq, bass 2anaa maa fhemt shii! ba3deen rkebnaa bil-taaksii, w wSelnaa 3al-beet bil-masaa.
 
 ## القصة
-أنا سامي. مبارح بالصباح أنا ورفيقي كريم طلعنا من الفندق. ركبنا بالسرفيس، ونزلنا قدام محطة القطار. بعدين ركبنا بالقطار.
+أنا سامي. مبارح الصبح أنا ورفيقي كريم طلعنا من الفندق. ركبنا بالسرفيس، ونزلنا قدام محطة القطار. بعدين ركبنا بالقطار.
 
-بالطريق تْعِبْت كتير، بس كريم ما تعب. القطار وصل عدمشق بالظهر، وطلعنا من المحطة.
+بالطريق تْعِبْت كتير، بس كريم ما تعب. القطار وَصَّل عدمشق الظهر، وطلعنا من المحطة.
 
 كريم عرف الطريق، بس أنا ما فْهِمْت شي! بعدين ركبنا بالتاكسي، ووصلنا عالبيت بالمسا.
 
@@ -522,8 +522,8 @@ kariim 3eref el-Tariiq, bass 2anaa maa fhemt shii! ba3deen rkebnaa bil-taaksii, 
 	- وين نزلوا من السرفيس؟
 3. kariim te3eb bil-Tariiq?
 	- كريم تعب بالطريق؟
-4. el-qiTaar weSel bil-masaa?
-	- القطار وصل بالمسا؟
+4. el-qiTaar waSSal bil-masaa?
+	- القطار وَصَّل بالمسا؟
 5. miin 3eref el-Tariiq?
 	- مين عرف الطريق؟
 6. rekbuu bil-taaksii?
@@ -536,8 +536,8 @@ kariim 3eref el-Tariiq, bass 2anaa maa fhemt shii! ba3deen rkebnaa bil-taaksii, 
 	- قدام محطة القطار.
 3. la2, maa te3eb. saamii te3eb.
 	- لأ، ما تعب. سامي تعب.
-4. la2, weSel bil-DHuhr.
-	- لأ، وصل بالظهر.
+4. la2, waSSal el-DHuhr.
+	- لأ، وَصَّل الظهر.
 5. kariim.
 	- كريم.
 6. 2ee, rekbuu bil-taaksii.

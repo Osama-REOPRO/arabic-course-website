@@ -107,6 +107,14 @@ ba3d el-dars 3amalnaa el-waZiifet, w t3ebnaa kthiir.
 7. la2, kaan ghalaT.
 	- لأ، كان غلط.
 
+**Übersetzung der Geschichte**
+
+Ich bin Laila. Gestern gab es eine Arabischstunde in der Schule. Der Lehrer schrieb eine Frage. Ich wusste die Antwort, aber Sami wusste die Antwort nicht. Samis Antwort war falsch, und meine Antwort war richtig.
+
+Dann las der Lehrer einen Satz. Wir hörten den Satz und verstanden die Bedeutung des Satzes. Aber Karim hörte nichts und verstand nichts!
+
+Nach der Lektion machten wir die Hausaufgabe und wurden sehr müde.
+
 # 3. fe3el + kaan: Wähle das richtige Wort
 Setzt das richtige Wort ein: kaan, Saar, Dall, lessaa oder maa 3aad, in der richtigen Form. Der deutsche Satz hilft euch.
 1. 2anaa ....... Taaleb, ba3deen Sert 2estaadh.

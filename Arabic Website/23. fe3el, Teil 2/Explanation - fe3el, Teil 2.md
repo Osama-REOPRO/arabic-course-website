@@ -8,7 +8,36 @@ lektion: 30
 ---
 Vorher: [[Explanation - fe3el|Lektion 29: fe3el]] · Übungen: [[Practice - fe3el, Teil 2|Übungen zu Lektion 30]]
 
-# 1. Hören und nachsprechen
+# 1. Wiederholung: Lektion 29
+Die Vergangenheit hat zwei Muster. Die „er“-Form zeigt euch, welches:
+- **fa3al**: zweimal a → katab
+	- كَتَب
+- **fe3el**: zweimal e → lebes
+	- لِبِس
+
+##### Beispiele
+- 2anaa katabt. – 2anaa lbest.
+	- أنا كَتَبْت. – أنا لْبِسْت.
+	- Ich schrieb. – Ich zog mich an.
+- hiyye katbett. – hiyye lebsett.
+	- هي كَتْبِت. – هي لِبْسِت.
+	- Sie schrieb. – Sie zog sich an.
+
+**-oh** und **-haa** am Verb: ihn / sie / es
+- fhemt el-su2aal? – 2ee, fhemtoh.
+	- فْهِمْت السؤال؟ – إي، فْهِمْتُه.
+	- Hast du die Frage verstanden? – Ja, ich habe sie verstanden.
+- fhemt el-jumlet? – 2ee, fhemta.
+	- فْهِمْت الجملة؟ – إي، فْهِمْتها.
+	- Hast du den Satz verstanden? – Ja, ich habe ihn verstanden.
+
+## Kurz gefragt: fa3al oder fe3el?
+Sagt für jedes Verb: fa3al oder fe3el? Dann sagt es für 2anaa und für hiyye.
+- katab, lebes, fehem, daras, seme3, Taba5, 3eref, ghasal
+	- كتب، لبس، فهم، درس، سمع، طبخ، عرف، غسل
+
+
+# 2. Hören und nachsprechen
 Ich lese langsam vor, ihr sprecht nach (Mikrofon aus).
 
 ## Vier fe3el-Verben, alle Personen
@@ -68,7 +97,7 @@ Ich lese langsam vor, ihr sprecht nach (Mikrofon aus).
 - **ghalaT** = falsch
 	- غلط
 
-# 2. fe3el: weiter üben
+# 3. fe3el: weiter üben
 Wir üben weiter mit den vier fe3el-Verben: zuerst allein, dann mit kaan und seinen Schwestern.
 
 ## Vom Muster zum Verb
@@ -101,7 +130,7 @@ Genauso:
 > - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Schreib es auf Arabisch|Übung 4: fe3el + kaan: Schreib es auf Arabisch]]
 > - [[Practice - fe3el, Teil 2#5. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 5: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
 
-# 3. Unterwegs
+# 4. Unterwegs
 
 ## Vier neue Verben
 - **rekeb** = er stieg ein, er fuhr (mit)
@@ -179,7 +208,7 @@ Genauso:
 > - [[Practice - fe3el, Teil 2#11. unterwegs: Frag und antworte|Übung 11: unterwegs: Frag und antworte]]
 > - [[Practice - fe3el, Teil 2#12. unterwegs: Lesen: nach Damaskus|Übung 12: unterwegs: Lesen: nach Damaskus]]
 
-# 4. ba3d oder ba3deen?
+# 5. ba3d oder ba3deen?
 
 ## ba3d = nach
 Nach **ba3d** kommt immer ein Wort:

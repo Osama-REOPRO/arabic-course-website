@@ -125,8 +125,8 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 6. Der Lehrer schrieb etwas.
 7. Sami verstand nichts.
 8. Sie (Plural) wussten nichts.
-9. Was hast du (f.) gehört? – Nichts.
-10. Was hat Sami verstanden? – Nichts.
+9. Was hast du (f.) gehört? – Gar nichts.
+10. Sami verstand gar nichts.
 
 ##### Lösung
 1. maa sme3t shii.
@@ -147,8 +147,8 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- ما عرفوا شي.
 9. shuu sme3tii? – walaa shii.
 	- شو سمعتي؟ – ولا شي.
-10. shuu fehem saamii? – walaa shii.
-	- شو فهم سامي؟ – ولا شي.
+10. saamii maa fehem walaa shii.
+	- سامي ما فهم ولا شي.
 
 # 4. fe3el + kaan: Wähle das richtige Wort
 Setzt das richtige Wort ein: kaan, Saar, Dall, lessaa oder maa 3aad, in der richtigen Form. Der deutsche Satz hilft euch.

@@ -170,11 +170,46 @@ Im Deutschen ist „nichts“ ein Wort. Auf Arabisch braucht ihr zwei: **maa** v
 	- شو سْمِعْت؟ – ولا شي.
 	- Was hast du gehört? – Gar nichts.
 
-
 > [!tip] Jetzt üben
 > - [[Practice - fe3el, Teil 2#1. fe3el: Frag und antworte|Übung 1: fe3el: Frag und antworte]]
 > - [[Practice - fe3el, Teil 2#2. fe3el: Lesen: im Unterricht|Übung 2: fe3el: Lesen: im Unterricht]]
 > - [[Practice - fe3el, Teil 2#3. shii: Schreib es auf Arabisch|Übung 3: shii: Schreib es auf Arabisch]]
+
+## Kurze Wiederholung: kaan und seine Schwestern
+
+| | Deutsch | |
+| --- | --- | --- |
+| **kaan** | war | früher |
+| **Saar** | wurde | der Weg |
+| **Dall** | blieb | der Weg |
+| **lessaa** | (immer) noch | jetzt |
+| **maa 3aad** | nicht mehr | jetzt |
+
+- كان، صار، ضل، لسا، ما عاد
+
+|            | kaan    | Saar    | Dall      | lessaa      | maa 3aad    |
+| ---------- | ------- | ------- | --------- | ----------- | ----------- |
+| **2anaa**  | kent    | Sert    | Dalleet   | lessaatii   | maa 3edt    |
+| **2inte**  | kent    | Sert    | Dalleet   | lessaatak   | maa 3edt    |
+| **2intii** | kentii  | Sertii  | Dalleetii | lessaatek   | maa 3edtii  |
+| **huwwe**  | kaan    | Saar    | Dall      | lessaatoh   | maa 3aad    |
+| **hiyye**  | kaanett | Saarett | Dallett   | lessaat'haa | maa 3aadett |
+| **ni7naa** | kennaa  | Sernaa  | Dalleenaa | lessaatnaa  | maa 3ednaa  |
+| **2intuu** | kentuu  | Sertuu  | Dalleetuu | lessaatkon  | maa 3edtuu  |
+| **hinnen** | kaanuu  | Saaruu  | Dalluu    | lessaat'hon | maa 3aaduu  |
+
+|          | كان   | صار   | ضل     | لسا    | ما عاد   |
+| -------- | ----- | ----- | ------ | ------ | -------- |
+| **أنا**  | كِنْت   | صِرْت   | ضلّيت   | لساتي  | ما عِدْت   |
+| **إنت**  | كِنْت   | صِرْت   | ضلّيت   | لساتَك  | ما عِدْت   |
+| **إنتي** | كنتي  | صرتي  | ضلّيتي  | لساتِك  | ما عدتي  |
+| **هو**   | كان   | صار   | ضلّ     | لساتُه  | ما عاد   |
+| **هي**   | كانِت  | صارِت  | ضلِّت    | لساتها | ما عادِت  |
+| **نحنا** | كنّا   | صرنا  | ضلّينا  | لساتنا | ما عدنا  |
+| **إنتو** | كنتوا | صرتوا | ضلّيتوا | لساتكن | ما عدتوا |
+| **هنن**  | كانوا | صاروا | ضلّوا   | لساتهن | ما عادوا |
+
+> [!tip] Jetzt üben
 > - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Wähle das richtige Wort|Übung 4: fe3el + kaan: Wähle das richtige Wort]]
 > - [[Practice - fe3el, Teil 2#5. fe3el + kaan: Schreib es auf Arabisch|Übung 5: fe3el + kaan: Schreib es auf Arabisch]]
 > - [[Practice - fe3el, Teil 2#6. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 6: fe3el + kaan: Partnerübung: früher, dann, jetzt]]

@@ -15,6 +15,30 @@ Die Vergangenheit hat zwei Muster. Die „er“-Form zeigt euch, welches:
 - **fe3el**: zweimal e → lebes
 	- لِبِس
 
+Das Muster für jede Person, mit f-3-l:
+
+| | fa3al | fe3el |
+| --- | --- | --- |
+| **2anaa** | fa3alt | f3elt |
+| **2inte** | fa3alt | f3elt |
+| **2intii** | fa3altii | f3eltii |
+| **huwwe** | fa3al | fe3el |
+| **hiyye** | fa3lett | fe3lett |
+| **ni7naa** | fa3alnaa | f3elnaa |
+| **2intuu** | fa3altuu | f3eltuu |
+| **hinnen** | fa3aluu | fe3luu |
+
+| | فَعَل | فِعِل |
+| --- | --- | --- |
+| **أنا** | فَعَلْت | فْعِلْت |
+| **إنت** | فَعَلْت | فْعِلْت |
+| **إنتي** | فَعَلْتي | فْعِلْتي |
+| **هو** | فَعَل | فِعِل |
+| **هي** | فَعْلِت | فِعْلِت |
+| **نحنا** | فَعَلْنا | فْعِلْنا |
+| **إنتو** | فَعَلْتوا | فْعِلْتوا |
+| **هنن** | فَعَلوا | فِعْلوا |
+
 ##### Beispiele
 - 2anaa katabt. – 2anaa lbest.
 	- أنا كَتَبْت. – أنا لْبِسْت.

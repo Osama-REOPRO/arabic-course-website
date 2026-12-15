@@ -165,6 +165,11 @@ Im Deutschen ist „nichts“ ein Wort. Auf Arabisch braucht ihr zwei: **maa** v
 	- ما فْهِمْت شي!
 	- Ich habe nichts verstanden!
 
+Als kurze Antwort, ohne Verb: **walaa shii** = nichts
+- shuu sme3t? – walaa shii.
+	- شو سْمِعْت؟ – ولا شي.
+	- Was hast du gehört? – Nichts.
+
 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el, Teil 2#1. fe3el: Frag und antworte|Übung 1: fe3el: Frag und antworte]]

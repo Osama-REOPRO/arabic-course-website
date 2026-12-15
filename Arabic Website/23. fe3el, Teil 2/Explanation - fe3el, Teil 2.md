@@ -77,6 +77,8 @@ Jedes Verb hat drei Wurzelbuchstaben:
 	- فهم ← ف-ه-م
 
 Im Muster f-3-l ersetzt ihr f, 3 und l durch diese drei Buchstaben. Die Vokale bleiben gleich.
+
+![[Lektion 30 - vom Muster zum Verb.svg]]
 - f3elt → fhemt
 	- فْعِلْت ← فْهِمْت
 - fe3lett → fehmett

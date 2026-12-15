@@ -146,13 +146,33 @@ Genauso:
 - 3reft, sme3t, t3ebt
 	- عْرِفْت، سْمِعْت، تْعِبْت
 
+## shii: etwas und nichts
+- **shii** = etwas
+	- شي
+- **maa** + Verb + **shii** = nichts
+	- ما … شي
+
+Im Deutschen ist „nichts“ ein Wort. Auf Arabisch braucht ihr zwei: **maa** vor dem Verb, **shii** nach dem Verb.
+
+##### Beispiele
+- sme3t shii? – 2ee, sme3t shii.
+	- سْمِعْت شي؟ – إي، سْمِعْت شي.
+	- Hast du etwas gehört? – Ja, ich habe etwas gehört.
+- kariim maa seme3 shii.
+	- كريم ما سمع شي.
+	- Karim hörte nichts.
+- maa fhemt shii!
+	- ما فْهِمْت شي!
+	- Ich habe nichts verstanden!
+
 
 > [!tip] Jetzt üben
 > - [[Practice - fe3el, Teil 2#1. fe3el: Frag und antworte|Übung 1: fe3el: Frag und antworte]]
 > - [[Practice - fe3el, Teil 2#2. fe3el: Lesen: im Unterricht|Übung 2: fe3el: Lesen: im Unterricht]]
-> - [[Practice - fe3el, Teil 2#3. fe3el + kaan: Wähle das richtige Wort|Übung 3: fe3el + kaan: Wähle das richtige Wort]]
-> - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Schreib es auf Arabisch|Übung 4: fe3el + kaan: Schreib es auf Arabisch]]
-> - [[Practice - fe3el, Teil 2#5. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 5: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
+> - [[Practice - fe3el, Teil 2#3. shii: Schreib es auf Arabisch|Übung 3: shii: Schreib es auf Arabisch]]
+> - [[Practice - fe3el, Teil 2#4. fe3el + kaan: Wähle das richtige Wort|Übung 4: fe3el + kaan: Wähle das richtige Wort]]
+> - [[Practice - fe3el, Teil 2#5. fe3el + kaan: Schreib es auf Arabisch|Übung 5: fe3el + kaan: Schreib es auf Arabisch]]
+> - [[Practice - fe3el, Teil 2#6. fe3el + kaan: Partnerübung: früher, dann, jetzt|Übung 6: fe3el + kaan: Partnerübung: früher, dann, jetzt]]
 
 # 4. Unterwegs
 
@@ -224,13 +244,13 @@ Genauso:
 	- Das Flugzeug kam vor kurzem an.
 
 > [!tip] Jetzt üben
-> - [[Practice - fe3el, Teil 2#6. unterwegs: Wähle die richtige Form|Übung 6: unterwegs: Wähle die richtige Form]]
-> - [[Practice - fe3el, Teil 2#7. unterwegs: Füll die Lücken|Übung 7: unterwegs: Füll die Lücken]]
-> - [[Practice - fe3el, Teil 2#8. unterwegs: bi-, min oder 3a-?|Übung 8: unterwegs: bi-, min oder 3a-?]]
-> - [[Practice - fe3el, Teil 2#9. unterwegs: Schreib es auf Arabisch|Übung 9: unterwegs: Schreib es auf Arabisch]]
-> - [[Practice - fe3el, Teil 2#10. unterwegs: Partnerübung|Übung 10: unterwegs: Partnerübung]]
-> - [[Practice - fe3el, Teil 2#11. unterwegs: Frag und antworte|Übung 11: unterwegs: Frag und antworte]]
-> - [[Practice - fe3el, Teil 2#12. unterwegs: Lesen: nach Damaskus|Übung 12: unterwegs: Lesen: nach Damaskus]]
+> - [[Practice - fe3el, Teil 2#7. unterwegs: Wähle die richtige Form|Übung 7: unterwegs: Wähle die richtige Form]]
+> - [[Practice - fe3el, Teil 2#8. unterwegs: Füll die Lücken|Übung 8: unterwegs: Füll die Lücken]]
+> - [[Practice - fe3el, Teil 2#9. unterwegs: bi-, min oder 3a-?|Übung 9: unterwegs: bi-, min oder 3a-?]]
+> - [[Practice - fe3el, Teil 2#10. unterwegs: Schreib es auf Arabisch|Übung 10: unterwegs: Schreib es auf Arabisch]]
+> - [[Practice - fe3el, Teil 2#11. unterwegs: Partnerübung|Übung 11: unterwegs: Partnerübung]]
+> - [[Practice - fe3el, Teil 2#12. unterwegs: Frag und antworte|Übung 12: unterwegs: Frag und antworte]]
+> - [[Practice - fe3el, Teil 2#13. unterwegs: Lesen: nach Damaskus|Übung 13: unterwegs: Lesen: nach Damaskus]]
 
 # 5. ba3d oder ba3deen?
 
@@ -253,4 +273,4 @@ Nach **ba3d** kommt immer ein Wort:
 	- Wir verstanden die Lektion, dann schrieben wir die Hausaufgabe.
 
 > [!tip] Jetzt üben
-> - [[Practice - fe3el, Teil 2#13. ba3d oder ba3deen?|Übung 13: ba3d oder ba3deen?]]
+> - [[Practice - fe3el, Teil 2#14. ba3d oder ba3deen?|Übung 14: ba3d oder ba3deen?]]

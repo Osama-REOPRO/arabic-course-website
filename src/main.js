@@ -68,6 +68,8 @@ const el = {
   categories: document.getElementById('categories'),
   downloadBtn: document.getElementById('downloadBtn'),
   settingsBtn: document.getElementById('settingsBtn'),
+  menuBtn: document.getElementById('menuBtn'),
+  menuLabel: document.getElementById('menuLabel'),
   settingsPanel: document.getElementById('settingsPanel'),
   app: document.getElementById('app'),
 };
@@ -79,8 +81,11 @@ el.downloadBtn.textContent = UI.download;
 el.downloadBtn.title = UI.downloadTitle;
 el.settingsBtn.addEventListener('click', toggleSettings);
 el.downloadBtn.addEventListener('click', () => window.print());
+el.menuBtn.addEventListener('click', () => setMenuOpen(!document.documentElement.classList.contains('nav-open')));
 window.addEventListener('hashchange', render);
 document.addEventListener('click', (e) => {
+  // phone menu: close when tapping outside of it
+  if (!el.categories.contains(e.target) && !el.menuBtn.contains(e.target)) setMenuOpen(false);
   if (!el.settingsPanel.hidden && !el.settingsPanel.contains(e.target) && e.target !== el.settingsBtn) {
     el.settingsPanel.hidden = true;
   }
@@ -102,7 +107,15 @@ function render() {
   window.scrollTo(0, 0);
 }
 
+// Phone menu (only visible on narrow screens, see .menu-btn in styles.css).
+function setMenuOpen(open) {
+  document.documentElement.classList.toggle('nav-open', open);
+  el.menuBtn.setAttribute('aria-expanded', String(open));
+}
+
 function renderCategories(route) {
+  setMenuOpen(false);
+  el.menuLabel.textContent = CATEGORY_LABELS[route.category] || UI.brand;
   el.categories.innerHTML = '';
   for (const cat of CATEGORIES) {
     const a = document.createElement('a');
@@ -110,6 +123,7 @@ function renderCategories(route) {
     a.textContent = CATEGORY_LABELS[cat];
     a.className = 'category-link';
     if (route.category === cat) a.classList.add('active');
+    a.addEventListener('click', () => setMenuOpen(false));
     el.categories.appendChild(a);
   }
 }

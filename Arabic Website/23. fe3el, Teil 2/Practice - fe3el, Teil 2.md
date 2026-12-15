@@ -246,28 +246,34 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch. Jeder Satz hat zwei Teile.
 
 # 6. fe3el + kaan: Partnerübung: früher, dann, jetzt
 **So funktioniert es:**
-- **Partner A** liest die Stichwörter vor: früher → dann → jetzt.
-- **Partner B** erzählt es in einem Satz: kaan … ba3deen Saar … w halla2 lessaa / maa 3aad …
+- **Partner A** liest die Stichwörter vor.
+- **Partner B** sagt es in einem Satz auf Syrisch-Arabisch.
 - Partner A prüft mit der Lösung. Tauscht die Rollen nach jedem Satz.
 
-1. **A:** Mein Bruder: Schüler → Lehrer → immer noch Lehrer
-	- **B:** 2a5ii kaan Taaleb, ba3deen Saar 2estaadh, w halla2 lessaatoh 2estaadh.
-		- أخي كان طالب، بعدين صار إستاذ، وهلأ لساته إستاذ.
-2. **A:** Laila: Schülerin → Ingenieurin → keine Ingenieurin mehr
-	- **B:** laylaa kaanett Taalbet, ba3deen Saarett muhandiset, w halla2 maa 3aadett muhandiset.
-		- ليلى كانت طالبة، بعدين صارت مهندسة، وهلأ ما عادت مهندسة.
-3. **A:** ich: Schüler → Ingenieur → immer noch Ingenieur
-	- **B:** kent Taaleb, ba3deen Sert muhandes, w halla2 lessaatii muhandes.
-		- كنت طالب، بعدين صرت مهندس، وهلأ لساتي مهندس.
-4. **A:** die Antwort: falsch → richtig → immer noch richtig
-	- **B:** el-jawaab kaan ghalaT, ba3deen Saar Sa77, w halla2 lessaatoh Sa77.
-		- الجواب كان غلط، بعدين صار صح، وهلأ لساته صح.
-5. **A:** es gab eine Hausaufgabe → jetzt keine Hausaufgabe mehr
-	- **B:** kaan fii waZiifet, w halla2 maa 3aad fii waZiifet.
-		- كان في وظيفة، وهلأ ما عاد في وظيفة.
+1. **A:** Laila: hörte die Frage → wusste die Antwort → die Antwort war richtig
+	- **B:** laylaa sem3ett el-su2aal, w 3erfett el-jawaab, w el-jawaab kaan Sa77.
+		- ليلى سِمْعِت السؤال، وعِرْفِت الجواب، والجواب كان صح.
+2. **A:** ich: verstand den Satz nicht → las den Satz → dann verstand ich ihn
+	- **B:** maa fhemt el-jumlet, ba3deen qara2t el-jumlet w fhemta.
+		- ما فْهِمْت الجملة، بعدين قرأت الجملة وفْهِمْتها.
+3. **A:** wir: wurden müde → blieben aber in der Schule → jetzt immer noch in der Schule
+	- **B:** t3ebnaa, bass Dalleenaa bil-madraset, w halla2 lessaatnaa bil-madraset.
+		- تْعِبْنا، بس ضلّينا بالمدرسة، وهلأ لساتنا بالمدرسة.
+4. **A:** es gab eine Frage → wir wussten die Antwort nicht
+	- **B:** kaan fii su2aal, bass maa 3refnaa el-jawaab.
+		- كان في سؤال، بس ما عْرِفْنا الجواب.
+5. **A:** Hast du (f.) die Lehrerin gehört? → Ja, aber ich habe nichts verstanden.
+	- **B:** sme3tii el-2aanset? – 2ee, sme3ta, bass maa fhemt shii.
+		- سمعتي الآنسة؟ – إي، سْمِعْتها، بس ما فْهِمْت شي.
 6. **A:** Sami: müde → blieb in der Lektion → verstand den Satz
 	- **B:** saamii te3eb, bass Dall bil-dars, w fehem el-jumlet.
 		- سامي تعب، بس ضل بالدرس، وفهم الجملة.
+7. **A:** meine Schwester: Studentin an der Uni → verstand die arabische Sprache → wurde Lehrerin
+	- **B:** 2u5tii kaanett Taalbet bil-jaam3at, fehmett el-lughat el-3arabiyyet, w ba3deen Saarett 2aanset.
+		- أختي كانت طالبة بالجامعة، فِهْمِت اللغة العربية، وبعدين صارت آنسة.
+8. **A:** Habt ihr die Frage gehört? → Ja, wir haben sie gehört, und wir wussten die Antwort.
+	- **B:** sme3tuu el-su2aal? – 2ee, sme3naah, w 3refnaa el-jawaab.
+		- سمعتوا السؤال؟ – إي، سمعناه، وعْرِفْنا الجواب.
 
 # 7. unterwegs: Wähle die richtige Form
 1. 2anaa (rkebt / rekbett) bil-baaS.

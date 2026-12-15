@@ -165,13 +165,10 @@ Im Deutschen ist „nichts“ ein Wort. Auf Arabisch braucht ihr zwei: **maa** v
 	- ما فْهِمْت شي!
 	- Ich habe nichts verstanden!
 
-**walaa shii** = gar nichts. Es geht allein, als kurze Antwort, oder mit dem Verb:
+**walaa shii** = gar nichts
 - shuu sme3t? – walaa shii.
 	- شو سْمِعْت؟ – ولا شي.
 	- Was hast du gehört? – Gar nichts.
-- maa fhemt walaa shii.
-	- ما فْهِمْت ولا شي.
-	- Ich habe gar nichts verstanden.
 
 
 > [!tip] Jetzt üben

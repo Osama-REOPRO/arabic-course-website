@@ -59,7 +59,7 @@ const FONT_STACKS = {
 };
 
 let settings = { ...DEFAULT_SETTINGS, ...load('settings', {}) };
-let solutionsCollapsed = false; // solutions panel pushed to the side (this visit only)
+let solutionsCollapsed = true; // solutions panel starts pushed to the side; opening it lasts for this visit only
 let solutionsCleanup = null;
 
 // --- elements ----------------------------------------------------------------

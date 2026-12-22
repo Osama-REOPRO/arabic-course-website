@@ -133,3 +133,15 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 - **3ammoo** (m.) – Onkel (höfliche Anrede für einen älteren Mann)
 	- عمو
 	- عَمّو
+
+- **3eelet** (f.) – die Familie
+	- عيلة
+	- عيلِة
+
+- **neswaan** (Pl.) – die Frauen
+	- نسوان
+	- نِسوان
+
+- **2ism** (m.) – der Name
+	- اسم
+	- اِسم

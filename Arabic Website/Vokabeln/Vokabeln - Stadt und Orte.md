@@ -102,3 +102,33 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- محطة
 	- مَحَطَّة
 	- Hinweis: ma7aTTet baanziin = Tankstelle, ma7aTTet qiTaar = Bahnhof, ma7aTTet baaS = Bushaltestelle. Mit el- bleibt der Vokal: ma7aTTet el-qiTaar
+
+- **mashfaa** (m.) – das Krankenhaus
+	- مشفى
+	- مَشفى
+
+- **maSraf** (m.) – die Bank
+	- مصرف
+	- مَصرَف
+
+- **maT3am** (m.) – das Restaurant
+	- مطعم
+	- مَطعَم
+	- Plural: maTaa3em
+
+- **qaryet** (f.) – das Dorf
+	- قرية
+	- قَريِة
+
+- **shurTat** (f.) – die Polizei
+	- شرطة
+	- شُرطَة
+
+- **Seedaliyyet** (f.) – die Apotheke
+	- صيدلية
+	- صيدَليِّة
+	- Plural: Seedaliyyaatt
+
+- **waTan** (m.) – die Heimat
+	- وطن
+	- وَطَن

@@ -106,3 +106,92 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- بد
 	- بِدّ
 	- Hinweis: beddii = ich will, beddak / beddek = du willst (m. / f.), beddoh = er will, bedd'haa = sie will, beddnaa = wir wollen, beddkon = ihr wollt, bedd'hon = sie wollen. shuu beddek? = Was möchtest du? (zu einer Frau). Verneinung mit maa: maa beddii
+
+- **2akiid** (Adv.) – sicher, natürlich
+	- أكيد
+	- أَكيد
+
+- **2ee** (Partikel) – ja
+	- إي
+	- إي
+
+- **3am** (Partikel) – gerade (vor dem Verb: er ist gerade dabei)
+	- عم
+	- عَم
+
+- **3an** (Präp.) – von (weg), über
+	- عن
+	- عَن
+
+- **ba3deen** (Adv.) – danach, dann
+	- بعدين
+	- بَعدين
+
+- **fii** (Partikel) – es gibt
+	- في
+	- في
+
+- **kamaan** (Adv.) – auch
+	- كمان
+	- كَمان
+
+- **la2** (Partikel) – nein
+	- لأ
+	- لَأ
+
+- **lessaa** (Adv.) – noch
+	- لسا
+	- لِسّا
+
+- **maa** (Partikel) – nicht (vor Verben, fii und bedd)
+	- ما
+	- ما
+
+- **min** (Präp.) – von, aus
+	- من
+	- مِن
+
+- **mithl** (Präp.) – wie
+	- مثل
+	- مِثل
+
+- **muu** (Partikel) – nicht, kein (vor Nomen und Adjektiven: haadaa muu beet)
+	- مو
+	- مو
+
+- **qabl** (Präp.) – vor (zeitlich)
+	- قبل
+	- قَبل
+
+- **ra7** (Partikel) – werden (Zukunft)
+	- رح
+	- رَح
+
+- **shii** (m.) – etwas
+	- شي
+	- شي
+
+- **shway** (Adv.) – ein bisschen
+	- شوي
+	- شوَي
+
+- **Tab** (Partikel) – also, dann (für eine Folgefrage)
+	- طب
+	- طَب
+
+- **thneen** (Zahl) – zwei
+	- ثنين
+	- ثنين
+
+- **maa 3aad** (Ausdruck) – nicht mehr
+	- ما عاد
+	- مَا عَاد
+	- Wurzel: 3-w-d
+
+- **walaa shii** (Ausdruck) – gar nichts
+	- ولا شي
+	- وَلا شي
+
+- **qabl 2usbuu3** (Ausdruck) – vor einer Woche, letzte Woche
+	- قبل أسبوع
+	- قَبل أُسبوع

@@ -70,3 +70,57 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- معلومات
 	- مَعلومات
 	- Wurzel: 3-l-m
+
+- **jawaab** (m.) – die Antwort
+	- جواب
+	- جَواب
+
+- **jumlet** (f.) – der Satz
+	- جملة
+	- جُملِة
+	- Wurzel: j-m-l
+
+- **kelmet** (f.) – das Wort
+	- كلمة
+	- كِلمِة
+	- Wurzel: k-l-m
+
+- **ma3naa** (m.) – die Bedeutung
+	- معنى
+	- مَعنى
+
+- **su2aal** (m.) – die Frage
+	- سؤال
+	- سُؤال
+
+- **waZiifet** (f.) – die Hausaufgabe
+	- وظيفة
+	- وَظيفِة
+
+- **Sa77** (Adj.) – richtig
+	- صح
+	- صَحّ
+
+- **ghalaT** (Adj.) – falsch
+	- غلط
+	- غَلَط
+
+- **mithaal** (m.) – das Beispiel
+	- مثال
+	- مِثال
+
+- **masTarat** (f.) – das Lineal
+	- مسطرة
+	- مَسطَرَة
+
+- **ma77aayet** (f.) – der Radiergummi
+	- محاية
+	- مَحّايِة
+
+- **barraayet** (f.) – der Anspitzer
+	- براية
+	- بَرّايِة
+
+- **shantaayet madraset** (Ausdruck) – die Schultasche
+	- شنتاية مدرسة
+	- شَنتايِة مَدرَسِة

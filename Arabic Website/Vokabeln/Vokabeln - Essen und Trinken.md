@@ -83,3 +83,11 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- علبة
 	- عِلبِة
 	- Plural: 3elab, 3elbaatt
+
+- **shaay** (m.) – der Tee
+	- شاي
+	- شاي
+
+- **tuunat** (f.) – der Thunfisch
+	- تونة
+	- تونَة

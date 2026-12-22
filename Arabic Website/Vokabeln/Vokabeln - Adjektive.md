@@ -186,3 +186,25 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- مقروء
 	- مَقروء
 	- Wurzel: q-r-2
+
+- **2akthar** (Adj.) – mehr
+	- أكثر
+	- أَكثَر
+
+- **2awwal** (Adj.) – erste(r)
+	- أول
+	- أَوَّل
+
+- **3ariiD** (Adj.) – breit
+	- عريض
+	- عَريض
+
+- **maaDii / maaDyet** (Adj.) – vergangen, letzte(r)
+	- ماضي / ماضية
+	- مَاضِي / مَاضْيِة
+	- Wurzel: m-D-y
+
+- **suurii** (Adj.) – syrisch; der Syrer
+	- سوري
+	- سوري
+	- Plural: suuriyyiin

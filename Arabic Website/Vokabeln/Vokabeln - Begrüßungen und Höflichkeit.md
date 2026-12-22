@@ -76,3 +76,35 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- مَع السَلامِة
 	- Hinweis: gesprochen „ma3 es-salaamet“. Die Antwort ist gleich
 	- Video: https://youtu.be/TtrzAylCE3w
+
+- **5eer** (m.) – das Gute
+	- خير
+	- خير
+
+- **bi-5eer** (Ausdruck) – gut (mir geht es gut)
+	- بخير
+	- بِخير
+
+- **el-7amdellaah** (Ausdruck) – Gott sei Dank (oft als Antwort auf kiifak: mir geht es gut)
+	- الحمد لله
+	- الحَمدِ لِلّٰه
+
+- **min zamaan maa shifnaak!** (Ausdruck) – Lange nicht gesehen!
+	- من زمان ما شفناك!
+	- مِن زَمان مَا شِفنَاك!
+
+- **shebak?** (Ausdruck) – Was ist los mit dir?
+	- شبك؟
+	- شِبَك؟
+
+- **shuu 2ismak? / shuu 2ismek?** (Ausdruck) – Wie heißt du?
+	- شو اسمك؟ / شو اسمك؟
+	- شو اِسمَك؟ / شو اِسمِك؟
+
+- **tsharrafnaa** (Ausdruck) – Sehr erfreut!
+	- تشرفنا
+	- تشَرَّفنا
+
+- **w 2anaa bil-2akthar** (Ausdruck) – Ganz meinerseits! (Antwort auf tsharrafnaa)
+	- وأنا بالأكثر
+	- وأَنا بِالأَكثَر

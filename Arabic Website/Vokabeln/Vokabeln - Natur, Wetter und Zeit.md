@@ -147,3 +147,39 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- شتوية
 	- شَتويِّة
 	- Hinweis: im Libanon sagt man shitee (wie im Lied von Fairuz: el-shitee, gesprochen „esh-shitee“)
+
+- **2usbuu3** (m.) – die Woche
+	- أسبوع
+	- أُسبوع
+
+- **masaa** (m.) – der Abend
+	- مسا
+	- مَسا
+
+- **Sube7** (m.) – der Morgen
+	- صبح
+	- صُبِح
+
+- **saa3at** (f.) – die Uhr, die Stunde
+	- ساعة
+	- ساعَة
+
+- **senet** (f.) – das Jahr
+	- سنة
+	- سِنِة
+
+- **zamaan** (m.) – die Zeit, früher
+	- زمان
+	- زَمان
+
+- **jabal** (m.) – der Berg
+	- جبل
+	- جَبَل
+
+- **naar** (f.) – das Feuer
+	- نار
+	- نار
+
+- **el-2usbuu3 el-maaDii** (Ausdruck) – letzte Woche
+	- الأسبوع الماضي
+	- الأُسبوع المَاضِي

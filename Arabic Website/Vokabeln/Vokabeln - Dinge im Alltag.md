@@ -25,3 +25,30 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- ذهب
 	- ذَهَب
 	- Hinweis: in Damaskus gesprochen „dahab“
+
+- **kambyuutar** (m.) – der Computer
+	- كمبيوتر
+	- كَمبيوتَر
+	- Plural: kambyuutaraatt
+
+- **lambat** (f.) – die Lampe, die Glühbirne
+	- لمبة
+	- لَمبَة
+
+- **le3bet** (f.) – das Spiel, das Spielzeug
+	- لعبة
+	- لِعبِة
+	- Plural: 2al3aab
+
+- **talifoon** (m.) – das Telefon
+	- تلفون
+	- تَلِفون
+	- Plural: talifoonaatt
+
+- **Suurat** (f.) – das Foto, das Bild
+	- صورة
+	- صورَة
+
+- **ghraaD** (Pl.) – die Sachen, die Dinge
+	- غراض
+	- غراض

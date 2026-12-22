@@ -91,3 +91,8 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- نَظّارَة
 	- Plural: naDDHaaraatt
 	- Hinweis: in Damaskus gesprochen „naDDaarat“. naDDHaarat shamsiyyet = Sonnenbrille
+
+- **badlet** (f.) – der Anzug
+	- بدلة
+	- بَدلِة
+	- Plural: badlaatt

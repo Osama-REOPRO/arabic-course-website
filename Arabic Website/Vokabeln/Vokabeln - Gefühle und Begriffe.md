@@ -53,3 +53,15 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- اقتصاد
 	- اِقتِصاد
 	- Hinweis: kommt aus dem Hocharabischen (fuS7aa), deshalb mit echtem q gesprochen, auch in Damaskus
+
+- **farq** (m.) – der Unterschied
+	- فرق
+	- فَرق
+
+- **naSr** (m.) – der Sieg
+	- نصر
+	- نَصر
+
+- **riyaaDat** (f.) – der Sport
+	- رياضة
+	- رِياضَة

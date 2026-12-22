@@ -35,3 +35,7 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- لمين
 	- لَمين
 	- Hinweis: la-miin haad el-ktaab? = Wem gehört dieses Buch? Das bedeutet dasselbe wie ktaab miin?
+
+- **leesh** (Fragewort) – warum?
+	- ليش
+	- ليش

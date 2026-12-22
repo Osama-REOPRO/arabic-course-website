@@ -31,3 +31,35 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- يلي
 	- يَلّي
 	- Hinweis: immer dieselbe Form, für maskulin, feminin und Plural: el-qamiiS yallii bil-5zaanet = das Hemd, das im Schrank ist
+
+- **2inte / 2intii** (Pronomen) – du
+	- إنت / إنتي
+	- إِنتِ / إِنتي
+
+- **2intuu** (Pronomen) – ihr
+	- إنتو
+	- إِنتو
+
+- **hinnen** (Pronomen) – sie (Plural)
+	- هنن
+	- هِنِّن
+
+- **hiyye** (Pronomen) – sie (Singular)
+	- هي
+	- هِيِّ
+
+- **huwwe** (Pronomen) – er
+	- هو
+	- هُوِّ
+
+- **ni7naa** (Pronomen) – wir
+	- نحنا
+	- نِحنا
+
+- **yaah** (Pronomen) – es, ihn (als Objekt, nach bedd)
+	- ياه
+	- يّاه
+
+- **7aal** (m.) – selbst, sich (immer mit Endung)
+	- حال
+	- حال

@@ -47,3 +47,12 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 - **faraashet** (f.) – der Schmetterling
 	- فراشة
 	- فَراشِة
+
+- **baTTat** (f.) – die Ente
+	- بطة
+	- بَطّة
+	- Plural: baTTaatt, baTT
+
+- **Dab3** (m.) – die Hyäne
+	- ضبع
+	- ضَبع

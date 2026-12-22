@@ -47,3 +47,30 @@ Jeder Eintrag: **Umschrift** (Wortart) – Deutsch, darunter die arabische Schri
 	- تذكرة
 	- تَذكَرَة
 	- Hinweis: tadhkaret safar = Fahrkarte. In Damaskus gesprochen „tazkarat“
+
+- **fenduq** (m.) – das Hotel
+	- فندق
+	- فِندُق
+
+- **maTaar** (m.) – der Flughafen
+	- مطار
+	- مَطار
+	- Wurzel: T-y-r
+
+- **serviis** (m.) – der Minibus, das Sammeltaxi
+	- سرفيس
+	- سِرفيس
+
+- **taaksii** (m.) – das Taxi
+	- تاكسي
+	- تاكسي
+
+- **Tayyaarat** (f.) – das Flugzeug
+	- طيارة
+	- طَيّارَة
+	- Plural: Tayyaaraatt
+	- Wurzel: T-y-r
+
+- **hawiyyet** (f.) – der Ausweis, die Identität
+	- هوية
+	- هَوِيِّة

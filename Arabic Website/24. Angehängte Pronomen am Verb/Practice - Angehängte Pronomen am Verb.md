@@ -520,7 +520,7 @@ Beispielantworten:
 - **el-2estaadh:** kariim, sme3t el-su2aal?
 - **kariim:** 2ee, sme3toh, bass maa fhemtoh.
 - **el-2estaadh:** w el-jumlet? fhemt'haa?
-- **kariim:** la2, maa fhemt'haa kamaan.
+- **kariim:** la2, kamaan maa fhemt'haa.
 - **laylaa:** 2anaa fhemt'haa!
 - **el-2estaadh:** mnii7! kariim, 3reft el-jawaab?
 - **kariim:** la2, maa 3reftoh.
@@ -530,7 +530,7 @@ Beispielantworten:
 - **الإستاذ:** كريم، سْمِعْت السؤال؟
 - **كريم:** إي، سمعته، بس ما فْهِمْتُه.
 - **الإستاذ:** والجملة؟ فهمتها؟
-- **كريم:** لأ، ما فهمتها كمان.
+- **كريم:** لأ، كمان ما فهمتها.
 - **ليلى:** أنا فهمتها!
 - **الإستاذ:** منيح! كريم، عْرِفْت الجواب؟
 - **كريم:** لأ، ما عرفته.

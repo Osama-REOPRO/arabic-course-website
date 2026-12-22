@@ -6,17 +6,40 @@ group:
 order: 29
 lektion: 31
 ---
-Vorher: [[Explanation - fe3el, Teil 2|Lektion 30: fe3el, Teil 2]]
+Vorher: [[Explanation - fe3el, Teil 2|Lektion 30: fe3el, Teil 2]] · Übungen: [[Practice - Angehängte Pronomen am Verb|Übungen zu Lektion 31]]
 
 # 1. Wiederholung: Lektion 30
+Die Wörter für unterwegs: [[Explanation - fe3el, Teil 2#Vokabeln: Wörter für unterwegs|Lektion 30: Vokabeln: Wörter für unterwegs]]
 
 > [!tip] Jetzt üben
-> - [[Practice - fe3el, Teil 2#9. unterwegs: bi-, min oder 3a-?|Übung 9: unterwegs: bi-, min oder 3a-?]]
-> - [[Practice - fe3el, Teil 2#10. unterwegs: Schreib es auf Arabisch|Übung 10: unterwegs: Schreib es auf Arabisch]]
-> - [[Practice - fe3el, Teil 2#11. unterwegs: Partnerübung|Übung 11: unterwegs: Partnerübung]]
-> - [[Practice - fe3el, Teil 2#12. unterwegs: Frag und antworte|Übung 12: unterwegs: Frag und antworte]]
-> - [[Practice - fe3el, Teil 2#13. unterwegs: Lesen: nach Damaskus|Übung 13: unterwegs: Lesen: nach Damaskus]]
-> - [[Explanation - fe3el, Teil 2#5. ba3d oder ba3deen?|Erklärung: ba3d oder ba3deen?]] · [[Practice - fe3el, Teil 2#14. ba3d oder ba3deen?|Übung 14: ba3d oder ba3deen?]]
+> - [[Practice - Angehängte Pronomen am Verb#1. unterwegs: bi-, min oder 3a-?|Übung 1: unterwegs: bi-, min oder 3a-?]]
+> - [[Practice - Angehängte Pronomen am Verb#2. unterwegs: Schreib es auf Arabisch|Übung 2: unterwegs: Schreib es auf Arabisch]]
+> - [[Practice - Angehängte Pronomen am Verb#3. unterwegs: Partnerübung|Übung 3: unterwegs: Partnerübung]]
+> - [[Practice - Angehängte Pronomen am Verb#4. unterwegs: Frag und antworte|Übung 4: unterwegs: Frag und antworte]]
+> - [[Practice - Angehängte Pronomen am Verb#5. unterwegs: Lesen: nach Damaskus|Übung 5: unterwegs: Lesen: nach Damaskus]]
+
+## ba3d oder ba3deen?
+
+### ba3d = nach
+Nach **ba3d** kommt immer ein Wort:
+- ba3d el-dars = nach der Lektion
+	- بعد الدرس
+- ba3d el-shughl = nach der Arbeit
+	- بعد الشغل
+
+##### Beispiel
+- t3ebt ba3d el-dars.
+	- تْعِبْت بعد الدرس.
+	- Ich wurde nach der Lektion müde.
+
+### ba3deen = danach, dann
+**ba3deen** steht allein. Es verbindet zwei Schritte in einer Geschichte.
+- fhemnaa el-dars, ba3deen katabnaa el-waZiifet.
+	- فهمنا الدرس، بعدين كتبنا الوظيفة.
+	- Wir verstanden die Lektion, dann schrieben wir die Hausaufgabe.
+
+> [!tip] Jetzt üben
+> - [[Practice - Angehängte Pronomen am Verb#6. ba3d oder ba3deen?|Übung 6: ba3d oder ba3deen?]]
 
 # 2. Subjekt und Objekt
 

@@ -6,7 +6,7 @@ group:
 order: 28
 lektion: 30
 ---
-Vorher: [[Explanation - fe3el|Lektion 29: fe3el]] · Übungen: [[Practice - fe3el, Teil 2|Übungen zu Lektion 30]]
+Vorher: [[Explanation - fe3el|Lektion 29: fe3el]] · Weiter: [[Explanation - Angehängte Pronomen am Verb|Lektion 31]] · Übungen: [[Practice - fe3el, Teil 2|Übungen zu Lektion 30]]
 
 # 1. Wiederholung: Lektion 29
 Die Vergangenheit hat zwei Muster. Die „er“-Form zeigt euch, welches:
@@ -286,31 +286,3 @@ Im Deutschen ist „nichts“ ein Wort. Auf Arabisch braucht ihr zwei: **maa** v
 > [!tip] Jetzt üben
 > - [[Practice - fe3el, Teil 2#7. unterwegs: Wähle die richtige Form|Übung 7: unterwegs: Wähle die richtige Form]]
 > - [[Practice - fe3el, Teil 2#8. unterwegs: Füll die Lücken|Übung 8: unterwegs: Füll die Lücken]]
-> - [[Practice - fe3el, Teil 2#9. unterwegs: bi-, min oder 3a-?|Übung 9: unterwegs: bi-, min oder 3a-?]]
-> - [[Practice - fe3el, Teil 2#10. unterwegs: Schreib es auf Arabisch|Übung 10: unterwegs: Schreib es auf Arabisch]]
-> - [[Practice - fe3el, Teil 2#11. unterwegs: Partnerübung|Übung 11: unterwegs: Partnerübung]]
-> - [[Practice - fe3el, Teil 2#12. unterwegs: Frag und antworte|Übung 12: unterwegs: Frag und antworte]]
-> - [[Practice - fe3el, Teil 2#13. unterwegs: Lesen: nach Damaskus|Übung 13: unterwegs: Lesen: nach Damaskus]]
-
-# 5. ba3d oder ba3deen?
-
-## ba3d = nach
-Nach **ba3d** kommt immer ein Wort:
-- ba3d el-dars = nach der Lektion
-	- بعد الدرس
-- ba3d el-shughl = nach der Arbeit
-	- بعد الشغل
-
-##### Beispiel
-- t3ebt ba3d el-dars.
-	- تْعِبْت بعد الدرس.
-	- Ich wurde nach der Lektion müde.
-
-## ba3deen = danach, dann
-**ba3deen** steht allein. Es verbindet zwei Schritte in einer Geschichte.
-- fhemnaa el-dars, ba3deen katabnaa el-waZiifet.
-	- فهمنا الدرس، بعدين كتبنا الوظيفة.
-	- Wir verstanden die Lektion, dann schrieben wir die Hausaufgabe.
-
-> [!tip] Jetzt üben
-> - [[Practice - fe3el, Teil 2#14. ba3d oder ba3deen?|Übung 14: ba3d oder ba3deen?]]

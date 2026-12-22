@@ -162,14 +162,14 @@ Diese vier funktionieren genauso: fhemt / fehmett, 3reft / 3erfett, sme3t / sem3
 Statt das Nomen zu wiederholen, hängt ihr es an das Verb, wie bei bedd: beddii yaah.
 - **-oh** = ihn / es, für maskuline Nomen: el-su2aal, el-dars, el-jawaab
 - **-haa** = sie / es, für feminine Nomen: el-jumlet, el-kelmet, el-waZiifet
-- nach einem Konsonanten wird -haa zu **-a**: fhemt + haa → fhemta
+- nach einem Konsonanten schreibt man das h, aber man spricht es nicht: fhemt'haa (gesprochen „fhemta“)
 
 | | + -oh | + -haa |
 | --- | --- | --- |
-| **2anaa / 2inte** | fhemtoh | fhemta |
+| **2anaa / 2inte** | fhemtoh | fhemt'haa |
 | **2intii** | fhemtiih | fhemtiihaa |
 | **huwwe** | fehmoh | fehem'haa |
-| **hiyye** | fehmetoh | fehmeta |
+| **hiyye** | fehmetoh | fehmet'haa |
 | **ni7naa** | fhemnaah | fhemnaahaa |
 | **2intuu** | fhemtuuh | fhemtuuhaa |
 | **hinnen** | fehmuuh | fehmuuhaa |

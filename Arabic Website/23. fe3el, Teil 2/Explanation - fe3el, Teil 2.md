@@ -51,7 +51,7 @@ Das Muster für jede Person, mit f-3-l:
 - fhemt el-su2aal? – 2ee, fhemtoh.
 	- فْهِمْت السؤال؟ – إي، فْهِمْتُه.
 	- Hast du die Frage verstanden? – Ja, ich habe sie verstanden.
-- fhemt el-jumlet? – 2ee, fhemta.
+- fhemt el-jumlet? – 2ee, fhemt'haa.
 	- فْهِمْت الجملة؟ – إي، فْهِمْتها.
 	- Hast du den Satz verstanden? – Ja, ich habe ihn verstanden.
 

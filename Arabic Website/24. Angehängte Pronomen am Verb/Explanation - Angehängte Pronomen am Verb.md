@@ -152,6 +152,14 @@ Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
 	- عرفتني؟ – إي، عْرِفْتَك!
 	- Hast du mich erkannt? – Ja, ich erkannte dich!
 
+> [!tip] Jetzt üben
+> - [[Practice - Angehängte Pronomen am Verb#7. Objektsuffix: Wähle die richtige Form|Übung 7: Objektsuffix: Wähle die richtige Form]]
+> - [[Practice - Angehängte Pronomen am Verb#8. Objektsuffix: Ersetze das Objekt|Übung 8: Objektsuffix: Ersetze das Objekt]]
+> - [[Practice - Angehängte Pronomen am Verb#9. Objektsuffix: Schreib es auf Arabisch|Übung 9: Objektsuffix: Schreib es auf Arabisch]]
+> - [[Practice - Angehängte Pronomen am Verb#10. Objektsuffix: Frag und antworte|Übung 10: Objektsuffix: Frag und antworte]]
+> - [[Practice - Angehängte Pronomen am Verb#11. Objektsuffix: Partnerübung|Übung 11: Objektsuffix: Partnerübung]]
+> - [[Practice - Angehängte Pronomen am Verb#12. Objektsuffix: Lesen: im Unterricht|Übung 12: Objektsuffix: Lesen: im Unterricht]]
+
 ## Alle Endungen auf einen Blick
 
 | | Possessivsuffix (Nomen) | Objektsuffix (Verb) |

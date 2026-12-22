@@ -272,3 +272,286 @@ Setzt ba3d oder ba3deen ein.
 	- بعدين
 8. ba3d
 	- بعد
+
+# 7. Objektsuffix: Wähle die richtige Form
+**Wortschatz:** Unterricht
+Wählt die richtige Form.
+1. fhemt el-dars? – 2ee, (fhemtoh / fhemt'haa).
+	- فْهِمْت الدرس؟ – إي، (فْهِمْتُه / فهمتها).
+2. sme3t el-jumlet? – 2ee, (sme3toh / sme3t'haa).
+	- سْمِعْت الجملة؟ – إي، (سمعته / سمعتها).
+3. 3reft saamii? – 2ee, (3reftoh / 3reft'haa).
+	- عْرِفْت سامي؟ – إي، (عرفته / عرفتها).
+4. laylaa: sme3tnii? – 2ee, (sme3tak / sme3tek).
+	- ليلى: سمعتني؟ – إي، (سْمِعْتَك / سْمِعْتِك).
+5. kariim: fhemtnii? – 2ee, (fhemtak / fhemtek).
+	- كريم: فهمتني؟ – إي، (فْهِمْتَك / فْهِمْتِك).
+6. fhemt el-wlaad? – la2, maa (fhemtkon / fhemt'hon).
+	- فْهِمْت الولاد؟ – لأ، ما (فهمتكن / فهمتهن).
+7. sme3tnaa? – 2ee, (sme3tkon / sme3t'hon).
+	- سمعتنا؟ – إي، (سمعتكن / سمعتهن).
+8. 3reft el-jawaab? – la2, maa (3reftoh / 3reft'haa).
+	- عْرِفْت الجواب؟ – لأ، ما (عرفته / عرفتها).
+9. fhemt el-kelmet? – 2ee, (fhemtoh / fhemt'haa).
+	- فْهِمْت الكلمة؟ – إي، (فْهِمْتُه / فهمتها).
+10. saarat w laylaa: 3reftnaa? – 2ee, (3reftnaa / 3reftkon).
+	- سارة وليلى: عرفتنا؟ – إي، (عرفتنا / عرفتكن).
+
+##### Lösung
+1. fhemt el-dars? – 2ee, fhemtoh.
+	- فْهِمْت الدرس؟ – إي، فْهِمْتُه.
+2. sme3t el-jumlet? – 2ee, sme3t'haa.
+	- سْمِعْت الجملة؟ – إي، سمعتها.
+3. 3reft saamii? – 2ee, 3reftoh.
+	- عْرِفْت سامي؟ – إي، عرفته.
+4. laylaa: sme3tnii? – 2ee, sme3tek.
+	- ليلى: سمعتني؟ – إي، سْمِعْتِك.
+5. kariim: fhemtnii? – 2ee, fhemtak.
+	- كريم: فهمتني؟ – إي، فْهِمْتَك.
+6. fhemt el-wlaad? – la2, maa fhemt'hon.
+	- فْهِمْت الولاد؟ – لأ، ما فهمتهن.
+7. sme3tnaa? – 2ee, sme3tkon.
+	- سمعتنا؟ – إي، سمعتكن.
+8. 3reft el-jawaab? – la2, maa 3reftoh.
+	- عْرِفْت الجواب؟ – لأ، ما عرفته.
+9. fhemt el-kelmet? – 2ee, fhemt'haa.
+	- فْهِمْت الكلمة؟ – إي، فهمتها.
+10. saarat w laylaa: 3reftnaa? – 2ee, 3reftkon.
+	- سارة وليلى: عرفتنا؟ – إي، عرفتكن.
+
+# 8. Objektsuffix: Ersetze das Objekt
+**Wortschatz:** Unterricht
+Schreibt das angehängte Pronomen statt des fett gedruckten Wortes.
+1. sme3t **el-su2aal**.
+	- سْمِعْت السؤال.
+2. fhemt **el-jumlet**.
+	- فْهِمْت الجملة.
+3. 3reft **saamii**.
+	- عْرِفْت سامي.
+4. maa sme3t **laylaa**.
+	- ما سْمِعْت ليلى.
+5. 3reft **el-wlaad**?
+	- عْرِفْت الولاد؟
+6. fhemt **el-dars**?
+	- فْهِمْت الدرس؟
+7. maa 3reft **el-kelmet**.
+	- ما عْرِفْت الكلمة.
+8. sme3t **saarat w kariim**.
+	- سْمِعْت سارة وكريم.
+
+##### Lösung
+1. sme3toh.
+	- سمعته.
+2. fhemt'haa.
+	- فهمتها.
+3. 3reftoh.
+	- عرفته.
+4. maa sme3t'haa.
+	- ما سمعتها.
+5. 3reft'hon?
+	- عرفتهن؟
+6. fhemtoh?
+	- فْهِمْتُه؟
+7. maa 3reft'haa.
+	- ما عرفتها.
+8. sme3t'hon.
+	- سمعتهن.
+
+# 9. Objektsuffix: Schreib es auf Arabisch
+**Wortschatz:** Unterricht
+Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
+1. Ich hörte dich (m.).
+2. Ich verstand dich (f.) nicht.
+3. Hast du mich gehört?
+4. Ich erkannte ihn.
+5. Hast du uns verstanden?
+6. Ich hörte euch.
+7. Ich kannte sie (Plural) nicht.
+8. Hast du die Antwort (el-jawaab) gewusst? – Ja, ich wusste sie.
+9. Hast du den Satz (el-jumlet) verstanden? – Nein, ich verstand ihn nicht.
+10. Hast du mich erkannt? – Ja, ich erkannte dich (f.)!
+
+##### Lösung
+1. sme3tak.
+	- سْمِعْتَك.
+2. maa fhemtek.
+	- ما فْهِمْتِك.
+3. sme3tnii?
+	- سمعتني؟
+4. 3reftoh.
+	- عرفته.
+5. fhemtnaa?
+	- فهمتنا؟
+6. sme3tkon.
+	- سمعتكن.
+7. maa 3reft'hon.
+	- ما عرفتهن.
+8. 3reft el-jawaab? – 2ee, 3reftoh.
+	- عْرِفْت الجواب؟ – إي، عرفته.
+9. fhemt el-jumlet? – la2, maa fhemt'haa.
+	- فْهِمْت الجملة؟ – لأ، ما فهمتها.
+10. 3reftnii? – 2ee, 3reftek!
+	- عرفتني؟ – إي، عْرِفْتِك!
+
+# 10. Objektsuffix: Frag und antworte
+**Wortschatz:** Unterricht
+Partner A fragt, Partner B antwortet mit ja oder nein, und mit der Endung. Achtung: Wenn die Frage „mich“ oder „uns“ sagt, sagt die Antwort „dich“ oder „euch“.
+1. sme3tnii?
+	- سمعتني؟
+2. fhemtnii?
+	- فهمتني؟
+3. 3reftnii?
+	- عرفتني؟
+4. sme3t el-su2aal?
+	- سْمِعْت السؤال؟
+5. fhemt el-jumlet?
+	- فْهِمْت الجملة؟
+6. 3reft el-jawaab?
+	- عْرِفْت الجواب؟
+7. sme3tnaa?
+	- سمعتنا؟
+8. 3reft saamii w laylaa?
+	- عْرِفْت سامي وليلى؟
+
+##### Lösung
+Beispielantworten:
+1. 2ee, sme3tak. / 2ee, sme3tek.
+	- إي، سْمِعْتَك. / إي، سْمِعْتِك.
+2. 2ee, fhemtak. / la2, maa fhemtek.
+	- إي، فْهِمْتَك. / لأ، ما فْهِمْتِك.
+3. 2ee, 3reftak! / 2ee, 3reftek!
+	- إي، عْرِفْتَك! / إي، عْرِفْتِك!
+4. 2ee, sme3toh. / la2, maa sme3toh.
+	- إي، سمعته. / لأ، ما سمعته.
+5. 2ee, fhemt'haa. / la2, maa fhemt'haa.
+	- إي، فهمتها. / لأ، ما فهمتها.
+6. 2ee, 3reftoh. / la2, maa 3reftoh.
+	- إي، عرفته. / لأ، ما عرفته.
+7. 2ee, sme3tkon. / la2, maa sme3tkon.
+	- إي، سمعتكن. / لأ، ما سمعتكن.
+8. 2ee, 3reft'hon. / la2, maa 3reft'hon.
+	- إي، عرفتهن. / لأ، ما عرفتهن.
+
+# 11. Objektsuffix: Partnerübung
+**Wortschatz:** Unterricht
+**So funktioniert es:**
+- **Partner A** liest den deutschen Satz vor.
+- **Partner B** sagt ihn auf Syrisch-Arabisch.
+- Partner A prüft Grammatik und Aussprache.
+- Tauscht die Rollen nach jeder Runde.
+
+## Runde 1: mich und dich
+1. **A:** Ich hörte dich (m.).
+	- **B:** sme3tak.
+		- سْمِعْتَك.
+2. **A:** Ich hörte dich (f.).
+	- **B:** sme3tek.
+		- سْمِعْتِك.
+3. **A:** Hast du mich verstanden?
+	- **B:** fhemtnii?
+		- فهمتني؟
+4. **A:** Ich erkannte dich (m.) nicht.
+	- **B:** maa 3reftak.
+		- ما عْرِفْتَك.
+5. **A:** Hast du mich gehört?
+	- **B:** sme3tnii?
+		- سمعتني؟
+
+## Runde 2: ihn und sie
+1. **A:** Ich erkannte ihn.
+	- **B:** 3reftoh.
+		- عرفته.
+2. **A:** Ich hörte sie (Laila).
+	- **B:** sme3t'haa.
+		- سمعتها.
+3. **A:** Hast du Karim verstanden?
+	- **B:** fhemt kariim?
+		- فْهِمْت كريم؟
+4. **A:** Nein, ich verstand ihn nicht.
+	- **B:** la2, maa fhemtoh.
+		- لأ، ما فْهِمْتُه.
+5. **A:** Hast du sie (Sarah) erkannt?
+	- **B:** 3reft'haa?
+		- عرفتها؟
+
+## Runde 3: uns, euch, sie (Plural)
+1. **A:** Hast du uns gehört?
+	- **B:** sme3tnaa?
+		- سمعتنا؟
+2. **A:** Ja, ich hörte euch.
+	- **B:** 2ee, sme3tkon.
+		- إي، سمعتكن.
+3. **A:** Ich kannte sie (Plural) nicht.
+	- **B:** maa 3reft'hon.
+		- ما عرفتهن.
+4. **A:** Hast du uns erkannt?
+	- **B:** 3reftnaa?
+		- عرفتنا؟
+5. **A:** Ich verstand euch nicht.
+	- **B:** maa fhemtkon.
+		- ما فهمتكن.
+
+## Runde 4: gemischt
+1. **A:** Hast du mich verstanden? – Ja, ich verstand dich (m.).
+	- **B:** fhemtnii? – 2ee, fhemtak.
+		- فهمتني؟ – إي، فْهِمْتَك.
+2. **A:** Die Kinder? Ich hörte sie nicht.
+	- **B:** el-wlaad? maa sme3t'hon.
+		- الولاد؟ ما سمعتهن.
+3. **A:** Hast du den Lehrer erkannt? – Ja, ich erkannte ihn.
+	- **B:** 3reft el-2estaadh? – 2ee, 3reftoh.
+		- عْرِفْت الإستاذ؟ – إي، عرفته.
+4. **A:** Hast du mich gehört? – Nein, ich hörte dich (f.) nicht.
+	- **B:** sme3tnii? – la2, maa sme3tek.
+		- سمعتني؟ – لأ، ما سْمِعْتِك.
+5. **A:** Hast du uns verstanden? – Ja, ich verstand euch.
+	- **B:** fhemtnaa? – 2ee, fhemtkon.
+		- فهمتنا؟ – إي، فهمتكن.
+
+# 12. Objektsuffix: Lesen: im Unterricht
+**Wortschatz:** Unterricht
+**So funktioniert es:**
+1. Lest das Gespräch allein. Es gibt keine Übersetzung: Versucht, es selbst zu verstehen.
+2. Unterstreicht jedes Wort, das ihr nicht versteht.
+3. Wenn alle fertig sind, nennt jede / jeder **2 Wörter**, die sie / er unterstrichen hat. Wir übersetzen sie zusammen.
+4. Beantwortet dann die Fragen.
+
+## Gespräch: im Unterricht
+- **el-2estaadh:** kariim, sme3t el-su2aal?
+- **kariim:** 2ee, sme3toh, bass maa fhemtoh.
+- **el-2estaadh:** w el-jumlet? fhemt'haa?
+- **kariim:** la2, maa fhemt'haa kamaan.
+- **laylaa:** 2anaa fhemt'haa!
+- **el-2estaadh:** mnii7! kariim, 3reft el-jawaab?
+- **kariim:** la2, maa 3reftoh.
+- **laylaa:** 2anaa 3reftoh!
+
+## الحوار
+- **الإستاذ:** كريم، سْمِعْت السؤال؟
+- **كريم:** إي، سمعته، بس ما فْهِمْتُه.
+- **الإستاذ:** والجملة؟ فهمتها؟
+- **كريم:** لأ، ما فهمتها كمان.
+- **ليلى:** أنا فهمتها!
+- **الإستاذ:** منيح! كريم، عْرِفْت الجواب؟
+- **كريم:** لأ، ما عرفته.
+- **ليلى:** أنا عرفته!
+
+## Fragen
+1. miin fehem el-jumlet?
+	- مين فهم الجملة؟
+2. miin 3eref el-jawaab?
+	- مين عرف الجواب؟
+3. kariim fehem el-su2aal?
+	- كريم فهم السؤال؟
+4. laylaa fehmett el-jumlet?
+	- ليلى فِهْمِت الجملة؟
+
+##### Lösung
+1. laylaa.
+	- ليلى.
+2. laylaa.
+	- ليلى.
+3. la2, maa fehem.
+	- لأ، ما فهم.
+4. 2ee, fehmett.
+	- إي، فِهْمِت.

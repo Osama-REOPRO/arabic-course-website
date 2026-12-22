@@ -1,50 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <rect width="640" height="350" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
   <defs>
-    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
-    <marker id="ab" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker>
-    <marker id="ag" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#22A06B"/></marker>
-    <marker id="ao" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E07A1F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#22A06B"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E07A1F"/></marker>
   </defs>
 
-  <!-- labels -->
-  <g font-size="20" font-weight="700" text-anchor="middle">
-    <text x="130" y="40" fill="#3B82F6">Subjekt</text>
-    <text x="320" y="40" fill="#22A06B">Verb</text>
-    <text x="510" y="40" fill="#E07A1F">Objekt</text>
+  <!-- labels, off to the side -->
+  <g font-size="17" font-style="italic">
+    <text x="20" y="52" fill="#3B82F6">Subjekt (wer?)</text>
+    <text x="250" y="40" fill="#22A06B">Verb</text>
+    <text x="620" y="52" fill="#E07A1F" text-anchor="end">Objekt (was? wen?)</text>
   </g>
-  <g font-size="16" text-anchor="middle">
-    <text x="130" y="62" fill="#3B82F6">(wer?)</text>
-    <text x="510" y="62" fill="#E07A1F">(was? wen?)</text>
+  <g fill="none" stroke-width="2.5">
+    <path d="M70 64 Q 85 120 128 158" stroke="#3B82F6" marker-end="url(#ab)"/>
+    <path d="M285 50 Q 310 95 318 156" stroke="#22A06B" marker-end="url(#ag)"/>
+    <path d="M560 64 Q 545 120 512 158" stroke="#E07A1F" marker-end="url(#ao)"/>
   </g>
 
-  <!-- arrows down -->
-  <line x1="130" y1="74" x2="130" y2="108" stroke="#3B82F6" stroke-width="3" marker-end="url(#ab)"/>
-  <line x1="320" y1="74" x2="320" y2="108" stroke="#22A06B" stroke-width="3" marker-end="url(#ag)"/>
-  <line x1="510" y1="74" x2="510" y2="108" stroke="#E07A1F" stroke-width="3" marker-end="url(#ao)"/>
-
-  <!-- sentence -->
-  <g font-size="32" font-weight="700" text-anchor="middle">
-    <text x="130" y="152" fill="#3B82F6">2a5ii</text>
-    <text x="320" y="152" fill="#22A06B">katab</text>
-    <text x="510" y="152" fill="#E07A1F">risaalet</text>
-  </g>
-  <g stroke-width="3">
-    <line x1="75" y1="164" x2="185" y2="164" stroke="#3B82F6"/>
-    <line x1="265" y1="164" x2="375" y2="164" stroke="#22A06B"/>
-    <line x1="440" y1="164" x2="580" y2="164" stroke="#E07A1F"/>
+  <!-- the sentence, in the middle -->
+  <g font-size="36" font-weight="700" text-anchor="middle">
+    <text x="140" y="202" fill="#3B82F6">2a5ii</text>
+    <text x="320" y="202" fill="#22A06B">katab</text>
+    <text x="500" y="202" fill="#E07A1F">risaalet.</text>
   </g>
   <g font-size="17" fill="#444" text-anchor="middle">
-    <text x="130" y="192">mein Bruder</text>
-    <text x="320" y="192">schrieb</text>
-    <text x="510" y="192">einen Brief</text>
+    <text x="140" y="234">mein Bruder</text>
+    <text x="320" y="234">schrieb</text>
+    <text x="500" y="234">einen Brief.</text>
   </g>
 
   <!-- object can be replaced -->
-  <line x1="510" y1="210" x2="510" y2="250" stroke="#E07A1F" stroke-width="3" marker-end="url(#ao)"/>
-  <g font-size="17" fill="#E07A1F" text-anchor="middle" font-weight="600">
-    <text x="510" y="282">kann durch ein</text>
-    <text x="510" y="304">Pronomen ersetzt</text>
-    <text x="510" y="326">werden</text>
+  <path d="M520 248 Q 535 290 560 318" fill="none" stroke="#E07A1F" stroke-width="2.5" marker-end="url(#ao)"/>
+  <g font-size="16" font-style="italic" fill="#E07A1F" text-anchor="end">
+    <text x="620" y="342">kann durch ein Pronomen</text>
+    <text x="620" y="362">ersetzt werden</text>
   </g>
 </svg>

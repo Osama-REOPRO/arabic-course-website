@@ -394,238 +394,250 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- عرفتني؟ – إي، عْرِفْتِك!
 
 # 10. Objektsuffix: Frag und antworte
-**Wortschatz:** Unterricht
-Partner A fragt, Partner B antwortet mit ja oder nein, und mit der Endung. Achtung: Wenn die Frage „mich“ oder „uns“ sagt, sagt die Antwort „dich“ oder „euch“.
-1. sme3tnii?
-	- سمعتني؟
-2. fhemtnii?
-	- فهمتني؟
-3. 3reftnii?
-	- عرفتني؟
-4. sme3t el-su2aal?
-	- سْمِعْت السؤال؟
-5. fhemt el-jumlet?
-	- فْهِمْت الجملة؟
-6. 3reft el-jawaab?
-	- عْرِفْت الجواب؟
-7. sme3tnaa?
-	- سمعتنا؟
-8. 3reft saamii w laylaa?
-	- عْرِفْت سامي وليلى؟
+**Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
+Partner A fragt, Partner B antwortet mit ja oder nein, mit der Endung, und sagt noch etwas dazu (wann? wo? wer?). Achtung: Wenn die Frage „du“ oder „ihr“ sagt, sagt die Antwort „ich“ oder „wir“.
+1. katabt el-risaalet mbaare7?
+	- كَتَبْت الرسالة مبارح؟
+2. kariim shereb el-qahwet?
+	- كريم شرب القهوة؟
+3. fata7tuu el-shebbaak?
+	- فتحتوا الشباك؟
+4. sme3tii el-2aanset?
+	- سمعتي الآنسة؟
+5. miin Taba5 el-2akl el-yoom?
+	- مين طبخ الأكل اليوم؟
+6. ghasalt el-sayyaarat?
+	- غَسَلْت السيارة؟
+7. el-wlaad 3erfuu el-jawaab?
+	- الولاد عرفوا الجواب؟
+8. 3reftnaa bil-Suurat?
+	- عرفتنا بالصورة؟
+9. leesh maa fata7t el-baab?
+	- ليش ما فَتَحْت الباب؟
+10. 2u5tak fehmett el-su2aal?
+	- أختك فِهْمِت السؤال؟
 
 ##### Lösung
 Beispielantworten:
-1. 2ee, sme3tak. / 2ee, sme3tek.
-	- إي، سْمِعْتَك. / إي، سْمِعْتِك.
-2. 2ee, fhemtak. / la2, maa fhemtek.
-	- إي، فْهِمْتَك. / لأ، ما فْهِمْتِك.
-3. 2ee, 3reftak! / 2ee, 3reftek!
-	- إي، عْرِفْتَك! / إي، عْرِفْتِك!
-4. 2ee, sme3toh. / la2, maa sme3toh.
-	- إي، سمعته. / لأ، ما سمعته.
-5. 2ee, fhemt'haa. / la2, maa fhemt'haa.
-	- إي، فهمتها. / لأ، ما فهمتها.
-6. 2ee, 3reftoh. / la2, maa 3reftoh.
-	- إي، عرفته. / لأ، ما عرفته.
-7. 2ee, sme3tkon. / la2, maa sme3tkon.
-	- إي، سمعتكن. / لأ، ما سمعتكن.
-8. 2ee, 3reft'hon. / la2, maa 3reft'hon.
-	- إي، عرفتهن. / لأ، ما عرفتهن.
+1. 2ee, katabt'haa mbaare7 el-masaa.
+	- إي، كَتَبْتها مبارح المسا.
+2. 2ee, shereb'haa ba3d el-dars.
+	- إي، شربها بعد الدرس.
+3. 2ee, fata7naah el-Sube7.
+	- إي، فتحناه الصبح.
+4. 2ee, sme3t'haa, bass maa fhemt shii.
+	- إي، سْمِعْتها، بس ما فْهِمْت شي.
+5. 2ummii Tab5etoh. / ni7naa Taba5naah.
+	- أمي طَبْخِتُه. / نحنا طبخناه.
+6. la2, maa ghasalt'haa el-yoom, ghasalt'haa mbaare7.
+	- لأ، ما غَسَلْتها اليوم، غَسَلْتها مبارح.
+7. 2ee, 3erfuuh. / la2, maa 3erfuuh.
+	- إي، عرفوه. / لأ، ما عرفوه.
+8. 2ee, 3reftkon! / la2, maa 3reftkon.
+	- إي، عرفتكن! / لأ، ما عرفتكن.
+9. maa sme3tkon!
+	- ما سمعتكن!
+10. 2ee, fehmetoh. / la2, maa fehmetoh.
+	- إي، فِهْمِتُه. / لأ، ما فِهْمِتُه.
 
 # 11. Objektsuffix: Partnerübung
-**Wortschatz:** Unterricht
+**Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
 **So funktioniert es:**
 - **Partner A** liest den deutschen Satz vor.
 - **Partner B** sagt ihn auf Syrisch-Arabisch.
 - Partner A prüft Grammatik und Aussprache.
 - Tauscht die Rollen nach jeder Runde.
 
-## Runde 1: mich und dich
-1. **A:** Ich hörte dich (m.).
-	- **B:** sme3tak.
-		- سْمِعْتَك.
-2. **A:** Ich hörte dich (f.).
-	- **B:** sme3tek.
-		- سْمِعْتِك.
-3. **A:** Hast du mich verstanden?
-	- **B:** fhemtnii?
-		- فهمتني؟
-4. **A:** Ich erkannte dich (m.) nicht.
-	- **B:** maa 3reftak.
-		- ما عْرِفْتَك.
-5. **A:** Hast du mich gehört?
-	- **B:** sme3tnii?
-		- سمعتني؟
+## Runde 1: ich und du
+1. **A:** Hast du den Brief gestern geschrieben? – Ja, ich schrieb ihn am Abend.
+	- **B:** katabt el-risaalet mbaare7? – 2ee, katabt'haa el-masaa.
+		- كَتَبْت الرسالة مبارح؟ – إي، كَتَبْتها المسا.
+2. **A:** Ich hörte dich, aber ich verstand dich nicht.
+	- **B:** sme3tak, bass maa fhemtak.
+		- سْمِعْتَك، بس ما فْهِمْتَك.
+3. **A:** Hast du (f.) mich am Bahnhof erkannt?
+	- **B:** 3reftiinii bil-ma7aTTat?
+		- عرفتيني بالمحطة؟
+4. **A:** Das Auto? Ich wusch es heute Morgen.
+	- **B:** el-sayyaarat? ghasalt'haa el-yoom el-Sube7.
+		- السيارة؟ غَسَلْتها اليوم الصبح.
+5. **A:** Hast du den Kaffee getrunken? – Nein, ich trank Tee.
+	- **B:** shrebt el-qahwet? – la2, maa shrebt'haa, shrebt shaay.
+		- شْرِبْت القهوة؟ – لأ، ما شربتها، شْرِبْت شاي.
 
-## Runde 2: ihn und sie
-1. **A:** Ich erkannte ihn.
-	- **B:** 3reftoh.
-		- عرفته.
-2. **A:** Ich hörte sie (Laila).
-	- **B:** sme3t'haa.
-		- سمعتها.
-3. **A:** Hast du Karim verstanden?
-	- **B:** fhemt kariim?
-		- فْهِمْت كريم؟
-4. **A:** Nein, ich verstand ihn nicht.
-	- **B:** la2, maa fhemtoh.
-		- لأ، ما فْهِمْتُه.
-5. **A:** Hast du sie (Sarah) erkannt?
-	- **B:** 3reft'haa?
-		- عرفتها؟
+## Runde 2: er und sie
+1. **A:** Das Essen? Meine Mutter kochte es.
+	- **B:** el-2akl? 2ummii Tab5etoh.
+		- الأكل؟ أمي طَبْخِتُه.
+2. **A:** Laila hörte uns, aber sie verstand uns nicht.
+	- **B:** laylaa sem3etnaa, bass maa fehmetnaa.
+		- ليلى سِمْعِتنا، بس ما فِهْمِتنا.
+3. **A:** Mein Bruder erkannte mich nicht!
+	- **B:** 2a5ii maa 3erefnii!
+		- أخي ما عرفني!
+4. **A:** Die Lehrerin? Sami hörte sie nicht.
+	- **B:** el-2aanset? saamii maa seme3'haa.
+		- الآنسة؟ سامي ما سمعها.
+5. **A:** Die neue Bluse? Sarah zog sie gestern an.
+	- **B:** el-bluuzet el-jdiidet? saarat lebset'haa mbaare7.
+		- البلوزة الجديدة؟ سارة لِبْسِتها مبارح.
 
-## Runde 3: uns, euch, sie (Plural)
-1. **A:** Hast du uns gehört?
-	- **B:** sme3tnaa?
-		- سمعتنا؟
-2. **A:** Ja, ich hörte euch.
-	- **B:** 2ee, sme3tkon.
-		- إي، سمعتكن.
-3. **A:** Ich kannte sie (Plural) nicht.
-	- **B:** maa 3reft'hon.
-		- ما عرفتهن.
-4. **A:** Hast du uns erkannt?
-	- **B:** 3reftnaa?
-		- عرفتنا؟
-5. **A:** Ich verstand euch nicht.
-	- **B:** maa fhemtkon.
-		- ما فهمتكن.
+## Runde 3: wir, ihr, sie (Plural)
+1. **A:** Die Lektion? Wir verstanden sie gut.
+	- **B:** el-dars? fhemnaah mnii7.
+		- الدرس؟ فهمناه منيح.
+2. **A:** Habt ihr mich gestern gehört?
+	- **B:** sme3tuunii mbaare7?
+		- سمعتوني مبارح؟
+3. **A:** Die Kinder erkannten uns nicht.
+	- **B:** el-wlaad maa 3erfuunaa.
+		- الولاد ما عرفونا.
+4. **A:** Die Hausaufgabe? Wir schrieben sie nach der Lektion.
+	- **B:** el-waZiifet? katabnaahaa ba3d el-dars.
+		- الوظيفة؟ كتبناها بعد الدرس.
+5. **A:** Das Auto? Sie (Pl.) wuschen es vor dem Haus.
+	- **B:** el-sayyaarat? ghasaluuhaa qeddaam el-beet.
+		- السيارة؟ غسلوها قدام البيت.
 
 ## Runde 4: gemischt
-1. **A:** Hast du mich verstanden? – Ja, ich verstand dich (m.).
-	- **B:** fhemtnii? – 2ee, fhemtak.
-		- فهمتني؟ – إي، فْهِمْتَك.
-2. **A:** Die Kinder? Ich hörte sie nicht.
-	- **B:** el-wlaad? maa sme3t'hon.
-		- الولاد؟ ما سمعتهن.
-3. **A:** Hast du den Lehrer erkannt? – Ja, ich erkannte ihn.
-	- **B:** 3reft el-2estaadh? – 2ee, 3reftoh.
-		- عْرِفْت الإستاذ؟ – إي، عرفته.
-4. **A:** Hast du mich gehört? – Nein, ich hörte dich (f.) nicht.
-	- **B:** sme3tnii? – la2, maa sme3tek.
-		- سمعتني؟ – لأ، ما سْمِعْتِك.
-5. **A:** Hast du uns verstanden? – Ja, ich verstand euch.
-	- **B:** fhemtnaa? – 2ee, fhemtkon.
-		- فهمتنا؟ – إي، فهمتكن.
+1. **A:** Ich hörte euch, aber ich verstand euch nicht.
+	- **B:** sme3tkon, bass maa fhemtkon.
+		- سمعتكن، بس ما فهمتكن.
+2. **A:** Hast du (f.) mich gehört? – Ja, und ich verstand dich auch.
+	- **B:** sme3tiinii? – 2ee, w fhemtek kamaan.
+		- سمعتيني؟ – إي، وفْهِمْتِك كمان.
+3. **A:** Der Brief? Meine Schwester schrieb ihn gestern.
+	- **B:** el-risaalet? 2u5tii katbet'haa mbaare7.
+		- الرسالة؟ أختي كَتْبِتها مبارح.
+4. **A:** Das Essen? Wir kochten es am Morgen.
+	- **B:** el-2akl? Taba5naah el-Sube7.
+		- الأكل؟ طبخناه الصبح.
+5. **A:** Hast du den Lehrer im Hotel erkannt? – Nein, ich erkannte ihn nicht.
+	- **B:** 3reft el-2estaadh bil-fenduq? – la2, maa 3reftoh.
+		- عْرِفْت الإستاذ بالفندق؟ – لأ، ما عرفته.
 
-# 12. Objektsuffix: Lesen: im Unterricht
-**Wortschatz:** Unterricht
+# 12. Objektsuffix: Lesen: ein Abend zu Hause
+**Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
 **So funktioniert es:**
-1. Lest das Gespräch allein. Es gibt keine Übersetzung: Versucht, es selbst zu verstehen.
+1. Lest die Geschichte allein. Es gibt keine Übersetzung: Versucht, sie selbst zu verstehen.
 2. Unterstreicht jedes Wort, das ihr nicht versteht.
 3. Wenn alle fertig sind, nennt jede / jeder **2 Wörter**, die sie / er unterstrichen hat. Wir übersetzen sie zusammen.
 4. Beantwortet dann die Fragen.
 
-## Gespräch: im Unterricht
-- **el-2estaadh:** kariim, sme3t el-su2aal?
-- **kariim:** 2ee, sme3toh, bass maa fhemtoh.
-- **el-2estaadh:** w el-jumlet? fhemt'haa?
-- **kariim:** la2, kamaan maa fhemt'haa.
-- **laylaa:** 2anaa fhemt'haa!
-- **el-2estaadh:** mnii7! kariim, 3reft el-jawaab?
-- **kariim:** la2, maa 3reftoh.
-- **laylaa:** 2anaa 3reftoh!
+## Geschichte: ein Abend zu Hause
+mbaare7 el-masaa 2ummii Tab5ett 2akl kthiir. 2anaa ghasalt el-Taawlet, w 2u5tii laylaa fat7ett el-shebbaak.
 
-## الحوار
-- **الإستاذ:** كريم، سْمِعْت السؤال؟
-- **كريم:** إي، سمعته، بس ما فْهِمْتُه.
-- **الإستاذ:** والجملة؟ فهمتها؟
-- **كريم:** لأ، كمان ما فهمتها.
-- **ليلى:** أنا فهمتها!
-- **الإستاذ:** منيح! كريم، عْرِفْت الجواب؟
-- **كريم:** لأ، ما عرفته.
-- **ليلى:** أنا عرفته!
+ba3deen sme3naa el-baab. laylaa fat7etoh: kaan saamii, rfiiq 2a5ii! 2anaa maa 3reftoh, bass laylaa 3erfetoh.
+
+saamii qa3ad ma3naa bil-maTba5 w shereb qahwet. ba3d shway 2a5ii weSel 3al-beet, w De7ek kthiir.
+
+## القصة
+مبارح المسا أمي طَبْخِت أكل كتير. أنا غَسَلْت الطاولة، وأختي ليلى فَتْحِت الشباك.
+
+بعدين سمعنا الباب. ليلى فَتْحِتُه: كان سامي، رفيق أخي! أنا ما عرفته، بس ليلى عِرْفِتُه.
+
+سامي قعد معنا بالمطبخ وشرب قهوة. بعد شوي أخي وصل عالبيت، وضحك كتير.
 
 ## Fragen
-1. miin fehem el-jumlet?
-	- مين فهم الجملة؟
-2. miin 3eref el-jawaab?
-	- مين عرف الجواب؟
-3. kariim fehem el-su2aal?
-	- كريم فهم السؤال؟
-4. laylaa fehmett el-jumlet?
-	- ليلى فِهْمِت الجملة؟
+1. miin Taba5 el-2akl?
+	- مين طبخ الأكل؟
+2. miin fata7 el-shebbaak?
+	- مين فتح الشباك؟
+3. miin fata7 el-baab?
+	- مين فتح الباب؟
+4. miin 3eref saamii?
+	- مين عرف سامي؟
+5. ween qa3ad saamii?
+	- وين قعد سامي؟
+6. shuu shereb saamii?
+	- شو شرب سامي؟
 
 ##### Lösung
-1. laylaa.
-	- ليلى.
-2. laylaa.
-	- ليلى.
-3. la2, maa fehem.
-	- لأ، ما فهم.
-4. 2ee, fehmett.
-	- إي، فِهْمِت.
+1. 2ummii Tab5etoh.
+	- أمي طَبْخِتُه.
+2. laylaa fat7et'haa.
+	- ليلى فَتْحِتها.
+3. laylaa fat7etoh.
+	- ليلى فَتْحِتُه.
+4. laylaa 3erfetoh.
+	- ليلى عِرْفِتُه.
+5. bil-maTba5.
+	- بالمطبخ.
+6. shereb qahwet.
+	- شرب قهوة.
 
 # 13. 7aal: Endung oder 7aal?
+**Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
 Wählt die richtige Form.
-1. Ich hörte dich (m.).
-	- (sme3tak / sme3t 7aalak)
-		- (سْمِعْتَك / سْمِعْت حالَك)
-2. Ich hörte mich selbst.
-	- (sme3tnii / sme3t 7aalii)
-		- (سمعتني / سْمِعْت حالي)
-3. Er schlug sich.
-	- (Darab 7aaloh / Darab 7aalii)
-		- (ضرب حاله / ضرب حالي)
-4. Ich schlug mich.
-	- (Darabt 7aalii / Darabt 7aaloh)
-		- (ضَرَبْت حالي / ضَرَبْت حاله)
-5. Hast du dich selbst verstanden?
-	- (fhemt 3a-7aalak? / fhemtak?)
-		- (فْهِمْت عحالَك؟ / فْهِمْتَك؟)
-6. Hast du mich verstanden?
-	- (fhemtnii? / fhemt 3a-7aalii?)
-		- (فهمتني؟ / فْهِمْت عحالي؟)
-7. Sie (Plural) verstanden sich selbst nicht.
-	- maa (fehmuu 3a-7aal'hon / fehmuu 3a-7aaloh)
-		- ما (فهموا عحالهن / فهموا عحاله)
-8. Sie schlug sich.
-	- (Darbett 7aal'haa / Darbett 7aaloh)
-		- (ضَرْبِت حالها / ضَرْبِت حاله)
+1. Ich erkannte mich auf dem Foto nicht!
+	- (maa 3reft 7aalii / maa 3reftnii) bil-Suurat!
+		- (ما عْرِفْت حالي / ما عرفتني) بالصورة!
+2. Hast du dich auf dem Foto erkannt?
+	- (3reft 7aalak / 3reftak) bil-Suurat?
+		- (عْرِفْت حالَك / عْرِفْتَك) بالصورة؟
+3. Die Kinder schlugen sich, und ihre Mutter wurde sauer.
+	- el-wlaad Darabuu (7aal'hon / Darabuunaa), w 2ummhon ze3lett.
+		- الولاد ضربوا (حالهن / ضربونا)، وأمهن زِعْلِت.
+4. Meine Schwester verstand sich selbst nicht, aber ich verstand sie.
+	- 2u5tii maa fehmett (3a-7aal'haa / fehmet'haa), bass 2anaa fhemt'haa.
+		- أختي ما فِهْمِت (عحالها / فِهْمِتها)، بس أنا فهمتها.
+5. Ich hörte euch gestern in der Küche.
+	- (sme3tkon / sme3t 7aalkon) mbaare7 bil-maTba5.
+		- (سمعتكن / سْمِعْت حالكن) مبارح بالمطبخ.
+6. Sami hörte sich selbst und lachte.
+	- saamii seme3 (7aaloh / seme3'haa) w De7ek.
+		- سامي سمع (حاله / سمعها) وضحك.
+7. Hast du (f.) dich selbst verstanden?
+	- (fhemtii 3a-7aalek / fhemtiinii)?
+		- (فهمتي عحالِك / فهمتيني)؟
+8. Hast du (f.) mich verstanden?
+	- (fhemtiinii / fhemtii 3a-7aalii)?
+		- (فهمتيني / فهمتي عحالي)؟
 
 ##### Lösung
-1. sme3tak.
-	- سْمِعْتَك.
-2. sme3t 7aalii.
-	- سْمِعْت حالي.
-3. Darab 7aaloh.
-	- ضرب حاله.
-4. Darabt 7aalii.
-	- ضَرَبْت حالي.
-5. fhemt 3a-7aalak?
-	- فْهِمْت عحالَك؟
-6. fhemtnii?
-	- فهمتني؟
-7. maa fehmuu 3a-7aal'hon.
-	- ما فهموا عحالهن.
-8. Darbett 7aal'haa.
-	- ضَرْبِت حالها.
+1. maa 3reft 7aalii bil-Suurat!
+	- ما عْرِفْت حالي بالصورة!
+2. 3reft 7aalak bil-Suurat?
+	- عْرِفْت حالَك بالصورة؟
+3. el-wlaad Darabuu 7aal'hon, w 2ummhon ze3lett.
+	- الولاد ضربوا حالهن، وأمهن زِعْلِت.
+4. 2u5tii maa fehmett 3a-7aal'haa, bass 2anaa fhemt'haa.
+	- أختي ما فِهْمِت عحالها، بس أنا فهمتها.
+5. sme3tkon mbaare7 bil-maTba5.
+	- سمعتكن مبارح بالمطبخ.
+6. saamii seme3 7aaloh w De7ek.
+	- سامي سمع حاله وضحك.
+7. fhemtii 3a-7aalek?
+	- فهمتي عحالِك؟
+8. fhemtiinii?
+	- فهمتيني؟
 
 # 14. 7aal: Schreib es auf Arabisch
+**Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
 Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
-1. Ich verstand mich selbst nicht.
-2. Er schlug sich.
-3. Hast du (f.) dich selbst gehört?
-4. Wir verstanden uns selbst.
-5. Sie (Plural) schlugen sich.
-6. Ich hörte euch.
-7. Hast du dich selbst erkannt?
-8. Sie verstand sich selbst.
+1. Gestern Abend schrieb ich den Brief, dann öffnete meine Schwester ihn.
+2. Hast du (f.) mich gehört? Ich hörte mich selbst nicht!
+3. Die Kinder verstanden sich selbst nicht, aber sie verstanden uns.
+4. Das Essen? Wir kochten es heute Morgen.
+5. Laila erkannte sich auf dem Foto nicht.
+6. Habt ihr das Fenster geöffnet? – Nein, wir öffneten es nicht.
+7. Der Lehrer hörte uns, aber er verstand uns nicht.
+8. Ich wusch das Hemd und zog es an.
 
 ##### Lösung
-1. maa fhemt 3a-7aalii.
-	- ما فْهِمْت عحالي.
-2. Darab 7aaloh.
-	- ضرب حاله.
-3. sme3tii 7aalek?
-	- سمعتي حالِك؟
-4. fhemnaa 3a-7aalnaa.
-	- فهمنا عحالنا.
-5. Darabuu 7aal'hon.
-	- ضربوا حالهن.
-6. sme3tkon.
-	- سمعتكن.
-7. 3reft 7aalak?
-	- عْرِفْت حالَك؟
-8. fehmett 3a-7aal'haa.
-	- فِهْمِت عحالها.
+1. mbaare7 el-masaa katabt el-risaalet, w ba3deen 2u5tii fat7et'haa.
+	- مبارح المسا كَتَبْت الرسالة، وبعدين أختي فَتْحِتها.
+2. sme3tiinii? 2anaa maa sme3t 7aalii!
+	- سمعتيني؟ أنا ما سْمِعْت حالي!
+3. el-wlaad maa fehmuu 3a-7aal'hon, bass fehmuunaa.
+	- الولاد ما فهموا عحالهن، بس فهمونا.
+4. el-2akl? Taba5naah el-yoom el-Sube7.
+	- الأكل؟ طبخناه اليوم الصبح.
+5. laylaa maa 3erfett 7aal'haa bil-Suurat.
+	- ليلى ما عِرْفِت حالها بالصورة.
+6. fata7tuu el-shebbaak? – la2, maa fata7naah.
+	- فتحتوا الشباك؟ – لأ، ما فتحناه.
+7. el-2estaadh seme3naa, bass maa fehemnaa.
+	- الإستاذ سِمِعْنا، بس ما فِهِمْنا.
+8. ghasalt el-qamiiS w lbestoh.
+	- غَسَلْت القميص ولبسته.

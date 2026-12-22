@@ -158,7 +158,7 @@ Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
 > - [[Practice - Angehängte Pronomen am Verb#9. Objektsuffix: Schreib es auf Arabisch|Übung 9: Objektsuffix: Schreib es auf Arabisch]]
 > - [[Practice - Angehängte Pronomen am Verb#10. Objektsuffix: Frag und antworte|Übung 10: Objektsuffix: Frag und antworte]]
 > - [[Practice - Angehängte Pronomen am Verb#11. Objektsuffix: Partnerübung|Übung 11: Objektsuffix: Partnerübung]]
-> - [[Practice - Angehängte Pronomen am Verb#12. Objektsuffix: Lesen: im Unterricht|Übung 12: Objektsuffix: Lesen: im Unterricht]]
+> - [[Practice - Angehängte Pronomen am Verb#12. Objektsuffix: Lesen: ein Abend zu Hause|Übung 12: Objektsuffix: Lesen: ein Abend zu Hause]]
 
 ## Alle Endungen auf einen Blick
 

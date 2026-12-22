@@ -78,30 +78,27 @@ Im Arabischen hängen sie am Verb.
 ![[Lektion 31 - Deutsch und Arabisch.svg]]
 
 # 3. Wiederholung: Possessivsuffixe
-- beetii
-	- بيتي
-	- mein Haus
-- beetak
-	- بيتَك
-	- dein Haus (m.)
-- beetek
-	- بيتِك
-	- dein Haus (f.)
-- beetoh
-	- بيته
-	- sein Haus
-- beet'haa
-	- بيتها
-	- ihr Haus
-- beetnaa
-	- بيتنا
-	- unser Haus
-- beetkon
-	- بيتكن
-	- euer Haus
-- beet'hon
-	- بيتهن
-	- ihr Haus (Plural)
+| | Endung | Beispiel | Deutsch |
+| --- | --- | --- | --- |
+| **2anaa** | -ii | beetii | mein Haus |
+| **2inte** | -ak | beetak | dein Haus (m.) |
+| **2intii** | -ek | beetek | dein Haus (f.) |
+| **huwwe** | -oh | beetoh | sein Haus |
+| **hiyye** | -haa | beet'haa | ihr Haus |
+| **ni7naa** | -naa | beetnaa | unser Haus |
+| **2intuu** | -kon | beetkon | euer Haus |
+| **hinnen** | -hon | beet'hon | ihr Haus (Plural) |
+
+| | Endung | Beispiel |
+| --- | --- | --- |
+| **أنا** | ـي | بيتي |
+| **إنت** | ـَك | بيتَك |
+| **إنتي** | ـِك | بيتِك |
+| **هو** | ـه | بيته |
+| **هي** | ـها | بيتها |
+| **نحنا** | ـنا | بيتنا |
+| **إنتو** | ـكن | بيتكن |
+| **هنن** | ـهن | بيتهن |
 
 # 4. Dieselben Endungen am Verb
 

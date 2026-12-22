@@ -402,31 +402,31 @@ Partner A fragt, Partner B antwortet mit ja oder nein, mit der Endung, und sagt 
 	- كريم شرب القهوة؟
 3. fata7tuu el-shebbaak?
 	- فتحتوا الشباك؟
-4. sme3tii el-2aanset?
-	- سمعتي الآنسة؟
+4. sme3tii el-ghassaalet?
+	- سمعتي الغسالة؟
 5. miin Taba5 el-2akl el-yoom?
 	- مين طبخ الأكل اليوم؟
 6. ghasalt el-sayyaarat?
 	- غَسَلْت السيارة؟
-7. el-wlaad 3erfuu el-jawaab?
-	- الولاد عرفوا الجواب؟
+7. el-wlaad 3erfuu el-Tariiq la-beet sittak?
+	- الولاد عرفوا الطريق لبيت ستك؟
 8. 3reftnaa bil-Suurat?
 	- عرفتنا بالصورة؟
 9. leesh maa fata7t el-baab?
 	- ليش ما فَتَحْت الباب؟
-10. 2u5tak fehmett el-su2aal?
-	- أختك فِهْمِت السؤال؟
+10. 2u5tak lebsett el-kanzet el-jdiidet?
+	- أختك لِبْسِت الكنزة الجديدة؟
 
 ##### Lösung
 Beispielantworten:
 1. 2ee, katabt'haa mbaare7 el-masaa.
 	- إي، كَتَبْتها مبارح المسا.
-2. 2ee, shereb'haa ba3d el-dars.
-	- إي، شربها بعد الدرس.
+2. 2ee, shereb'haa ba3d el-shughl.
+	- إي، شربها بعد الشغل.
 3. 2ee, fata7naah el-Sube7.
 	- إي، فتحناه الصبح.
-4. 2ee, sme3t'haa, bass maa fhemt shii.
-	- إي، سْمِعْتها، بس ما فْهِمْت شي.
+4. 2ee, sme3t'haa, bass maa fata7t'haa.
+	- إي، سْمِعْتها، بس ما فَتَحْتها.
 5. 2ummii Tab5etoh. / ni7naa Taba5naah.
 	- أمي طَبْخِتُه. / نحنا طبخناه.
 6. la2, maa ghasalt'haa el-yoom, ghasalt'haa mbaare7.
@@ -437,8 +437,8 @@ Beispielantworten:
 	- إي، عرفتكن! / لأ، ما عرفتكن.
 9. maa sme3tkon!
 	- ما سمعتكن!
-10. 2ee, fehmetoh. / la2, maa fehmetoh.
-	- إي، فِهْمِتُه. / لأ، ما فِهْمِتُه.
+10. 2ee, lebset'haa el-yoom. / la2, maa lebset'haa.
+	- إي، لِبْسِتها اليوم. / لأ، ما لِبْسِتها.
 
 # 11. Objektsuffix: Partnerübung
 **Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
@@ -458,9 +458,9 @@ Beispielantworten:
 3. **A:** Hast du (f.) mich am Bahnhof erkannt?
 	- **B:** 3reftiinii bil-ma7aTTat?
 		- عرفتيني بالمحطة؟
-4. **A:** Das Auto? Ich wusch es heute Morgen.
-	- **B:** el-sayyaarat? ghasalt'haa el-yoom el-Sube7.
-		- السيارة؟ غَسَلْتها اليوم الصبح.
+4. **A:** Den Kühlschrank? Ich öffnete ihn, aber da war nichts.
+	- **B:** el-barraad? fata7toh, bass maa kaan fii shii.
+		- البراد؟ فَتَحْتُه، بس ما كان في شي.
 5. **A:** Hast du den Kaffee getrunken? – Nein, ich trank Tee.
 	- **B:** shrebt el-qahwet? – la2, maa shrebt'haa, shrebt shaay.
 		- شْرِبْت القهوة؟ – لأ، ما شربتها، شْرِبْت شاي.
@@ -475,26 +475,26 @@ Beispielantworten:
 3. **A:** Mein Bruder erkannte mich nicht!
 	- **B:** 2a5ii maa 3erefnii!
 		- أخي ما عرفني!
-4. **A:** Die Lehrerin? Sami hörte sie nicht.
-	- **B:** el-2aanset? saamii maa seme3'haa.
-		- الآنسة؟ سامي ما سمعها.
+4. **A:** Die Waschmaschine? Sami hörte sie nicht.
+	- **B:** el-ghassaalet? saamii maa seme3'haa.
+		- الغسالة؟ سامي ما سمعها.
 5. **A:** Die neue Bluse? Sarah zog sie gestern an.
 	- **B:** el-bluuzet el-jdiidet? saarat lebset'haa mbaare7.
 		- البلوزة الجديدة؟ سارة لِبْسِتها مبارح.
 
 ## Runde 3: wir, ihr, sie (Plural)
-1. **A:** Die Lektion? Wir verstanden sie gut.
-	- **B:** el-dars? fhemnaah mnii7.
-		- الدرس؟ فهمناه منيح.
+1. **A:** Den Kaffee? Wir tranken ihn in der Küche.
+	- **B:** el-qahwet? shrebnaahaa bil-maTba5.
+		- القهوة؟ شربناها بالمطبخ.
 2. **A:** Habt ihr mich gestern gehört?
 	- **B:** sme3tuunii mbaare7?
 		- سمعتوني مبارح؟
 3. **A:** Die Kinder erkannten uns nicht.
 	- **B:** el-wlaad maa 3erfuunaa.
 		- الولاد ما عرفونا.
-4. **A:** Die Hausaufgabe? Wir schrieben sie nach der Lektion.
-	- **B:** el-waZiifet? katabnaahaa ba3d el-dars.
-		- الوظيفة؟ كتبناها بعد الدرس.
+4. **A:** Den Brief? Wir schrieben ihn für meine Großmutter.
+	- **B:** el-risaalet? katabnaahaa la-sittii.
+		- الرسالة؟ كتبناها لستي.
 5. **A:** Das Auto? Sie (Pl.) wuschen es vor dem Haus.
 	- **B:** el-sayyaarat? ghasaluuhaa qeddaam el-beet.
 		- السيارة؟ غسلوها قدام البيت.
@@ -512,9 +512,9 @@ Beispielantworten:
 4. **A:** Das Essen? Wir kochten es am Morgen.
 	- **B:** el-2akl? Taba5naah el-Sube7.
 		- الأكل؟ طبخناه الصبح.
-5. **A:** Hast du den Lehrer im Hotel erkannt? – Nein, ich erkannte ihn nicht.
-	- **B:** 3reft el-2estaadh bil-fenduq? – la2, maa 3reftoh.
-		- عْرِفْت الإستاذ بالفندق؟ – لأ، ما عرفته.
+5. **A:** Hast du meinen Onkel im Hotel erkannt? – Nein, ich erkannte ihn nicht.
+	- **B:** 3reft 5aalii bil-fenduq? – la2, maa 3reftoh.
+		- عْرِفْت خالي بالفندق؟ – لأ، ما عرفته.
 
 # 12. Objektsuffix: Lesen: ein Abend zu Hause
 **Wortschatz:** gemischt (Haus, Familie, Unterricht, unterwegs)
@@ -621,7 +621,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 4. Das Essen? Wir kochten es heute Morgen.
 5. Laila erkannte sich auf dem Foto nicht.
 6. Habt ihr das Fenster geöffnet? – Nein, wir öffneten es nicht.
-7. Der Lehrer hörte uns, aber er verstand uns nicht.
+7. Der Arzt hörte uns, aber er verstand uns nicht.
 8. Ich wusch das Hemd und zog es an.
 
 ##### Lösung
@@ -637,7 +637,7 @@ Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
 	- ليلى ما عِرْفِت حالها بالصورة.
 6. fata7tuu el-shebbaak? – la2, maa fata7naah.
 	- فتحتوا الشباك؟ – لأ، ما فتحناه.
-7. el-2estaadh seme3naa, bass maa fehemnaa.
-	- الإستاذ سِمِعْنا، بس ما فِهِمْنا.
+7. el-dektoor seme3naa, bass maa fehemnaa.
+	- الدكتور سِمِعْنا، بس ما فِهِمْنا.
 8. ghasalt el-qamiiS w lbestoh.
 	- غَسَلْت القميص ولبسته.

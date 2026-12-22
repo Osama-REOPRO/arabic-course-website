@@ -73,6 +73,8 @@ Oder ein Pronomen, wenn man das Nomen nicht wiederholen will, oder wenn es um ei
 Im Deutschen sind das eigene Wörter: mich, dich, ihn, sie, uns, euch, sie.
 Im Arabischen hängen sie am Verb.
 
+![[Lektion 31 - Subjekt und Objekt.svg]]
+
 # 3. Wiederholung: Possessivsuffixe
 - beetii
 	- بيتي

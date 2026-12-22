@@ -555,3 +555,77 @@ Beispielantworten:
 	- لأ، ما فهم.
 4. 2ee, fehmett.
 	- إي، فِهْمِت.
+
+# 13. 7aal: Endung oder 7aal?
+Wählt die richtige Form.
+1. Ich hörte dich (m.).
+	- (sme3tak / sme3t 7aalak)
+		- (سْمِعْتَك / سْمِعْت حالَك)
+2. Ich hörte mich selbst.
+	- (sme3tnii / sme3t 7aalii)
+		- (سمعتني / سْمِعْت حالي)
+3. Er schlug sich.
+	- (Darab 7aaloh / Darab 7aalii)
+		- (ضرب حاله / ضرب حالي)
+4. Ich schlug mich.
+	- (Darabt 7aalii / Darabt 7aaloh)
+		- (ضَرَبْت حالي / ضَرَبْت حاله)
+5. Hast du dich selbst verstanden?
+	- (fhemt 3a-7aalak? / fhemtak?)
+		- (فْهِمْت عحالَك؟ / فْهِمْتَك؟)
+6. Hast du mich verstanden?
+	- (fhemtnii? / fhemt 3a-7aalii?)
+		- (فهمتني؟ / فْهِمْت عحالي؟)
+7. Sie (Plural) verstanden sich selbst nicht.
+	- maa (fehmuu 3a-7aal'hon / fehmuu 3a-7aaloh)
+		- ما (فهموا عحالهن / فهموا عحاله)
+8. Sie schlug sich.
+	- (Darbett 7aal'haa / Darbett 7aaloh)
+		- (ضَرْبِت حالها / ضَرْبِت حاله)
+
+##### Lösung
+1. sme3tak.
+	- سْمِعْتَك.
+2. sme3t 7aalii.
+	- سْمِعْت حالي.
+3. Darab 7aaloh.
+	- ضرب حاله.
+4. Darabt 7aalii.
+	- ضَرَبْت حالي.
+5. fhemt 3a-7aalak?
+	- فْهِمْت عحالَك؟
+6. fhemtnii?
+	- فهمتني؟
+7. maa fehmuu 3a-7aal'hon.
+	- ما فهموا عحالهن.
+8. Darbett 7aal'haa.
+	- ضَرْبِت حالها.
+
+# 14. 7aal: Schreib es auf Arabisch
+Allein: Schreibt jeden Satz auf Syrisch-Arabisch.
+1. Ich verstand mich selbst nicht.
+2. Er schlug sich.
+3. Hast du (f.) dich selbst gehört?
+4. Wir verstanden uns selbst.
+5. Sie (Plural) schlugen sich.
+6. Ich hörte euch.
+7. Hast du dich selbst erkannt?
+8. Sie verstand sich selbst.
+
+##### Lösung
+1. maa fhemt 3a-7aalii.
+	- ما فْهِمْت عحالي.
+2. Darab 7aaloh.
+	- ضرب حاله.
+3. sme3tii 7aalek?
+	- سمعتي حالِك؟
+4. fhemnaa 3a-7aalnaa.
+	- فهمنا عحالنا.
+5. Darabuu 7aal'hon.
+	- ضربوا حالهن.
+6. sme3tkon.
+	- سمعتكن.
+7. 3reft 7aalak?
+	- عْرِفْت حالَك؟
+8. fehmett 3a-7aal'haa.
+	- فِهْمِت عحالها.

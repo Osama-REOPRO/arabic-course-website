@@ -184,7 +184,57 @@ Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
 | **euch / euer** | بيتكن | سمعتكن |
 | **sie / ihr (Pl.)** | بيتهن | سمعتهن |
 
-# 6. Zusammenfassung: ein Wort, ein ganzer Satz
+# 6. Extra: sich selbst: 7aal
+Wenn Subjekt und Objekt **dieselbe Person** sind, benutzt man keine Endung am Verb, sondern **7aal** + Endung.
+Im Deutschen ist das „sich“ (oder „mich selbst, dich selbst …“).
+- Darab 7aaloh.
+	- ضرب حاله.
+	- Er schlug sich.
+- Darabt 7aalii.
+	- ضَرَبْت حالي.
+	- Ich schlug mich.
+- sme3t 7aalii.
+	- سْمِعْت حالي.
+	- Ich hörte mich selbst.
+
+## fehem: mit 3a-
+Bei fehem kommt **3a-** vor 7aal:
+- fehem 3a-7aaloh.
+	- فهم عحاله.
+	- Er verstand sich selbst.
+- fehmuu 3a-7aal'hon.
+	- فهموا عحالهن.
+	- Sie verstanden sich selbst.
+
+## 7aal mit allen Endungen
+Die Endungen kennt ihr schon:
+- 7aalii
+	- حالي
+	- mich (selbst)
+- 7aalak / 7aalek
+	- حالَك / حالِك
+	- dich (selbst) (m. / f.)
+- 7aaloh
+	- حاله
+	- sich (er)
+- 7aal'haa
+	- حالها
+	- sich (sie)
+- 7aalnaa
+	- حالنا
+	- uns (selbst)
+- 7aalkon
+	- حالكن
+	- euch (selbst)
+- 7aal'hon
+	- حالهن
+	- sich (sie, Plural)
+
+> [!tip] Jetzt üben
+> - [[Practice - Angehängte Pronomen am Verb#13. 7aal: Endung oder 7aal?|Übung 13: 7aal: Endung oder 7aal?]]
+> - [[Practice - Angehängte Pronomen am Verb#14. 7aal: Schreib es auf Arabisch|Übung 14: 7aal: Schreib es auf Arabisch]]
+
+# 7. Zusammenfassung: ein Wort, ein ganzer Satz
 Ein arabisches Verb kann einen ganzen Satz tragen: wer etwas tut, was er tut, und mit wem.
 - **sme3tak.**
 	- سْمِعْتَك

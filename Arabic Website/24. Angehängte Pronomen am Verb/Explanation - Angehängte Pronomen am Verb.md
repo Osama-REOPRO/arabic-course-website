@@ -8,16 +8,84 @@ lektion: 31
 ---
 Vorher: [[Explanation - fe3el, Teil 2|Lektion 30: fe3el, Teil 2]]
 
-# 1. Ich hörte dich
+# 1. Wiederholung: Lektion 30
+
+> [!tip] Jetzt üben
+> - [[Practice - fe3el, Teil 2#9. unterwegs: bi-, min oder 3a-?|Übung 9: unterwegs: bi-, min oder 3a-?]]
+> - [[Practice - fe3el, Teil 2#10. unterwegs: Schreib es auf Arabisch|Übung 10: unterwegs: Schreib es auf Arabisch]]
+> - [[Practice - fe3el, Teil 2#11. unterwegs: Partnerübung|Übung 11: unterwegs: Partnerübung]]
+> - [[Practice - fe3el, Teil 2#12. unterwegs: Frag und antworte|Übung 12: unterwegs: Frag und antworte]]
+> - [[Practice - fe3el, Teil 2#13. unterwegs: Lesen: nach Damaskus|Übung 13: unterwegs: Lesen: nach Damaskus]]
+> - [[Explanation - fe3el, Teil 2#5. ba3d oder ba3deen?|Erklärung: ba3d oder ba3deen?]] · [[Practice - fe3el, Teil 2#14. ba3d oder ba3deen?|Übung 14: ba3d oder ba3deen?]]
+
+# 2. Subjekt und Objekt
+
+## Ein Verbsatz: wer macht was?
+Ein Satz mit einem Verb hat ein **Subjekt** (wer?) und oft ein **Objekt** (was? wen?).
+- 2a5ii katab risaalet.
+	- أخي كتب رسالة.
+	- Mein Bruder schrieb einen Brief.
+- Subjekt (wer?): 2a5ii
+	- أخي
+- Objekt (was?): risaalet
+	- رسالة
+
+Für das Subjekt habt ihr die Endungen am Verb schon gelernt: sme3t = ich hörte, sme3tii = du hörtest (f.).
+Heute lernen wir das Objekt.
+
+## Das Objekt: ein Nomen oder ein Pronomen
+Das Objekt kann ein Nomen sein:
+- sme3t el-jumlet.
+	- سمعت الجملة.
+	- Ich hörte den Satz.
+
+Oder ein Pronomen, wenn man das Nomen nicht wiederholen will, oder wenn es um eine Person geht:
+- sme3t'haa.
+	- سمعتها.
+	- Ich hörte ihn (den Satz).
+- sme3tak.
+	- سْمِعْتَك.
+	- Ich hörte dich.
+
+Im Deutschen sind das eigene Wörter: mich, dich, ihn, sie, uns, euch, sie.
+Im Arabischen hängen sie am Verb.
+
+# 3. Wiederholung: Possessivsuffixe
+- beetii
+	- بيتي
+	- mein Haus
+- beetak
+	- بيتَك
+	- dein Haus (m.)
+- beetek
+	- بيتِك
+	- dein Haus (f.)
+- beetoh
+	- بيته
+	- sein Haus
+- beet'haa
+	- بيتها
+	- ihr Haus
+- beetnaa
+	- بيتنا
+	- unser Haus
+- beetkon
+	- بيتكن
+	- euer Haus
+- beet'hon
+	- بيتهن
+	- ihr Haus (Plural)
+
+# 4. Dieselben Endungen am Verb
 
 ## Ein Wort, ein ganzer Satz
-Im Arabischen kann ein Verb einen ganzen Satz tragen: wer etwas tut, und mit wem.
+Ein arabisches Verb kann einen ganzen Satz tragen: wer etwas tut, und mit wem.
 - **sme3tak.**
 	- سْمِعْتَك
 	- Ich hörte dich.
 
 ## Die Endungen kennt ihr schon
-Die Endungen für „mich, dich, ihn …“ am Verb sind die Endungen, die ihr von den Nomen kennt.
+Die Endungen für das Objekt sind die Possessivsuffixe:
 - beetak → **sme3tak**
 	- بيتَك → سْمِعْتَك
 	- dein Haus → ich hörte dich (m.)
@@ -38,10 +106,7 @@ Die Endungen für „mich, dich, ihn …“ am Verb sind die Endungen, die ihr v
 	- euer Haus → ich hörte euch
 - beet'hon → **sme3t'hon**
 	- بيتهن → سمعتهن
-	- ihr Haus → ich hörte sie (Plural)
-
-## Im Deutschen ist es ein eigenes Wort
-mich, dich, ihn, sie, uns, euch, sie: im Arabischen hängen sie am Verb.
+	- ihr Haus (Plural) → ich hörte sie (Plural)
 
 ##### Beispiele
 - sme3tnaa? – 2ee, sme3tkon.
@@ -53,3 +118,44 @@ mich, dich, ihn, sie, uns, euch, sie: im Arabischen hängen sie am Verb.
 - 3reft saarat? – la2, maa 3reft'haa.
 	- عرفت سارة؟ – لأ، ما عرفتها.
 	- Hast du Sarah erkannt? – Nein, ich erkannte sie nicht.
+
+# 5. Die eine neue Endung: -nii (mich)
+Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
+- beetii → **sme3tnii?**
+	- بيتي → سمعتني؟
+	- mein Haus → hast du mich gehört?
+
+##### Beispiele
+- sme3tnii? – 2ee, sme3tak.
+	- سمعتني؟ – إي، سْمِعْتَك.
+	- Hast du mich gehört? – Ja, ich hörte dich.
+- fhemtnii? – la2, maa fhemtek.
+	- فهمتني؟ – لأ، ما فْهِمْتِك.
+	- Hast du mich verstanden? – Nein, ich verstand dich nicht.
+- 3reftnii? – 2ee, 3reftak!
+	- عرفتني؟ – إي، عْرِفْتَك!
+	- Hast du mich erkannt? – Ja, ich erkannte dich!
+
+## Alle Endungen auf einen Blick
+
+| | am Nomen | am Verb |
+| --- | --- | --- |
+| **mich / mein** | beetii | sme3tnii |
+| **dich / dein (m.)** | beetak | sme3tak |
+| **dich / dein (f.)** | beetek | sme3tek |
+| **ihn / sein** | beetoh | sme3toh |
+| **sie / ihr** | beet'haa | sme3t'haa |
+| **uns / unser** | beetnaa | sme3tnaa |
+| **euch / euer** | beetkon | sme3tkon |
+| **sie / ihr (Pl.)** | beet'hon | sme3t'hon |
+
+| | am Nomen | am Verb |
+| --- | --- | --- |
+| **mich / mein** | بيتي | سمعتني |
+| **dich / dein (m.)** | بيتَك | سْمِعْتَك |
+| **dich / dein (f.)** | بيتِك | سْمِعْتِك |
+| **ihn / sein** | بيته | سمعته |
+| **sie / ihr** | بيتها | سمعتها |
+| **uns / unser** | بيتنا | سمعتنا |
+| **euch / euer** | بيتكن | سمعتكن |
+| **sie / ihr (Pl.)** | بيتهن | سمعتهن |

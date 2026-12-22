@@ -683,3 +683,8 @@ html[data-solutions='shown'].sol-collapsed .sol-tab {
 
 /* Arabic-only list lines: no bullet (Safari misplaces RTL list markers). */
 .note li.ar-line { display: block; list-style: none; }
+
+/* headings that links jump to: leave room for the sticky top bar */
+.note-body h1, .note-body h2, .note-body h3, .note-body h4, .note-body h5, .note-body h6 {
+  scroll-margin-top: 80px;
+}

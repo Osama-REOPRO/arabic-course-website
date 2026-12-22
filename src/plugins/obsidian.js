@@ -100,6 +100,7 @@ export function createMd() {
   }
 
   md.inline.ruler.before('link', 'obsidian_wikilink', wikilinkRule);
+  md.core.ruler.push('heading_ids', headingIdsRule);
   // callouts must run BEFORE inline tokenisation so we can rewrite the raw
   // blockquote text before it is parsed into child tokens.
   md.core.ruler.before('inline', 'obsidian_callouts', calloutsRule);
@@ -133,7 +134,7 @@ function wikilinkRule(state, silent) {
 
   const env = state.env || {};
   const [linkPart, aliasPart] = splitOnce(inner, '|');
-  const [namePart] = splitOnce(linkPart, '#');
+  const [namePart, headingPart] = splitOnce(linkPart, '#');
   const name = namePart.trim();
 
   if (embed && imageExtRe.test(name)) {
@@ -153,11 +154,14 @@ function wikilinkRule(state, silent) {
     pushText(state, `⟦${name}⟧`);
   } else {
     const label = (aliasPart != null ? aliasPart : linkPart).trim();
-    const note = env.noteIndex ? env.noteIndex.get(name.toLowerCase()) : null;
+    const note = name
+      ? (env.noteIndex ? env.noteIndex.get(name.toLowerCase()) : null)
+      : env.current || null; // [[#heading]] = a heading in this note
     if (note) {
+      const anchor = headingPart != null && headingPart.trim() ? '/' + encodeURIComponent(headingSlug(headingPart)) : '';
       const open = state.push('link_open', 'a', 1);
       open.attrs = [
-        ['href', `#/${note.category}/${note.slug}`],
+        ['href', `#/${note.category}/${note.slug}${anchor}`],
         ['class', 'wikilink'],
       ];
       pushText(state, label);
@@ -257,4 +261,30 @@ function escapeHtml(s) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+}
+
+
+// --- heading ids, so [[Note#Heading]] links can jump to a heading ----------
+// The id is made from the raw heading text, the same way as the link's
+// "#Heading" part, so both always match.
+export function headingSlug(text) {
+  return String(text)
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, '-')
+    .replace(/[^\p{L}\p{N}\-]/gu, '');
+}
+
+function headingIdsRule(state) {
+  const used = new Map();
+  const tokens = state.tokens;
+  for (let i = 0; i < tokens.length - 1; i++) {
+    const t = tokens[i];
+    if (t.type !== 'heading_open' || t.attrGet('id')) continue;
+    const base = headingSlug(tokens[i + 1].content || '');
+    if (!base) continue;
+    const n = used.get(base) || 0;
+    used.set(base, n + 1);
+    t.attrSet('id', n ? `${base}-${n}` : base);
+  }
 }

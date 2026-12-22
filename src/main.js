@@ -104,7 +104,19 @@ function render() {
     renderList(route.category);
     el.downloadBtn.hidden = true;
   }
-  window.scrollTo(0, 0);
+  scrollToTarget(route);
+}
+
+// A link to a heading (#/category/note/heading) scrolls to that heading,
+// every other link starts at the top of the page.
+function scrollToTarget(route) {
+  const target = route.view === 'note' && route.heading ? document.getElementById(route.heading) : null;
+  if (!target) {
+    window.scrollTo(0, 0);
+    return;
+  }
+  // wait one frame, so the new page is laid out before we measure it
+  requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
 }
 
 // Phone menu (only visible on narrow screens, see .menu-btn in styles.css).
@@ -474,7 +486,7 @@ function parseHash() {
   const category = CATEGORIES.includes(parts[0]) ? parts[0] : null;
   if (!category) return { view: 'list', category: HOME_CATEGORY };
   if (parts.length === 1) return { view: 'list', category };
-  return { view: 'note', category, slug: parts[1] };
+  return { view: 'note', category, slug: parts[1], heading: parts[2] || null };
 }
 
 function load(key, fallback) {

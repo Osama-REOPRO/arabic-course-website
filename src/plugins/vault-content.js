@@ -98,7 +98,7 @@ export function vaultContent({ vaultDir = '_Lessons' } = {}) {
     for (const note of published) {
       const expanded = expandEmbeds(note.content, notesByName);
       const withDirectives = applyDirectives(expanded);
-      const html = md.render(withDirectives, { noteIndex, imageIndex });
+      const html = md.render(withDirectives, { noteIndex, imageIndex, current: { slug: note.slug, category: note.category } });
       pages[note.slug] = {
         title: note.title,
         category: note.category,

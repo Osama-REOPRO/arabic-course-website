@@ -75,8 +75,6 @@ Oder ein Pronomen, wenn man das Nomen nicht wiederholen will, oder wenn es um ei
 Im Deutschen sind das eigene Wörter: mich, dich, ihn, sie, uns, euch, sie.
 Im Arabischen hängen sie am Verb.
 
-![[Lektion 31 - Deutsch und Arabisch.svg]]
-
 # 3. Wiederholung: Possessivsuffixe
 | | Endung | Beispiel | Deutsch |
 | --- | --- | --- | --- |
@@ -101,12 +99,6 @@ Im Arabischen hängen sie am Verb.
 | **هنن** | ـهن | بيتهن |
 
 # 4. Dieselben Endungen am Verb
-
-## Ein Wort, ein ganzer Satz
-Ein arabisches Verb kann einen ganzen Satz tragen: wer etwas tut, und mit wem.
-- **sme3tak.**
-	- سْمِعْتَك
-	- Ich hörte dich.
 
 ## Die Endungen kennt ihr schon
 Die Endungen für das Objekt sind die Possessivsuffixe:
@@ -183,3 +175,11 @@ Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
 | **uns / unser** | بيتنا | سمعتنا |
 | **euch / euer** | بيتكن | سمعتكن |
 | **sie / ihr (Pl.)** | بيتهن | سمعتهن |
+
+# 6. Zusammenfassung: ein Wort, ein ganzer Satz
+Ein arabisches Verb kann einen ganzen Satz tragen: wer etwas tut, was er tut, und mit wem.
+- **sme3tak.**
+	- سْمِعْتَك
+	- Ich hörte dich.
+
+![[Lektion 31 - Deutsch und Arabisch.svg]]

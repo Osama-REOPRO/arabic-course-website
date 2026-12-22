@@ -162,7 +162,7 @@ Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
 
 ## Alle Endungen auf einen Blick
 
-| | am Nomen | am Verb |
+| | Possessivsuffix (Nomen) | Objektsuffix (Verb) |
 | --- | --- | --- |
 | **mich / mein** | beetii | sme3tnii |
 | **dich / dein (m.)** | beetak | sme3tak |
@@ -173,7 +173,7 @@ Nur eine Endung ist am Verb anders: „mich“ ist **-nii**, nicht -ii.
 | **euch / euer** | beetkon | sme3tkon |
 | **sie / ihr (Pl.)** | beet'hon | sme3t'hon |
 
-| | am Nomen | am Verb |
+| | Possessivsuffix (Nomen) | Objektsuffix (Verb) |
 | --- | --- | --- |
 | **mich / mein** | بيتي | سمعتني |
 | **dich / dein (m.)** | بيتَك | سْمِعْتَك |

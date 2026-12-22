@@ -53,6 +53,8 @@ Ein Satz mit einem Verb hat ein **Subjekt** (wer?) und oft ein **Objekt** (was? 
 - Objekt (was?): risaalet
 	- رسالة
 
+![[Lektion 31 - Subjekt und Objekt.svg]]
+
 Für das Subjekt habt ihr die Endungen am Verb schon gelernt: sme3t = ich hörte, sme3tii = du hörtest (f.).
 Heute lernen wir das Objekt.
 
@@ -72,8 +74,6 @@ Oder ein Pronomen, wenn man das Nomen nicht wiederholen will, oder wenn es um ei
 
 Im Deutschen sind das eigene Wörter: mich, dich, ihn, sie, uns, euch, sie.
 Im Arabischen hängen sie am Verb.
-
-![[Lektion 31 - Subjekt und Objekt.svg]]
 
 # 3. Wiederholung: Possessivsuffixe
 - beetii

@@ -1,52 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <rect width="680" height="430" fill="#ffffff"/>
-  <!-- legend -->
-  <g font-size="14" fill="#333">
-    <rect x="40" y="18" width="16" height="16" rx="3" fill="#3B82F6"/><text x="62" y="31">Subjekt (wer?)</text>
-    <rect x="210" y="18" width="16" height="16" rx="3" fill="#22A06B"/><text x="232" y="31">Verb</text>
-    <rect x="310" y="18" width="16" height="16" rx="3" fill="#F08C2E"/><text x="332" y="31">Objekt (was? wen?)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="640" height="350" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#3B82F6"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#22A06B"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E07A1F"/></marker>
+  </defs>
+
+  <!-- labels -->
+  <g font-size="20" font-weight="700" text-anchor="middle">
+    <text x="130" y="40" fill="#3B82F6">Subjekt</text>
+    <text x="320" y="40" fill="#22A06B">Verb</text>
+    <text x="510" y="40" fill="#E07A1F">Objekt</text>
+  </g>
+  <g font-size="16" text-anchor="middle">
+    <text x="130" y="62" fill="#3B82F6">(wer?)</text>
+    <text x="510" y="62" fill="#E07A1F">(was? wen?)</text>
   </g>
 
-  <!-- example 1 -->
-  <text x="40" y="78" font-size="15" font-weight="600" fill="#555">1. Ein Verbsatz</text>
-  <g font-size="24" font-weight="700" fill="#fff" text-anchor="middle">
-    <rect x="40" y="92" width="150" height="52" rx="10" fill="#3B82F6"/><text x="115" y="126">2a5ii</text>
-    <rect x="200" y="92" width="150" height="52" rx="10" fill="#22A06B"/><text x="275" y="126">katab</text>
-    <rect x="360" y="92" width="170" height="52" rx="10" fill="#F08C2E"/><text x="445" y="126">risaalet.</text>
+  <!-- arrows down -->
+  <line x1="130" y1="74" x2="130" y2="108" stroke="#3B82F6" stroke-width="3" marker-end="url(#ab)"/>
+  <line x1="320" y1="74" x2="320" y2="108" stroke="#22A06B" stroke-width="3" marker-end="url(#ag)"/>
+  <line x1="510" y1="74" x2="510" y2="108" stroke="#E07A1F" stroke-width="3" marker-end="url(#ao)"/>
+
+  <!-- sentence -->
+  <g font-size="32" font-weight="700" text-anchor="middle">
+    <text x="130" y="152" fill="#3B82F6">2a5ii</text>
+    <text x="320" y="152" fill="#22A06B">katab</text>
+    <text x="510" y="152" fill="#E07A1F">risaalet</text>
   </g>
-  <g font-size="14" fill="#555" text-anchor="middle">
-    <text x="115" y="164">mein Bruder</text>
-    <text x="275" y="164">schrieb</text>
-    <text x="445" y="164">einen Brief</text>
+  <g stroke-width="3">
+    <line x1="75" y1="164" x2="185" y2="164" stroke="#3B82F6"/>
+    <line x1="265" y1="164" x2="375" y2="164" stroke="#22A06B"/>
+    <line x1="440" y1="164" x2="580" y2="164" stroke="#E07A1F"/>
   </g>
-  <g font-size="26" font-weight="700" fill="#fff" text-anchor="middle" direction="rtl">
-    <rect x="360" y="178" width="170" height="48" rx="10" fill="#3B82F6"/><text x="445" y="211">أخي</text>
-    <rect x="200" y="178" width="150" height="48" rx="10" fill="#22A06B"/><text x="275" y="211">كتب</text>
-    <rect x="40" y="178" width="150" height="48" rx="10" fill="#F08C2E"/><text x="115" y="211">رسالة</text>
+  <g font-size="17" fill="#444" text-anchor="middle">
+    <text x="130" y="192">mein Bruder</text>
+    <text x="320" y="192">schrieb</text>
+    <text x="510" y="192">einen Brief</text>
   </g>
 
-  <!-- example 2 -->
-  <text x="40" y="276" font-size="15" font-weight="600" fill="#555">2. Das Objekt: ein Nomen oder ein Pronomen</text>
-  <g font-size="22" font-weight="700" fill="#fff" text-anchor="middle">
-    <rect x="40" y="290" width="90" height="50" rx="10" fill="#22A06B"/><text x="85" y="323">sme3</text>
-    <rect x="134" y="290" width="40" height="50" rx="10" fill="#3B82F6"/><text x="154" y="323">t</text>
-    <rect x="178" y="290" width="140" height="50" rx="10" fill="#F08C2E"/><text x="248" y="323">el-jumlet</text>
-
-    <rect x="400" y="290" width="90" height="50" rx="10" fill="#22A06B"/><text x="445" y="323">sme3</text>
-    <rect x="494" y="290" width="40" height="50" rx="10" fill="#3B82F6"/><text x="514" y="323">t</text>
-    <rect x="538" y="290" width="80" height="50" rx="10" fill="#F08C2E"/><text x="578" y="323">'haa</text>
-  </g>
-  <g stroke="#999" stroke-width="3" fill="none"><path d="M335 315 H382"/><path d="M372 305 L384 315 L372 325"/></g>
-  <g font-size="14" fill="#555" text-anchor="middle">
-    <text x="85" y="360">hören</text><text x="154" y="360">ich</text><text x="248" y="360">den Satz</text>
-    <text x="445" y="360">hören</text><text x="514" y="360">ich</text><text x="578" y="360">ihn</text>
-  </g>
-  <g font-size="22" fill="#333" text-anchor="middle" direction="rtl">
-    <text x="179" y="400">سمعت الجملة</text>
-    <text x="509" y="400">سمعتها</text>
-  </g>
-  <g font-size="13" fill="#777" text-anchor="middle">
-    <text x="179" y="422">Ich hörte den Satz.</text>
-    <text x="509" y="422">Ich hörte ihn.</text>
+  <!-- object can be replaced -->
+  <line x1="510" y1="210" x2="510" y2="250" stroke="#E07A1F" stroke-width="3" marker-end="url(#ao)"/>
+  <g font-size="17" fill="#E07A1F" text-anchor="middle" font-weight="600">
+    <text x="510" y="282">kann durch ein</text>
+    <text x="510" y="304">Pronomen ersetzt</text>
+    <text x="510" y="326">werden</text>
   </g>
 </svg>
